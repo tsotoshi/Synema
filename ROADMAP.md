@@ -1,21 +1,20 @@
 # Synema — Roadmap
 
-Legend: ⬜ not started · 🟨 in progress · ✅ done (gate passed). **Current: Phase 0 (research), awaiting approval.**
+Legend: ⬜ not started · 🟨 in progress · ✅ done (gate passed). **Current: Phase 1A done (results in TEST_RESULTS.md), awaiting approval for 1B.**
 
 Complexity: S = 1–2 Claude Code sessions · M = 3–5 · L = 6+.
 
 ---
 
-## Phase 0 — Research & plan ✅ (pending your approval)
+## Phase 0 — Research & plan ✅
 Output: `RESEARCH.md`, `ARCHITECTURE.md`, `DECISIONS.md`, this file.
 
-## Phase 1A — Offline matching experiment ⬜ (S–M)
+## Phase 1A — Offline matching experiment ✅ (gate mostly passed, see TEST_RESULTS.md)
 **Build:** `packages/engine` (dsp, fingerprint, matcher) in TypeScript with unit tests (Vitest), plus
 `experiments/run-matrix.ts`, which takes authorized test media, applies degradations with ffmpeg and
 reports accuracy.
-**Test media:** Blender open movies (CC-BY: *Sintel*, *Tears of Steel*, *Big Buck Bunny*,
-*Elephants Dream*) and one public-domain feature (*Night of the Living Dead*, 1968, Internet Archive) for
-long-duration drift tests. Media is downloaded by script and **not committed**.
+**Test media:** Blender open movies (CC-BY: *Tears of Steel* incl. its stereo/5.1/no-dialogue mixes, *Sintel*).
+A feature-length public-domain film for long drift tests is still to do (archive.org is not reachable from the cloud environment). Media is downloaded by script and **not committed**.
 **Matrix:** offsets {0.5, 2, 5, 15, 30, 60, 300 s} × query length {3, 5, 10, 15 s} × degradations:
 volume −30…+6 dB; pink noise and talking noise at SNR 20/10/5/0 dB; MP3 64k / AAC 96k / Opus 32k;
 44.1/48/16 kHz resampling; small-speaker EQ; room reverb (impulse responses); clock skew ±100 ppm;
@@ -28,7 +27,8 @@ Baseline comparison against audfprint.
 (§4 of RESEARCH) confirmed.
 
 ## Phase 1B — Real-world microphone experiment ⬜ (M)
-**Setup:** TV plays a Blender movie (YouTube app on the TV, or AirPlay from the Mac mini). MacBook plays
+**Setup (step 1, ground truth):** the LG TV plays a Blender movie (YouTube app on webOS).
+**Setup (step 2, realistic):** the LG TV plays a Max/Disney+ title in its native app, and the MacBook plays the same title in Chrome via a minimal tab-capture extension. This doubles as the Phase 2 DRM-audio risk test. MacBook plays
 the downloaded file in `apps/harness-player` (**headphones on**). iPhone runs
 `apps/listener`. Both are served by a small Node server on the MacBook, made HTTPS via a Cloudflare quick tunnel.
 - **1B-i (offline):** the listener records a 2–3 min WAV (dev-only, stays on your devices) and shares it to

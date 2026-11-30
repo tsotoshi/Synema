@@ -1,0 +1,1860 @@
+{
+ "summaries": [
+  {
+   "condition": "clean digital",
+   "group": "baseline",
+   "len": 5,
+   "n": 122,
+   "matched": 122,
+   "correct": 122,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "clean digital",
+   "group": "baseline",
+   "len": 10,
+   "n": 121,
+   "matched": 121,
+   "correct": 121,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "clean digital",
+   "group": "baseline",
+   "len": 20,
+   "n": 119,
+   "matched": 119,
+   "correct": 119,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "clean digital",
+   "group": "baseline",
+   "len": 30,
+   "n": 118,
+   "matched": 118,
+   "correct": 118,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "volume -30 dB",
+   "group": "volume",
+   "len": 5,
+   "n": 122,
+   "matched": 122,
+   "correct": 122,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "volume -30 dB",
+   "group": "volume",
+   "len": 10,
+   "n": 121,
+   "matched": 121,
+   "correct": 121,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "volume -30 dB",
+   "group": "volume",
+   "len": 20,
+   "n": 119,
+   "matched": 119,
+   "correct": 119,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "volume -30 dB",
+   "group": "volume",
+   "len": 30,
+   "n": 118,
+   "matched": 118,
+   "correct": 118,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "volume +12 dB (clipping)",
+   "group": "volume",
+   "len": 5,
+   "n": 122,
+   "matched": 122,
+   "correct": 122,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0.14678899082569363
+  },
+  {
+   "condition": "volume +12 dB (clipping)",
+   "group": "volume",
+   "len": 10,
+   "n": 121,
+   "matched": 121,
+   "correct": 121,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0.08888888888899751
+  },
+  {
+   "condition": "volume +12 dB (clipping)",
+   "group": "volume",
+   "len": 20,
+   "n": 119,
+   "matched": 119,
+   "correct": 119,
+   "wrong": 0,
+   "medErrMs": 0.0029596744358156776,
+   "p95ErrMs": 0.07117437722418513
+  },
+  {
+   "condition": "volume +12 dB (clipping)",
+   "group": "volume",
+   "len": 30,
+   "n": 118,
+   "matched": 118,
+   "correct": 118,
+   "wrong": 0,
+   "medErrMs": 0.0024049301067195768,
+   "p95ErrMs": 0.06971677559904037
+  },
+  {
+   "condition": "pink noise SNR 20 dB",
+   "group": "noise",
+   "len": 5,
+   "n": 122,
+   "matched": 120,
+   "correct": 120,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0.4705882352946928
+  },
+  {
+   "condition": "pink noise SNR 20 dB",
+   "group": "noise",
+   "len": 10,
+   "n": 121,
+   "matched": 121,
+   "correct": 121,
+   "wrong": 0,
+   "medErrMs": 0.01785714285710124,
+   "p95ErrMs": 0.258481421647584
+  },
+  {
+   "condition": "pink noise SNR 20 dB",
+   "group": "noise",
+   "len": 20,
+   "n": 119,
+   "matched": 119,
+   "correct": 119,
+   "wrong": 0,
+   "medErrMs": 0.013266998341641422,
+   "p95ErrMs": 0.1678321678321742
+  },
+  {
+   "condition": "pink noise SNR 20 dB",
+   "group": "noise",
+   "len": 30,
+   "n": 118,
+   "matched": 118,
+   "correct": 118,
+   "wrong": 0,
+   "medErrMs": 0.013745704467419587,
+   "p95ErrMs": 0.11267605633816588
+  },
+  {
+   "condition": "pink noise SNR 10 dB",
+   "group": "noise",
+   "len": 5,
+   "n": 122,
+   "matched": 87,
+   "correct": 87,
+   "wrong": 0,
+   "medErrMs": 0.031620553359722435,
+   "p95ErrMs": 1.2307692307685487
+  },
+  {
+   "condition": "pink noise SNR 10 dB",
+   "group": "noise",
+   "len": 10,
+   "n": 121,
+   "matched": 99,
+   "correct": 99,
+   "wrong": 0,
+   "medErrMs": 0.05128205128197731,
+   "p95ErrMs": 0.9142857142835835
+  },
+  {
+   "condition": "pink noise SNR 10 dB",
+   "group": "noise",
+   "len": 20,
+   "n": 119,
+   "matched": 112,
+   "correct": 112,
+   "wrong": 0,
+   "medErrMs": 0.035398230088454996,
+   "p95ErrMs": 0.9739130434759912
+  },
+  {
+   "condition": "pink noise SNR 10 dB",
+   "group": "noise",
+   "len": 30,
+   "n": 118,
+   "matched": 117,
+   "correct": 117,
+   "wrong": 0,
+   "medErrMs": 0.030947775628664513,
+   "p95ErrMs": 0.8648648648597765
+  },
+  {
+   "condition": "pink noise SNR 5 dB",
+   "group": "noise",
+   "len": 5,
+   "n": 122,
+   "matched": 74,
+   "correct": 74,
+   "wrong": 0,
+   "medErrMs": 0.040609137055887194,
+   "p95ErrMs": 1.3333333333333839
+  },
+  {
+   "condition": "pink noise SNR 5 dB",
+   "group": "noise",
+   "len": 10,
+   "n": 121,
+   "matched": 86,
+   "correct": 86,
+   "wrong": 0,
+   "medErrMs": 0.062378167641069356,
+   "p95ErrMs": 1.655172413793166
+  },
+  {
+   "condition": "pink noise SNR 5 dB",
+   "group": "noise",
+   "len": 20,
+   "n": 119,
+   "matched": 100,
+   "correct": 100,
+   "wrong": 0,
+   "medErrMs": 0.06852248394004289,
+   "p95ErrMs": 1.1707317073171175
+  },
+  {
+   "condition": "pink noise SNR 5 dB",
+   "group": "noise",
+   "len": 30,
+   "n": 118,
+   "matched": 106,
+   "correct": 106,
+   "wrong": 0,
+   "medErrMs": 0.042972247090117065,
+   "p95ErrMs": 0.5925925925922642
+  },
+  {
+   "condition": "pink noise SNR 0 dB",
+   "group": "noise",
+   "len": 5,
+   "n": 122,
+   "matched": 63,
+   "correct": 63,
+   "wrong": 0,
+   "medErrMs": 0.09356725146177024,
+   "p95ErrMs": 1.5999999999998238
+  },
+  {
+   "condition": "pink noise SNR 0 dB",
+   "group": "noise",
+   "len": 10,
+   "n": 121,
+   "matched": 75,
+   "correct": 75,
+   "wrong": 0,
+   "medErrMs": 0.10158730158742574,
+   "p95ErrMs": 3.0476190476200657
+  },
+  {
+   "condition": "pink noise SNR 0 dB",
+   "group": "noise",
+   "len": 20,
+   "n": 119,
+   "matched": 89,
+   "correct": 89,
+   "wrong": 0,
+   "medErrMs": 0.10000000000012221,
+   "p95ErrMs": 1.3913043478259337
+  },
+  {
+   "condition": "pink noise SNR 0 dB",
+   "group": "noise",
+   "len": 30,
+   "n": 118,
+   "matched": 99,
+   "correct": 99,
+   "wrong": 0,
+   "medErrMs": 0.11510791366879648,
+   "p95ErrMs": 1.6623376623374793
+  },
+  {
+   "condition": "other-movie chatter SNR 10 dB",
+   "group": "noise",
+   "len": 5,
+   "n": 122,
+   "matched": 114,
+   "correct": 114,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0.2051282051291846
+  },
+  {
+   "condition": "other-movie chatter SNR 10 dB",
+   "group": "noise",
+   "len": 10,
+   "n": 121,
+   "matched": 117,
+   "correct": 117,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0.15094339622633143
+  },
+  {
+   "condition": "other-movie chatter SNR 10 dB",
+   "group": "noise",
+   "len": 20,
+   "n": 119,
+   "matched": 117,
+   "correct": 117,
+   "wrong": 0,
+   "medErrMs": 0.003727865796822626,
+   "p95ErrMs": 0.11034482758790985
+  },
+  {
+   "condition": "other-movie chatter SNR 10 dB",
+   "group": "noise",
+   "len": 30,
+   "n": 118,
+   "matched": 117,
+   "correct": 117,
+   "wrong": 0,
+   "medErrMs": 0.004297609454738419,
+   "p95ErrMs": 0.04653868528206539
+  },
+  {
+   "condition": "other-movie chatter SNR 5 dB",
+   "group": "noise",
+   "len": 5,
+   "n": 122,
+   "matched": 109,
+   "correct": 109,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0.26229508196846557
+  },
+  {
+   "condition": "other-movie chatter SNR 5 dB",
+   "group": "noise",
+   "len": 10,
+   "n": 121,
+   "matched": 114,
+   "correct": 114,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0.1839080459765829
+  },
+  {
+   "condition": "other-movie chatter SNR 5 dB",
+   "group": "noise",
+   "len": 20,
+   "n": 119,
+   "matched": 115,
+   "correct": 115,
+   "wrong": 0,
+   "medErrMs": 0.0035698348951341214,
+   "p95ErrMs": 0.10526315789486548
+  },
+  {
+   "condition": "other-movie chatter SNR 5 dB",
+   "group": "noise",
+   "len": 30,
+   "n": 118,
+   "matched": 116,
+   "correct": 116,
+   "wrong": 0,
+   "medErrMs": 0.005576856047410092,
+   "p95ErrMs": 0.07185628742515243
+  },
+  {
+   "condition": "other-movie chatter SNR 0 dB",
+   "group": "noise",
+   "len": 5,
+   "n": 122,
+   "matched": 101,
+   "correct": 101,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0.1684210526316352
+  },
+  {
+   "condition": "other-movie chatter SNR 0 dB",
+   "group": "noise",
+   "len": 10,
+   "n": 121,
+   "matched": 107,
+   "correct": 107,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0.18823529411762632
+  },
+  {
+   "condition": "other-movie chatter SNR 0 dB",
+   "group": "noise",
+   "len": 20,
+   "n": 119,
+   "matched": 111,
+   "correct": 111,
+   "wrong": 0,
+   "medErrMs": 0.005336001334006854,
+   "p95ErrMs": 0.09523809523807629
+  },
+  {
+   "condition": "other-movie chatter SNR 0 dB",
+   "group": "noise",
+   "len": 30,
+   "n": 118,
+   "matched": 113,
+   "correct": 113,
+   "wrong": 0,
+   "medErrMs": 0.008153904956026352,
+   "p95ErrMs": 0.09080590238363687
+  },
+  {
+   "condition": "MP3 64 kbps",
+   "group": "codec",
+   "len": 5,
+   "n": 122,
+   "matched": 122,
+   "correct": 122,
+   "wrong": 0,
+   "medErrMs": 0.012997562957007634,
+   "p95ErrMs": 0.05479452054794728
+  },
+  {
+   "condition": "MP3 64 kbps",
+   "group": "codec",
+   "len": 10,
+   "n": 121,
+   "matched": 121,
+   "correct": 121,
+   "wrong": 0,
+   "medErrMs": 0.009085746734796661,
+   "p95ErrMs": 0.04007514088914498
+  },
+  {
+   "condition": "MP3 64 kbps",
+   "group": "codec",
+   "len": 20,
+   "n": 119,
+   "matched": 119,
+   "correct": 119,
+   "wrong": 0,
+   "medErrMs": 0.007920792079224637,
+   "p95ErrMs": 0.026653974297972404
+  },
+  {
+   "condition": "MP3 64 kbps",
+   "group": "codec",
+   "len": 30,
+   "n": 118,
+   "matched": 118,
+   "correct": 118,
+   "wrong": 0,
+   "medErrMs": 0.007935195900151435,
+   "p95ErrMs": 0.02042304886947369
+  },
+  {
+   "condition": "AAC 96 kbps",
+   "group": "codec",
+   "len": 5,
+   "n": 122,
+   "matched": 122,
+   "correct": 122,
+   "wrong": 0,
+   "medErrMs": 0.01031592520951819,
+   "p95ErrMs": 0.046176046176061594
+  },
+  {
+   "condition": "AAC 96 kbps",
+   "group": "codec",
+   "len": 10,
+   "n": 121,
+   "matched": 121,
+   "correct": 121,
+   "wrong": 0,
+   "medErrMs": 0.007948335817113275,
+   "p95ErrMs": 0.035261707988976834
+  },
+  {
+   "condition": "AAC 96 kbps",
+   "group": "codec",
+   "len": 20,
+   "n": 119,
+   "matched": 119,
+   "correct": 119,
+   "wrong": 0,
+   "medErrMs": 0.0060859642449242555,
+   "p95ErrMs": 0.029371271225322966
+  },
+  {
+   "condition": "AAC 96 kbps",
+   "group": "codec",
+   "len": 30,
+   "n": 118,
+   "matched": 118,
+   "correct": 118,
+   "wrong": 0,
+   "medErrMs": 0.005164622337016268,
+   "p95ErrMs": 0.01949521322889254
+  },
+  {
+   "condition": "Opus 32 kbps",
+   "group": "codec",
+   "len": 5,
+   "n": 122,
+   "matched": 122,
+   "correct": 122,
+   "wrong": 0,
+   "medErrMs": 0.03155818540437782,
+   "p95ErrMs": 0.11713030746707541
+  },
+  {
+   "condition": "Opus 32 kbps",
+   "group": "codec",
+   "len": 10,
+   "n": 121,
+   "matched": 121,
+   "correct": 121,
+   "wrong": 0,
+   "medErrMs": 0.02597402597398851,
+   "p95ErrMs": 0.09638554216862129
+  },
+  {
+   "condition": "Opus 32 kbps",
+   "group": "codec",
+   "len": 20,
+   "n": 119,
+   "matched": 119,
+   "correct": 119,
+   "wrong": 0,
+   "medErrMs": 0.020779220779221567,
+   "p95ErrMs": 0.06290956749672584
+  },
+  {
+   "condition": "Opus 32 kbps",
+   "group": "codec",
+   "len": 30,
+   "n": 118,
+   "matched": 118,
+   "correct": 118,
+   "wrong": 0,
+   "medErrMs": 0.01721355567517633,
+   "p95ErrMs": 0.054644808743139116
+  },
+  {
+   "condition": "input at 44.1 kHz",
+   "group": "sample rate",
+   "len": 5,
+   "n": 122,
+   "matched": 122,
+   "correct": 122,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "input at 44.1 kHz",
+   "group": "sample rate",
+   "len": 10,
+   "n": 121,
+   "matched": 121,
+   "correct": 121,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "input at 44.1 kHz",
+   "group": "sample rate",
+   "len": 20,
+   "n": 119,
+   "matched": 119,
+   "correct": 119,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "input at 44.1 kHz",
+   "group": "sample rate",
+   "len": 30,
+   "n": 118,
+   "matched": 118,
+   "correct": 118,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "input at 16 kHz",
+   "group": "sample rate",
+   "len": 5,
+   "n": 122,
+   "matched": 122,
+   "correct": 122,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "input at 16 kHz",
+   "group": "sample rate",
+   "len": 10,
+   "n": 121,
+   "matched": 121,
+   "correct": 121,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "input at 16 kHz",
+   "group": "sample rate",
+   "len": 20,
+   "n": 119,
+   "matched": 119,
+   "correct": 119,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "input at 16 kHz",
+   "group": "sample rate",
+   "len": 30,
+   "n": 118,
+   "matched": 118,
+   "correct": 118,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "small-speaker EQ",
+   "group": "acoustics",
+   "len": 5,
+   "n": 122,
+   "matched": 122,
+   "correct": 122,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0.00964436407474276
+  },
+  {
+   "condition": "small-speaker EQ",
+   "group": "acoustics",
+   "len": 10,
+   "n": 121,
+   "matched": 121,
+   "correct": 121,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0.007492390540866099
+  },
+  {
+   "condition": "small-speaker EQ",
+   "group": "acoustics",
+   "len": 20,
+   "n": 119,
+   "matched": 119,
+   "correct": 119,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0.005647723261560398
+  },
+  {
+   "condition": "small-speaker EQ",
+   "group": "acoustics",
+   "len": 30,
+   "n": 118,
+   "matched": 118,
+   "correct": 118,
+   "wrong": 0,
+   "medErrMs": 0.0012191405059426344,
+   "p95ErrMs": 0.004409333088360108
+  },
+  {
+   "condition": "room reverb RT60 0.6 s",
+   "group": "acoustics",
+   "len": 5,
+   "n": 122,
+   "matched": 120,
+   "correct": 120,
+   "wrong": 0,
+   "medErrMs": 1.8417266187031973,
+   "p95ErrMs": 4.848484848483884
+  },
+  {
+   "condition": "room reverb RT60 0.6 s",
+   "group": "acoustics",
+   "len": 10,
+   "n": 121,
+   "matched": 121,
+   "correct": 121,
+   "wrong": 0,
+   "medErrMs": 1.9251336898390372,
+   "p95ErrMs": 3.986531986535327
+  },
+  {
+   "condition": "room reverb RT60 0.6 s",
+   "group": "acoustics",
+   "len": 20,
+   "n": 119,
+   "matched": 119,
+   "correct": 119,
+   "wrong": 0,
+   "medErrMs": 1.9577039274923498,
+   "p95ErrMs": 3.5107913669064716
+  },
+  {
+   "condition": "room reverb RT60 0.6 s",
+   "group": "acoustics",
+   "len": 30,
+   "n": 118,
+   "matched": 118,
+   "correct": 118,
+   "wrong": 0,
+   "medErrMs": 1.9807897545363533,
+   "p95ErrMs": 3.4057649667404535
+  },
+  {
+   "condition": "clock skew +100 ppm",
+   "group": "drift",
+   "len": 5,
+   "n": 122,
+   "matched": 122,
+   "correct": 122,
+   "wrong": 0,
+   "medErrMs": 2.0945378151221874,
+   "p95ErrMs": 5.5512048193291506
+  },
+  {
+   "condition": "clock skew +100 ppm",
+   "group": "drift",
+   "len": 10,
+   "n": 121,
+   "matched": 121,
+   "correct": 121,
+   "wrong": 0,
+   "medErrMs": 1.9538239538523516,
+   "p95ErrMs": 5.446070460721736
+  },
+  {
+   "condition": "clock skew +100 ppm",
+   "group": "drift",
+   "len": 20,
+   "n": 119,
+   "matched": 119,
+   "correct": 119,
+   "wrong": 0,
+   "medErrMs": 1.9049390338342214,
+   "p95ErrMs": 5.2026840287295455
+  },
+  {
+   "condition": "clock skew +100 ppm",
+   "group": "drift",
+   "len": 30,
+   "n": 117,
+   "matched": 117,
+   "correct": 117,
+   "wrong": 0,
+   "medErrMs": 1.9304731119607412,
+   "p95ErrMs": 4.986666666638446
+  },
+  {
+   "condition": "living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",
+   "group": "combined",
+   "len": 5,
+   "n": 122,
+   "matched": 76,
+   "correct": 76,
+   "wrong": 0,
+   "medErrMs": 2.1238938053100664,
+   "p95ErrMs": 6.857142857141087
+  },
+  {
+   "condition": "living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",
+   "group": "combined",
+   "len": 10,
+   "n": 121,
+   "matched": 91,
+   "correct": 91,
+   "wrong": 0,
+   "medErrMs": 2.376237623762748,
+   "p95ErrMs": 9.142857142854783
+  },
+  {
+   "condition": "living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",
+   "group": "combined",
+   "len": 20,
+   "n": 119,
+   "matched": 103,
+   "correct": 103,
+   "wrong": 0,
+   "medErrMs": 2.5263157894752757,
+   "p95ErrMs": 6.626262626261824
+  },
+  {
+   "condition": "living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",
+   "group": "combined",
+   "len": 30,
+   "n": 118,
+   "matched": 111,
+   "correct": 111,
+   "wrong": 0,
+   "medErrMs": 2.7350427350433244,
+   "p95ErrMs": 7.630769230768281
+  },
+  {
+   "condition": "living room hard (noise 5 dB + chatter 5 dB)",
+   "group": "combined",
+   "len": 5,
+   "n": 122,
+   "matched": 55,
+   "correct": 55,
+   "wrong": 0,
+   "medErrMs": 2.1176470588233482,
+   "p95ErrMs": 6.447761194035185
+  },
+  {
+   "condition": "living room hard (noise 5 dB + chatter 5 dB)",
+   "group": "combined",
+   "len": 10,
+   "n": 121,
+   "matched": 72,
+   "correct": 72,
+   "wrong": 0,
+   "medErrMs": 2.461538461538555,
+   "p95ErrMs": 7.999999999995566
+  },
+  {
+   "condition": "living room hard (noise 5 dB + chatter 5 dB)",
+   "group": "combined",
+   "len": 20,
+   "n": 119,
+   "matched": 90,
+   "correct": 90,
+   "wrong": 0,
+   "medErrMs": 2.725552050472034,
+   "p95ErrMs": 8.000000000000467
+  },
+  {
+   "condition": "living room hard (noise 5 dB + chatter 5 dB)",
+   "group": "combined",
+   "len": 30,
+   "n": 118,
+   "matched": 98,
+   "correct": 98,
+   "wrong": 0,
+   "medErrMs": 2.637362637363362,
+   "p95ErrMs": 7.013698630138161
+  },
+  {
+   "condition": "different mix: 5.1 AC3 downmix",
+   "group": "version",
+   "len": 5,
+   "n": 122,
+   "matched": 112,
+   "correct": 107,
+   "wrong": 5,
+   "medErrMs": 28.450704225352656,
+   "p95ErrMs": 30.18181818181832
+  },
+  {
+   "condition": "different mix: 5.1 AC3 downmix",
+   "group": "version",
+   "len": 10,
+   "n": 121,
+   "matched": 111,
+   "correct": 108,
+   "wrong": 3,
+   "medErrMs": 28.438095238098256,
+   "p95ErrMs": 29.68944099379324
+  },
+  {
+   "condition": "different mix: 5.1 AC3 downmix",
+   "group": "version",
+   "len": 20,
+   "n": 119,
+   "matched": 112,
+   "correct": 111,
+   "wrong": 1,
+   "medErrMs": 28.378143972245994,
+   "p95ErrMs": 29.513142857144498
+  },
+  {
+   "condition": "different mix: 5.1 AC3 downmix",
+   "group": "version",
+   "len": 30,
+   "n": 118,
+   "matched": 114,
+   "correct": 114,
+   "wrong": 0,
+   "medErrMs": 28.396069538923662,
+   "p95ErrMs": 39.88073941562263
+  },
+  {
+   "condition": "different mix: 5.1 downmix in living room",
+   "group": "version",
+   "len": 5,
+   "n": 122,
+   "matched": 82,
+   "correct": 74,
+   "wrong": 8,
+   "medErrMs": 31.058823529412273,
+   "p95ErrMs": 35.692307692314145
+  },
+  {
+   "condition": "different mix: 5.1 downmix in living room",
+   "group": "version",
+   "len": 10,
+   "n": 121,
+   "matched": 89,
+   "correct": 84,
+   "wrong": 5,
+   "medErrMs": 30.89655172413985,
+   "p95ErrMs": 34.285714285711975
+  },
+  {
+   "condition": "different mix: 5.1 downmix in living room",
+   "group": "version",
+   "len": 20,
+   "n": 119,
+   "matched": 105,
+   "correct": 98,
+   "wrong": 7,
+   "medErrMs": 30.694736842104632,
+   "p95ErrMs": 33.090909090917236
+  },
+  {
+   "condition": "different mix: 5.1 downmix in living room",
+   "group": "version",
+   "len": 30,
+   "n": 118,
+   "matched": 103,
+   "correct": 97,
+   "wrong": 6,
+   "medErrMs": 30.62686567163786,
+   "p95ErrMs": 32.000000000001805
+  },
+  {
+   "condition": "music+effects only (no dialogue)",
+   "group": "version",
+   "len": 5,
+   "n": 122,
+   "matched": 117,
+   "correct": 117,
+   "wrong": 0,
+   "medErrMs": 0.022857142857089587,
+   "p95ErrMs": 0.27745664739881337
+  },
+  {
+   "condition": "music+effects only (no dialogue)",
+   "group": "version",
+   "len": 10,
+   "n": 121,
+   "matched": 119,
+   "correct": 119,
+   "wrong": 0,
+   "medErrMs": 0.028135990621320866,
+   "p95ErrMs": 0.19512195121951237
+  },
+  {
+   "condition": "music+effects only (no dialogue)",
+   "group": "version",
+   "len": 20,
+   "n": 119,
+   "matched": 119,
+   "correct": 119,
+   "wrong": 0,
+   "medErrMs": 0.032653061224529704,
+   "p95ErrMs": 0.11196641007699441
+  },
+  {
+   "condition": "music+effects only (no dialogue)",
+   "group": "version",
+   "len": 30,
+   "n": 118,
+   "matched": 118,
+   "correct": 118,
+   "wrong": 0,
+   "medErrMs": 0.03464453265969608,
+   "p95ErrMs": 0.0713795470144419
+  },
+  {
+   "condition": "offset 2 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 5,
+   "n": 121,
+   "matched": 77,
+   "correct": 77,
+   "wrong": 0,
+   "medErrMs": 2.5806451612888637,
+   "p95ErrMs": 8.533333333341275
+  },
+  {
+   "condition": "offset 2 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 10,
+   "n": 120,
+   "matched": 88,
+   "correct": 88,
+   "wrong": 0,
+   "medErrMs": 2.7586206896552667,
+   "p95ErrMs": 7.529411764701788
+  },
+  {
+   "condition": "offset 2 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 20,
+   "n": 119,
+   "matched": 106,
+   "correct": 106,
+   "wrong": 0,
+   "medErrMs": 2.8354430379771145,
+   "p95ErrMs": 7.849056603773885
+  },
+  {
+   "condition": "offset 2 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 30,
+   "n": 117,
+   "matched": 111,
+   "correct": 111,
+   "wrong": 0,
+   "medErrMs": 2.666666666666373,
+   "p95ErrMs": 7.288888888894451
+  },
+  {
+   "condition": "offset 5 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 5,
+   "n": 122,
+   "matched": 72,
+   "correct": 72,
+   "wrong": 0,
+   "medErrMs": 4.800000000003024,
+   "p95ErrMs": 8.296296296290251
+  },
+  {
+   "condition": "offset 5 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 10,
+   "n": 121,
+   "matched": 88,
+   "correct": 88,
+   "wrong": 0,
+   "medErrMs": 4.977777777781078,
+   "p95ErrMs": 8.170212765960194
+  },
+  {
+   "condition": "offset 5 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 20,
+   "n": 119,
+   "matched": 103,
+   "correct": 103,
+   "wrong": 0,
+   "medErrMs": 4.970414201182827,
+   "p95ErrMs": 7.612903225806988
+  },
+  {
+   "condition": "offset 5 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 30,
+   "n": 117,
+   "matched": 109,
+   "correct": 109,
+   "wrong": 0,
+   "medErrMs": 5.070422535212948,
+   "p95ErrMs": 8.000000000002672
+  },
+  {
+   "condition": "offset 15 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 5,
+   "n": 121,
+   "matched": 76,
+   "correct": 76,
+   "wrong": 0,
+   "medErrMs": 5.333333333327417,
+   "p95ErrMs": 8.000000000004448
+  },
+  {
+   "condition": "offset 15 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 10,
+   "n": 120,
+   "matched": 90,
+   "correct": 90,
+   "wrong": 0,
+   "medErrMs": 5.033112582800925,
+   "p95ErrMs": 7.703703703727527
+  },
+  {
+   "condition": "offset 15 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 20,
+   "n": 119,
+   "matched": 99,
+   "correct": 99,
+   "wrong": 0,
+   "medErrMs": 5.288135593236376,
+   "p95ErrMs": 7.098591549310029
+  },
+  {
+   "condition": "offset 15 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 30,
+   "n": 117,
+   "matched": 106,
+   "correct": 106,
+   "wrong": 0,
+   "medErrMs": 5.121951219454246,
+   "p95ErrMs": 6.429447852692505
+  },
+  {
+   "condition": "offset 30 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 5,
+   "n": 122,
+   "matched": 79,
+   "correct": 79,
+   "wrong": 0,
+   "medErrMs": 2.133333333336651,
+   "p95ErrMs": 9.454545454545382
+  },
+  {
+   "condition": "offset 30 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 10,
+   "n": 121,
+   "matched": 93,
+   "correct": 93,
+   "wrong": 0,
+   "medErrMs": 2.609929078015938,
+   "p95ErrMs": 6.819672131147314
+  },
+  {
+   "condition": "offset 30 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 20,
+   "n": 119,
+   "matched": 105,
+   "correct": 105,
+   "wrong": 0,
+   "medErrMs": 2.5945945945977655,
+   "p95ErrMs": 5.565217391300337
+  },
+  {
+   "condition": "offset 30 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 30,
+   "n": 118,
+   "matched": 111,
+   "correct": 111,
+   "wrong": 0,
+   "medErrMs": 2.7686116700209595,
+   "p95ErrMs": 5.714285714287115
+  },
+  {
+   "condition": "offset 60 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 5,
+   "n": 122,
+   "matched": 75,
+   "correct": 75,
+   "wrong": 0,
+   "medErrMs": 2.536585365859878,
+   "p95ErrMs": 9.454545454538277
+  },
+  {
+   "condition": "offset 60 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 10,
+   "n": 121,
+   "matched": 90,
+   "correct": 90,
+   "wrong": 0,
+   "medErrMs": 2.9090909090925265,
+   "p95ErrMs": 8.000000000009777
+  },
+  {
+   "condition": "offset 60 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 20,
+   "n": 119,
+   "matched": 106,
+   "correct": 106,
+   "wrong": 0,
+   "medErrMs": 2.8976377952858456,
+   "p95ErrMs": 9.000000000000341
+  },
+  {
+   "condition": "offset 60 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 30,
+   "n": 118,
+   "matched": 112,
+   "correct": 112,
+   "wrong": 0,
+   "medErrMs": 2.9462915601072837,
+   "p95ErrMs": 8.000000000002672
+  },
+  {
+   "condition": "offset 300 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 5,
+   "n": 122,
+   "matched": 76,
+   "correct": 76,
+   "wrong": 0,
+   "medErrMs": 2.488888888933616,
+   "p95ErrMs": 7.1529411764572615
+  },
+  {
+   "condition": "offset 300 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 10,
+   "n": 121,
+   "matched": 91,
+   "correct": 91,
+   "wrong": 0,
+   "medErrMs": 2.4727272726750016,
+   "p95ErrMs": 6.399999999985084
+  },
+  {
+   "condition": "offset 300 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 20,
+   "n": 119,
+   "matched": 105,
+   "correct": 105,
+   "wrong": 0,
+   "medErrMs": 2.4746666666146666,
+   "p95ErrMs": 5.647058823512907
+  },
+  {
+   "condition": "offset 300 s (other-movie intro) + living room",
+   "group": "offset",
+   "len": 30,
+   "n": 118,
+   "matched": 111,
+   "correct": 111,
+   "wrong": 0,
+   "medErrMs": 2.5134099616366257,
+   "p95ErrMs": 6.117647058715647
+  },
+  {
+   "condition": "alternate cut: +18 s intro, 20 s scene removed at 300 s",
+   "group": "version",
+   "len": 5,
+   "n": 118,
+   "matched": 76,
+   "correct": 76,
+   "wrong": 0,
+   "medErrMs": 2.2857142857144463,
+   "p95ErrMs": 8.444444444446475
+  },
+  {
+   "condition": "alternate cut: +18 s intro, 20 s scene removed at 300 s",
+   "group": "version",
+   "len": 10,
+   "n": 117,
+   "matched": 87,
+   "correct": 87,
+   "wrong": 0,
+   "medErrMs": 2.42424242424244,
+   "p95ErrMs": 7.249999999997314
+  },
+  {
+   "condition": "alternate cut: +18 s intro, 20 s scene removed at 300 s",
+   "group": "version",
+   "len": 20,
+   "n": 113,
+   "matched": 95,
+   "correct": 95,
+   "wrong": 0,
+   "medErrMs": 2.5599999999998957,
+   "p95ErrMs": 5.866666666669573
+  },
+  {
+   "condition": "alternate cut: +18 s intro, 20 s scene removed at 300 s",
+   "group": "version",
+   "len": 30,
+   "n": 109,
+   "matched": 102,
+   "correct": 102,
+   "wrong": 0,
+   "medErrMs": 2.535519125682839,
+   "p95ErrMs": 5.432558139538912
+  },
+  {
+   "condition": "Sintel: clean digital",
+   "group": "second film",
+   "len": 5,
+   "n": 147,
+   "matched": 147,
+   "correct": 147,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "Sintel: clean digital",
+   "group": "second film",
+   "len": 10,
+   "n": 147,
+   "matched": 147,
+   "correct": 147,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "Sintel: clean digital",
+   "group": "second film",
+   "len": 20,
+   "n": 145,
+   "matched": 145,
+   "correct": 145,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "Sintel: clean digital",
+   "group": "second film",
+   "len": 30,
+   "n": 143,
+   "matched": 143,
+   "correct": 143,
+   "wrong": 0,
+   "medErrMs": 0,
+   "p95ErrMs": 0
+  },
+  {
+   "condition": "Sintel: living room",
+   "group": "second film",
+   "len": 5,
+   "n": 147,
+   "matched": 74,
+   "correct": 74,
+   "wrong": 0,
+   "medErrMs": 2.642201834863007,
+   "p95ErrMs": 9.552238805969946
+  },
+  {
+   "condition": "Sintel: living room",
+   "group": "second film",
+   "len": 10,
+   "n": 147,
+   "matched": 100,
+   "correct": 100,
+   "wrong": 0,
+   "medErrMs": 2.9554140127406554,
+   "p95ErrMs": 8.269662921346287
+  },
+  {
+   "condition": "Sintel: living room",
+   "group": "second film",
+   "len": 20,
+   "n": 145,
+   "matched": 117,
+   "correct": 117,
+   "wrong": 0,
+   "medErrMs": 3.142857142857431,
+   "p95ErrMs": 8.900662251655683
+  },
+  {
+   "condition": "Sintel: living room",
+   "group": "second film",
+   "len": 30,
+   "n": 143,
+   "matched": 124,
+   "correct": 124,
+   "wrong": 0,
+   "medErrMs": 3.2820512820523784,
+   "p95ErrMs": 9.06666666666322
+  },
+  {
+   "condition": "Sintel: living room hard",
+   "group": "second film",
+   "len": 5,
+   "n": 147,
+   "matched": 48,
+   "correct": 48,
+   "wrong": 0,
+   "medErrMs": 2.8235294117715006,
+   "p95ErrMs": 12.952380952379187
+  },
+  {
+   "condition": "Sintel: living room hard",
+   "group": "second film",
+   "len": 10,
+   "n": 147,
+   "matched": 68,
+   "correct": 68,
+   "wrong": 0,
+   "medErrMs": 3.25423728813668,
+   "p95ErrMs": 11.851851851845284
+  },
+  {
+   "condition": "Sintel: living room hard",
+   "group": "second film",
+   "len": 20,
+   "n": 145,
+   "matched": 91,
+   "correct": 91,
+   "wrong": 0,
+   "medErrMs": 3.230769230762794,
+   "p95ErrMs": 11.428571428571592
+  },
+  {
+   "condition": "Sintel: living room hard",
+   "group": "second film",
+   "len": 30,
+   "n": 143,
+   "matched": 103,
+   "correct": 103,
+   "wrong": 0,
+   "medErrMs": 2.9999999999996696,
+   "p95ErrMs": 10.033898305076775
+  },
+  {
+   "condition": "NEG: Sintel queried against ToS",
+   "group": "negative",
+   "len": 5,
+   "n": 147,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: Sintel queried against ToS",
+   "group": "negative",
+   "len": 10,
+   "n": 147,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: Sintel queried against ToS",
+   "group": "negative",
+   "len": 20,
+   "n": 145,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: Sintel queried against ToS",
+   "group": "negative",
+   "len": 30,
+   "n": 143,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: Sintel living room vs ToS",
+   "group": "negative",
+   "len": 5,
+   "n": 147,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: Sintel living room vs ToS",
+   "group": "negative",
+   "len": 10,
+   "n": 147,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: Sintel living room vs ToS",
+   "group": "negative",
+   "len": 20,
+   "n": 145,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: Sintel living room vs ToS",
+   "group": "negative",
+   "len": 30,
+   "n": 143,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: ToS queried against Sintel",
+   "group": "negative",
+   "len": 5,
+   "n": 122,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: ToS queried against Sintel",
+   "group": "negative",
+   "len": 10,
+   "n": 121,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: ToS queried against Sintel",
+   "group": "negative",
+   "len": 20,
+   "n": 119,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: ToS queried against Sintel",
+   "group": "negative",
+   "len": 30,
+   "n": 118,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: ToS living room vs Sintel",
+   "group": "negative",
+   "len": 5,
+   "n": 122,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: ToS living room vs Sintel",
+   "group": "negative",
+   "len": 10,
+   "n": 121,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: ToS living room vs Sintel",
+   "group": "negative",
+   "len": 20,
+   "n": 119,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: ToS living room vs Sintel",
+   "group": "negative",
+   "len": 30,
+   "n": 118,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: pink noise vs ToS",
+   "group": "negative",
+   "len": 5,
+   "n": 19,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: pink noise vs ToS",
+   "group": "negative",
+   "len": 10,
+   "n": 19,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: pink noise vs ToS",
+   "group": "negative",
+   "len": 20,
+   "n": 17,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  },
+  {
+   "condition": "NEG: pink noise vs ToS",
+   "group": "negative",
+   "len": 30,
+   "n": 15,
+   "matched": 0,
+   "correct": 0,
+   "wrong": 0,
+   "medErrMs": null,
+   "p95ErrMs": null
+  }
+ ],
+ "historyRows": [
+  {
+   "D": 0,
+   "start": 60,
+   "wFirst": 3
+  },
+  {
+   "D": 0,
+   "start": 150,
+   "wFirst": 3
+  },
+  {
+   "D": 0,
+   "start": 200,
+   "wFirst": 3
+  },
+  {
+   "D": 0,
+   "start": 300,
+   "wFirst": 3
+  },
+  {
+   "D": 0,
+   "start": 400,
+   "wFirst": 3
+  },
+  {
+   "D": 0,
+   "start": 550,
+   "wFirst": 14
+  },
+  {
+   "D": 2,
+   "start": 60,
+   "wFirst": 8
+  },
+  {
+   "D": 2,
+   "start": 150,
+   "wFirst": 3
+  },
+  {
+   "D": 2,
+   "start": 200,
+   "wFirst": 3
+  },
+  {
+   "D": 2,
+   "start": 300,
+   "wFirst": 4
+  },
+  {
+   "D": 2,
+   "start": 400,
+   "wFirst": 5
+  },
+  {
+   "D": 2,
+   "start": 550,
+   "wFirst": 15
+  },
+  {
+   "D": 5,
+   "start": 60,
+   "wFirst": 13
+  },
+  {
+   "D": 5,
+   "start": 150,
+   "wFirst": 6
+  },
+  {
+   "D": 5,
+   "start": 200,
+   "wFirst": 6
+  },
+  {
+   "D": 5,
+   "start": 300,
+   "wFirst": 17
+  },
+  {
+   "D": 5,
+   "start": 400,
+   "wFirst": 6
+  },
+  {
+   "D": 5,
+   "start": 550,
+   "wFirst": 15
+  },
+  {
+   "D": 15,
+   "start": 60,
+   "wFirst": 42
+  },
+  {
+   "D": 15,
+   "start": 150,
+   "wFirst": 17
+  },
+  {
+   "D": 15,
+   "start": 200,
+   "wFirst": 17
+  },
+  {
+   "D": 15,
+   "start": 300,
+   "wFirst": 27
+  },
+  {
+   "D": 15,
+   "start": 400,
+   "wFirst": 18
+  },
+  {
+   "D": 15,
+   "start": 550,
+   "wFirst": 18
+  },
+  {
+   "D": 30,
+   "start": 60,
+   "wFirst": 42
+  },
+  {
+   "D": 30,
+   "start": 150,
+   "wFirst": 35
+  },
+  {
+   "D": 30,
+   "start": 200,
+   "wFirst": 42
+  },
+  {
+   "D": 30,
+   "start": 300,
+   "wFirst": 34
+  },
+  {
+   "D": 30,
+   "start": 400,
+   "wFirst": 31
+  },
+  {
+   "D": 30,
+   "start": 550,
+   "wFirst": 31
+  },
+  {
+   "D": 60,
+   "start": 60,
+   "wFirst": 72
+  },
+  {
+   "D": 60,
+   "start": 150,
+   "wFirst": 61
+  },
+  {
+   "D": 60,
+   "start": 200,
+   "wFirst": 86
+  },
+  {
+   "D": 60,
+   "start": 300,
+   "wFirst": 63
+  },
+  {
+   "D": 60,
+   "start": 400,
+   "wFirst": 62
+  },
+  {
+   "D": 60,
+   "start": 550,
+   "wFirst": 61
+  }
+ ],
+ "negMaxScore": 10,
+ "negMaxRatio": 2.3333333333333335
+}

@@ -45,3 +45,9 @@ Format: ID · status · decision · why · trade-offs. Status: **Proposed** (awa
 - **Requires:** fine refinement (onset-envelope correlation) as a standard step, per-device output-delay
   calibration (Bluetooth!), and min-RTT clock sync. FaceTime's own 150–300 ms voice delay is outside our control.
 - Supersedes the earlier ≤ 250 ms / ≤ 500 ms proposal. Claims are made only from measured results.
+
+### D-009 · Accepted · Fingerprint tuning and evidence pooling (from Phase 1A)
+- peaksPerBlock 30 and fanout 10 (~400 landmarks/s ≈ 3 KB/s per device). Match thresholds: score ≥ 12, ratio ≥ 3.
+- The matcher pools evidence over a **growing window of up to 30 s** while the offset is stable, instead of fixed 10 s
+  windows. In harsh synthetic noise this lifts the success rate from 75% to 94% per window with zero wrong matches.
+- Fine refinement (onset-envelope correlation) is **not needed**: landmark offsets already have 2–5 ms median error.

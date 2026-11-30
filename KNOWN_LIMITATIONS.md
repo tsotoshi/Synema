@@ -15,3 +15,6 @@ _Expected limitations from research. Each one moves to "confirmed" or "resolved"
 | L9 | TV playback cannot be controlled or read; TV pauses must be signalled manually in MVP | By design | "TV paused" button; Phase 4 inference; Phase 6 TV APIs |
 | L10 | Bluetooth output adds 150–300 ms not seen by tab capture | Fundamental | Per-device output-delay setting |
 | L11 | Each streaming site needs a tested adapter | By design | Generic HTML5 adapter first; per-site table |
+| L12 | Loud constant noise near the mic (fan, AC) causes "no match" in quiet scenes. Measured: no *wrong* matches | Measured (Phase 1A, synthetic) | Pool up to 30 s; coast; real-room numbers in 1B |
+| L13 | Between differently produced mixes (e.g. 5.1 vs stereo) the "true" alignment itself varies by 30–130 ms | Measured (ToS) | Inherent; still within the 250 ms acceptance limit |
+| L14 | Speed-changed or dubbed versions not yet tested | Untested | Phase 4 |
