@@ -29,8 +29,8 @@ Baseline comparison against audfprint.
 
 ## Phase 1B — Real-world microphone experiment ⬜ (M)
 **Setup:** TV plays a Blender movie (YouTube app on the TV, or AirPlay from the Mac mini). MacBook plays
-the downloaded file in `apps/harness-player` (localhost, **headphones on**). iPhone runs
-`apps/listener` (HTTPS).
+the downloaded file in `apps/harness-player` (**headphones on**). iPhone runs
+`apps/listener`. Both are served by a small Node server on the MacBook, made HTTPS via a Cloudflare quick tunnel.
 - **1B-i (offline):** the listener records a 2–3 min WAV (dev-only, stays on your devices) and shares it to
   the Mac via AirDrop. The CLI matches it against the file and reports where the TV was. This isolates
   "does iPhone Safari mic audio match" from any networking.
@@ -52,7 +52,7 @@ rate-nudge, seek, cooldown, confidence gate), Sync Now button. Still runs locall
 no correction under low confidence. Per-site support table filled with tested results.
 
 ## Phase 3 — Remote synchronization ⬜ (S–M)
-Supabase Realtime broadcast channel per room (unguessable 128-bit room ID + short invite code), device
+Cloudflare Worker + Durable Object per room (unguessable 128-bit room ID + short invite code), device
 roles, clock-offset pings, reconnection. **Free tier only.**
 **Gate → 4:** a real session MA ↔ Vancouver: initial sync < 15 s (small offsets), held within 250–500 ms
 for one full film, recovers from a network drop.
@@ -82,7 +82,8 @@ store publishing, trademark/patent review.
 ## Running costs (estimate)
 | Item | Cost |
 |---|---|
-| Supabase free tier (200 connections, 2M messages/mo; ~1 msg/s/device ≈ 15k msgs per movie) | $0 |
+| Cloudflare Workers free plan + Durable Objects (~1 msg/s/device ≈ 15k msgs per movie) | $0 |
+| Cloudflare quick tunnel for Phase 1B (no account) | $0 |
 | Vercel Hobby (static listener page; non-commercial use only) | $0 |
 | Chrome extension: load unpacked for testing / Web Store listing | $0 / $5 one-time |
 | Apple Developer Program (only at Phase 8 native app) | $99/yr |

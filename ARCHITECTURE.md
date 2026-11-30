@@ -13,7 +13,7 @@
                                     │ fingerprints  │                                 │
                                     ▼ (≈1 KB/s)     └──────────────▲─────────────────┘
                            ┌──────────────────────────────────────┴┐
-                           │ Relay: Supabase Realtime broadcast     │
+                           │ Relay: Cloudflare Worker + Durable Obj │
                            │ (no audio, no matching, no storage)    │
                            └────────────────────────────────────────┘
 ```
@@ -28,7 +28,7 @@
 | `engine/sync` | anywhere | Turns matches + clocks + player state into decisions: none / rate-nudge / seek / pause, with hysteresis and cooldowns | matcher |
 | `capture/*` | browser | **Audio sources** behind one interface: `MicSource`, `TabCaptureSource`, `MediaElementSource`, `FileSource` (tests) | Web Audio |
 | `adapters/*` | content script | **Player adapters**: `detect()`, `getState()`, `play/pause`, `seek`, `setRate`. `html5-generic` first, then site adapters as each is tested | DOM |
-| `transport/*` | browser | `LocalTransport` (same page / BroadcastChannel), `SupabaseTransport`. Plus clock-sync pings | — |
+| `transport/*` | browser | `LocalTransport` (BroadcastChannel), `WebSocketTransport` (MacBook Node relay in 1B, Cloudflare Durable Object in 3). Plus clock-sync pings | — |
 | `apps/listener` | iPhone Safari | Mic capture → fingerprints → transport. Big "TV paused" button | engine, capture, transport |
 | `apps/harness-player` | MacBook Chrome (localhost) | Phase 1B controlled side **without** an extension: plays a local test file in `<video>`, taps audio via `MediaElementSource` | engine, capture |
 | `apps/extension` | Chrome MV3 | Production controlled side | all |

@@ -23,11 +23,13 @@ Format: ID · status · decision · why · trade-offs. Status: **Proposed** (awa
 - **Why:** survives pauses/seeks, turns into a movie index over time, and makes corrections a direct
   calculation.
 
-### D-005 · Proposed · Supabase Realtime broadcast as the relay (from Phase 1B-ii)
-- **Why:** you already know it, the free tier is ample, and it works from HTTPS pages (a LAN WebSocket
-  from an HTTPS iPhone page would be blocked as mixed content).
-- **Alternatives:** Cloudflare Durable Objects / PartyKit (also cheap, new to you), WebRTC data channel
-  (still needs signaling; marginal latency gain we don't need).
+### D-005 · Proposed · Relay: local Node server + Cloudflare quick tunnel (Phase 1B); Cloudflare Workers + Durable Object (Phase 3)
+- **Why:** the relay only passes small messages (no database). The owner has no free Supabase project slots left.
+  Phase 1B: a small Node server on the MacBook serves the pages and the WebSocket relay. `cloudflared tunnel --url`
+  (no account) provides the HTTPS the iPhone mic requires. Phase 3: one Durable Object per room on the Workers
+  free plan, with no project-count limit.
+- **Alternatives:** Supabase Realtime (no free slot), Ably/Pusher free tiers, WebRTC via the public PeerJS
+  server (no SLA), Mac mini + named tunnel (must stay online). Transport is pluggable, so this is easy to change.
 
 ### D-006 · Proposed · Vite + vanilla TypeScript for PoC pages; no Next.js until Phase 5
 - **Why:** these pages are static. Next.js adds SSR/routing we don't need.

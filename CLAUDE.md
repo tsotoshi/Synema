@@ -17,6 +17,6 @@ tab audio and adjusts an HTML5 player.
 - Test media: CC-BY / public-domain only (Blender open movies, Internet Archive PD), downloaded by script and gitignored.
 - Engine (`packages/engine`) is pure TypeScript with no DOM and no dependencies. Capture sources, player adapters and transports are pluggable.
 - Only claim a streaming site is supported after it is tested and recorded in `TEST_RESULTS.md`.
-- No paid services or deployments without owner approval. Free tiers (Supabase, Vercel Hobby) need a heads-up.
+- No paid services or deployments without owner approval. Free tiers (Cloudflare, Vercel Hobby; no Supabase slots left) need a heads-up.
 - Update the docs when decisions or results change. Keep this file short.
 - Explain things to the owner in plain English.
