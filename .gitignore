@@ -4,3 +4,4 @@ test-media/
 recordings/
 *.wav
 .env*
+*.log

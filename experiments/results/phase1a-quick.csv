@@ -1,0 +1,1867 @@
+condition,len,q,expected,offset,score,second,ratio,confident
+"clean digital",10,1,0,0.0000,1540,2,770.00,true
+"clean digital",10,16,0,0.0000,1784,3,594.67,true
+"clean digital",10,31,0,0.0000,1645,2,822.50,true
+"clean digital",10,46,0,0.0000,1735,4,433.75,true
+"clean digital",10,61,0,0.0000,1589,5,317.80,true
+"clean digital",10,76,0,0.0000,1810,5,362.00,true
+"clean digital",10,91,0,0.0000,1784,4,446.00,true
+"clean digital",10,106,0,0.0000,1769,14,126.36,true
+"clean digital",10,121,0,0.0000,1784,3,594.67,true
+"clean digital",10,136,0,0.0000,1775,4,443.75,true
+"clean digital",10,151,0,0.0000,1755,2,877.50,true
+"clean digital",10,166,0,0.0000,1803,4,450.75,true
+"clean digital",10,181,0,0.0000,1805,7,257.86,true
+"clean digital",10,196,0,0.0000,1639,3,546.33,true
+"clean digital",10,211,0,0.0000,1760,3,586.67,true
+"clean digital",10,226,0,0.0000,1500,4,375.00,true
+"clean digital",10,241,0,0.0000,1660,3,553.33,true
+"clean digital",10,256,0,0.0000,1720,4,430.00,true
+"clean digital",10,271,0,0.0000,1785,5,357.00,true
+"clean digital",10,286,0,0.0000,1472,7,210.29,true
+"clean digital",10,301,0,0.0000,1639,18,91.06,true
+"clean digital",10,316,0,0.0000,1644,7,234.86,true
+"clean digital",10,331,0,0.0000,1715,7,245.00,true
+"clean digital",10,346,0,0.0000,1746,12,145.50,true
+"clean digital",10,361,0,0.0000,1565,3,521.67,true
+"clean digital",10,376,0,0.0000,1735,25,69.40,true
+"clean digital",10,391,0,0.0000,1770,6,295.00,true
+"clean digital",10,406,0,0.0000,1660,3,553.33,true
+"clean digital",10,421,0,0.0000,1750,51,34.31,true
+"clean digital",10,436,0,0.0000,1765,3,588.33,true
+"clean digital",10,451,0,0.0000,1656,9,184.00,true
+"clean digital",10,466,0,0.0000,1650,14,117.86,true
+"clean digital",10,481,0,0.0000,1810,14,129.29,true
+"clean digital",10,496,0,0.0000,1790,3,596.67,true
+"clean digital",10,511,0,0.0000,1752,37,47.35,true
+"clean digital",10,526,0,0.0000,1407,3,469.00,true
+"clean digital",10,541,0,0.0000,1712,37,46.27,true
+"clean digital",10,556,0,0.0000,1730,8,216.25,true
+"clean digital",10,571,0,0.0000,1770,7,252.86,true
+"clean digital",10,586,0,0.0000,1721,25,68.84,true
+"clean digital",10,601,0,0.0000,1790,45,39.78,true
+"clean digital",10,616,0,0.0000,1814,28,64.79,true
+"clean digital",10,631,0,0.0000,1459,9,162.11,true
+"clean digital",10,646,0,0.0000,1785,24,74.38,true
+"clean digital",10,661,0,0.0000,1824,35,52.11,true
+"clean digital",10,676,0,0.0000,1790,14,127.86,true
+"clean digital",10,691,0,0.0000,1715,9,190.56,true
+"clean digital",10,706,0,0.0000,1805,15,120.33,true
+"clean digital",10,721,0,0.0000,1527,3,509.00,true
+"volume -30 dB",10,1,0,0.0000,1503,2,751.50,true
+"volume -30 dB",10,16,0,0.0000,1784,3,594.67,true
+"volume -30 dB",10,31,0,0.0000,1645,2,822.50,true
+"volume -30 dB",10,46,0,0.0000,1735,4,433.75,true
+"volume -30 dB",10,61,0,0.0000,1589,5,317.80,true
+"volume -30 dB",10,76,0,0.0000,1810,5,362.00,true
+"volume -30 dB",10,91,0,0.0000,1784,4,446.00,true
+"volume -30 dB",10,106,0,0.0000,1769,14,126.36,true
+"volume -30 dB",10,121,0,0.0000,1784,3,594.67,true
+"volume -30 dB",10,136,0,0.0000,1775,4,443.75,true
+"volume -30 dB",10,151,0,0.0000,1755,2,877.50,true
+"volume -30 dB",10,166,0,0.0000,1803,4,450.75,true
+"volume -30 dB",10,181,0,0.0000,1805,7,257.86,true
+"volume -30 dB",10,196,0,0.0000,1639,3,546.33,true
+"volume -30 dB",10,211,0,0.0000,1760,3,586.67,true
+"volume -30 dB",10,226,0,0.0000,1500,4,375.00,true
+"volume -30 dB",10,241,0,0.0000,1660,3,553.33,true
+"volume -30 dB",10,256,0,0.0000,1720,4,430.00,true
+"volume -30 dB",10,271,0,0.0000,1785,5,357.00,true
+"volume -30 dB",10,286,0,0.0000,1472,7,210.29,true
+"volume -30 dB",10,301,0,0.0000,1639,18,91.06,true
+"volume -30 dB",10,316,0,0.0000,1644,7,234.86,true
+"volume -30 dB",10,331,0,0.0000,1715,7,245.00,true
+"volume -30 dB",10,346,0,0.0000,1746,12,145.50,true
+"volume -30 dB",10,361,0,0.0000,1565,3,521.67,true
+"volume -30 dB",10,376,0,0.0000,1735,25,69.40,true
+"volume -30 dB",10,391,0,0.0000,1770,6,295.00,true
+"volume -30 dB",10,406,0,0.0000,1660,3,553.33,true
+"volume -30 dB",10,421,0,0.0000,1750,51,34.31,true
+"volume -30 dB",10,436,0,0.0000,1765,3,588.33,true
+"volume -30 dB",10,451,0,0.0000,1656,9,184.00,true
+"volume -30 dB",10,466,0,0.0000,1650,14,117.86,true
+"volume -30 dB",10,481,0,0.0000,1810,14,129.29,true
+"volume -30 dB",10,496,0,0.0000,1790,3,596.67,true
+"volume -30 dB",10,511,0,0.0000,1752,37,47.35,true
+"volume -30 dB",10,526,0,0.0000,1407,3,469.00,true
+"volume -30 dB",10,541,0,0.0000,1712,37,46.27,true
+"volume -30 dB",10,556,0,0.0000,1730,8,216.25,true
+"volume -30 dB",10,571,0,0.0000,1770,7,252.86,true
+"volume -30 dB",10,586,0,0.0000,1721,25,68.84,true
+"volume -30 dB",10,601,0,0.0000,1790,45,39.78,true
+"volume -30 dB",10,616,0,0.0000,1814,28,64.79,true
+"volume -30 dB",10,631,0,0.0000,1357,9,150.78,true
+"volume -30 dB",10,646,0,0.0000,1561,24,65.04,true
+"volume -30 dB",10,661,0,0.0000,1798,35,51.37,true
+"volume -30 dB",10,676,0,0.0000,1790,14,127.86,true
+"volume -30 dB",10,691,0,0.0000,1715,9,190.56,true
+"volume -30 dB",10,706,0,0.0000,1771,15,118.07,true
+"volume -30 dB",10,721,0,0.0000,1527,3,509.00,true
+"volume +12 dB (clipping)",10,1,0,0.0000,1052,2,526.00,true
+"volume +12 dB (clipping)",10,16,0,0.0000,831,3,277.00,true
+"volume +12 dB (clipping)",10,31,0,-0.0000,801,3,267.00,true
+"volume +12 dB (clipping)",10,46,0,0.0000,1148,3,382.67,true
+"volume +12 dB (clipping)",10,61,0,0.0000,532,3,177.33,true
+"volume +12 dB (clipping)",10,76,0,0.0000,1746,5,349.20,true
+"volume +12 dB (clipping)",10,91,0,0.0000,1647,4,411.75,true
+"volume +12 dB (clipping)",10,106,0,0.0000,1271,10,127.10,true
+"volume +12 dB (clipping)",10,121,0,0.0000,1648,3,549.33,true
+"volume +12 dB (clipping)",10,136,0,0.0000,1545,4,386.25,true
+"volume +12 dB (clipping)",10,151,0,-0.0000,787,3,262.33,true
+"volume +12 dB (clipping)",10,166,0,0.0000,1132,8,141.50,true
+"volume +12 dB (clipping)",10,181,0,0.0000,1622,8,202.75,true
+"volume +12 dB (clipping)",10,196,0,0.0000,821,3,273.67,true
+"volume +12 dB (clipping)",10,211,0,0.0000,257,5,51.40,true
+"volume +12 dB (clipping)",10,226,0,0.0000,1352,4,338.00,true
+"volume +12 dB (clipping)",10,241,0,0.0000,1603,3,534.33,true
+"volume +12 dB (clipping)",10,256,0,0.0000,1499,6,249.83,true
+"volume +12 dB (clipping)",10,271,0,0.0000,1785,5,357.00,true
+"volume +12 dB (clipping)",10,286,0,0.0000,1162,7,166.00,true
+"volume +12 dB (clipping)",10,301,0,0.0000,1408,18,78.22,true
+"volume +12 dB (clipping)",10,316,0,0.0000,1382,7,197.43,true
+"volume +12 dB (clipping)",10,331,0,-0.0000,1004,5,200.80,true
+"volume +12 dB (clipping)",10,346,0,0.0000,1149,10,114.90,true
+"volume +12 dB (clipping)",10,361,0,0.0000,815,2,407.50,true
+"volume +12 dB (clipping)",10,376,0,-0.0000,421,17,24.76,true
+"volume +12 dB (clipping)",10,391,0,0.0000,1432,6,238.67,true
+"volume +12 dB (clipping)",10,406,0,0.0000,1370,3,456.67,true
+"volume +12 dB (clipping)",10,421,0,0.0000,628,49,12.82,true
+"volume +12 dB (clipping)",10,436,0,0.0000,531,5,106.20,true
+"volume +12 dB (clipping)",10,451,0,0.0003,293,8,36.63,true
+"volume +12 dB (clipping)",10,466,0,0.0001,246,5,49.20,true
+"volume +12 dB (clipping)",10,481,0,-0.0001,372,2,186.00,true
+"volume +12 dB (clipping)",10,496,0,-0.0000,311,3,103.67,true
+"volume +12 dB (clipping)",10,511,0,0.0000,965,36,26.81,true
+"volume +12 dB (clipping)",10,526,0,0.0000,572,3,190.67,true
+"volume +12 dB (clipping)",10,541,0,0.0000,1298,37,35.08,true
+"volume +12 dB (clipping)",10,556,0,0.0000,1291,7,184.43,true
+"volume +12 dB (clipping)",10,571,0,-0.0000,396,7,56.57,true
+"volume +12 dB (clipping)",10,586,0,-0.0001,326,16,20.38,true
+"volume +12 dB (clipping)",10,601,0,-0.0000,344,24,14.33,true
+"volume +12 dB (clipping)",10,616,0,0.0002,440,9,48.89,true
+"volume +12 dB (clipping)",10,631,0,0.0000,541,4,135.25,true
+"volume +12 dB (clipping)",10,646,0,0.0000,1041,22,47.32,true
+"volume +12 dB (clipping)",10,661,0,-0.0000,1265,37,34.19,true
+"volume +12 dB (clipping)",10,676,0,0.0000,829,13,63.77,true
+"volume +12 dB (clipping)",10,691,0,0.0000,1611,9,179.00,true
+"volume +12 dB (clipping)",10,706,0,0.0000,1751,15,116.73,true
+"volume +12 dB (clipping)",10,721,0,0.0000,1515,3,505.00,true
+"pink noise SNR 20 dB",10,1,0,0.0000,353,3,117.67,true
+"pink noise SNR 20 dB",10,16,0,0.0000,901,3,300.33,true
+"pink noise SNR 20 dB",10,31,0,0.0000,789,2,394.50,true
+"pink noise SNR 20 dB",10,46,0,-0.0001,167,3,55.67,true
+"pink noise SNR 20 dB",10,61,0,0.0000,130,3,43.33,true
+"pink noise SNR 20 dB",10,76,0,0.0000,25,3,8.33,true
+"pink noise SNR 20 dB",10,91,0,0.0002,74,3,24.67,true
+"pink noise SNR 20 dB",10,106,0,0.0000,633,9,70.33,true
+"pink noise SNR 20 dB",10,121,0,0.0000,14,2,7.00,true
+"pink noise SNR 20 dB",10,136,0,0.0000,26,2,13.00,true
+"pink noise SNR 20 dB",10,151,0,0.0000,696,3,232.00,true
+"pink noise SNR 20 dB",10,166,0,0.0001,260,8,32.50,true
+"pink noise SNR 20 dB",10,181,0,0.0001,237,7,33.86,true
+"pink noise SNR 20 dB",10,196,0,0.0000,527,3,175.67,true
+"pink noise SNR 20 dB",10,211,0,0.0000,1295,4,323.75,true
+"pink noise SNR 20 dB",10,226,0,0.0003,48,3,16.00,true
+"pink noise SNR 20 dB",10,241,0,-0.0000,25,3,8.33,true
+"pink noise SNR 20 dB",10,256,0,0.0019,25,3,8.33,true
+"pink noise SNR 20 dB",10,271,0,0.0000,35,4,8.75,true
+"pink noise SNR 20 dB",10,286,0,0.0000,137,8,17.13,true
+"pink noise SNR 20 dB",10,301,0,0.0000,227,12,18.92,true
+"pink noise SNR 20 dB",10,316,0,0.0000,138,3,46.00,true
+"pink noise SNR 20 dB",10,331,0,-0.0000,437,3,145.67,true
+"pink noise SNR 20 dB",10,346,0,-0.0000,668,10,66.80,true
+"pink noise SNR 20 dB",10,361,0,0.0000,366,3,122.00,true
+"pink noise SNR 20 dB",10,376,0,0.0000,1210,29,41.72,true
+"pink noise SNR 20 dB",10,391,0,-0.0001,545,4,136.25,true
+"pink noise SNR 20 dB",10,406,0,-0.0001,152,3,50.67,true
+"pink noise SNR 20 dB",10,421,0,0.0000,533,7,76.14,true
+"pink noise SNR 20 dB",10,436,0,0.0000,1259,3,419.67,true
+"pink noise SNR 20 dB",10,451,0,0.0000,295,4,73.75,true
+"pink noise SNR 20 dB",10,466,0,0.0000,1131,14,80.79,true
+"pink noise SNR 20 dB",10,481,0,0.0000,1241,11,112.82,true
+"pink noise SNR 20 dB",10,496,0,0.0000,1383,3,461.00,true
+"pink noise SNR 20 dB",10,511,0,-0.0000,404,33,12.24,true
+"pink noise SNR 20 dB",10,526,0,0.0000,557,3,185.67,true
+"pink noise SNR 20 dB",10,541,0,0.0000,306,20,15.30,true
+"pink noise SNR 20 dB",10,556,0,0.0000,171,3,57.00,true
+"pink noise SNR 20 dB",10,571,0,0.0000,1038,7,148.29,true
+"pink noise SNR 20 dB",10,586,0,0.0000,1153,29,39.76,true
+"pink noise SNR 20 dB",10,601,0,0.0000,1277,37,34.51,true
+"pink noise SNR 20 dB",10,616,0,0.0000,935,17,55.00,true
+"pink noise SNR 20 dB",10,631,0,0.0000,74,4,18.50,true
+"pink noise SNR 20 dB",10,646,0,0.0000,54,3,18.00,true
+"pink noise SNR 20 dB",10,661,0,0.0001,161,19,8.47,true
+"pink noise SNR 20 dB",10,676,0,0.0000,508,10,50.80,true
+"pink noise SNR 20 dB",10,691,0,-0.0004,73,6,12.17,true
+"pink noise SNR 20 dB",10,706,0,-0.0004,43,3,14.33,true
+"pink noise SNR 20 dB",10,721,0,-0.0002,66,3,22.00,true
+"pink noise SNR 10 dB",10,1,0,-0.0001,159,3,53.00,true
+"pink noise SNR 10 dB",10,16,0,0.0000,406,3,135.33,true
+"pink noise SNR 10 dB",10,31,0,0.0000,436,2,218.00,true
+"pink noise SNR 10 dB",10,46,0,0.0003,54,3,18.00,true
+"pink noise SNR 10 dB",10,61,0,-0.0005,30,4,7.50,true
+"pink noise SNR 10 dB",10,76,0,357.3280,3,3,1.00,false
+"pink noise SNR 10 dB",10,91,0,0.0012,13,3,4.33,true
+"pink noise SNR 10 dB",10,106,0,-0.0002,170,3,56.67,true
+"pink noise SNR 10 dB",10,121,0,470.9440,3,2,1.50,false
+"pink noise SNR 10 dB",10,136,0,0.0000,4,2,2.00,false
+"pink noise SNR 10 dB",10,151,0,-0.0001,219,3,73.00,true
+"pink noise SNR 10 dB",10,166,0,-0.0021,38,3,12.67,true
+"pink noise SNR 10 dB",10,181,0,-0.0006,27,3,9.00,true
+"pink noise SNR 10 dB",10,196,0,0.0000,228,3,76.00,true
+"pink noise SNR 10 dB",10,211,0,0.0000,762,4,190.50,true
+"pink noise SNR 10 dB",10,226,0,0.0000,4,2,2.00,false
+"pink noise SNR 10 dB",10,241,0,-0.0020,8,3,2.67,false
+"pink noise SNR 10 dB",10,256,0,221.6800,3,2,1.50,false
+"pink noise SNR 10 dB",10,271,0,-0.0053,3,2,1.50,false
+"pink noise SNR 10 dB",10,286,0,-0.0004,39,4,9.75,true
+"pink noise SNR 10 dB",10,301,0,0.0000,83,3,27.67,true
+"pink noise SNR 10 dB",10,316,0,0.0000,35,3,11.67,true
+"pink noise SNR 10 dB",10,331,0,0.0001,161,3,53.67,true
+"pink noise SNR 10 dB",10,346,0,-0.0001,229,3,76.33,true
+"pink noise SNR 10 dB",10,361,0,0.0001,141,2,70.50,true
+"pink noise SNR 10 dB",10,376,0,0.0000,589,22,26.77,true
+"pink noise SNR 10 dB",10,391,0,-0.0002,167,3,55.67,true
+"pink noise SNR 10 dB",10,406,0,0.0008,21,3,7.00,true
+"pink noise SNR 10 dB",10,421,0,0.0001,240,5,48.00,true
+"pink noise SNR 10 dB",10,436,0,0.0000,773,5,154.60,true
+"pink noise SNR 10 dB",10,451,0,0.0000,93,2,46.50,true
+"pink noise SNR 10 dB",10,466,0,-0.0000,584,12,48.67,true
+"pink noise SNR 10 dB",10,481,0,0.0000,566,6,94.33,true
+"pink noise SNR 10 dB",10,496,0,0.0000,929,3,309.67,true
+"pink noise SNR 10 dB",10,511,0,-0.0000,137,8,17.13,true
+"pink noise SNR 10 dB",10,526,0,-0.0001,272,3,90.67,true
+"pink noise SNR 10 dB",10,541,0,0.0000,87,16,5.44,true
+"pink noise SNR 10 dB",10,556,0,-0.0006,29,3,9.67,true
+"pink noise SNR 10 dB",10,571,0,0.0000,487,5,97.40,true
+"pink noise SNR 10 dB",10,586,0,0.0000,645,31,20.81,true
+"pink noise SNR 10 dB",10,601,0,0.0000,616,33,18.67,true
+"pink noise SNR 10 dB",10,616,0,0.0000,411,13,31.62,true
+"pink noise SNR 10 dB",10,631,0,0.0000,4,2,2.00,false
+"pink noise SNR 10 dB",10,646,0,-547.3280,3,3,1.00,false
+"pink noise SNR 10 dB",10,661,0,0.0029,28,4,7.00,true
+"pink noise SNR 10 dB",10,676,0,0.0000,123,7,17.57,true
+"pink noise SNR 10 dB",10,691,0,-0.0048,10,3,3.33,true
+"pink noise SNR 10 dB",10,706,0,-0.0027,6,3,2.00,false
+"pink noise SNR 10 dB",10,721,0,-653.6373,3,2,1.50,false
+"pink noise SNR 5 dB",10,1,0,-0.0004,81,4,20.25,true
+"pink noise SNR 5 dB",10,16,0,0.0000,225,3,75.00,true
+"pink noise SNR 5 dB",10,31,0,0.0001,300,2,150.00,true
+"pink noise SNR 5 dB",10,46,0,0.0000,33,3,11.00,true
+"pink noise SNR 5 dB",10,61,0,-0.0006,25,3,8.33,true
+"pink noise SNR 5 dB",10,76,0,357.3280,3,2,1.50,false
+"pink noise SNR 5 dB",10,91,0,471.1520,3,2,1.50,false
+"pink noise SNR 5 dB",10,106,0,0.0003,61,3,20.33,true
+"pink noise SNR 5 dB",10,121,0,470.9440,3,2,1.50,false
+"pink noise SNR 5 dB",10,136,0,-40.4640,2,2,1.00,false
+"pink noise SNR 5 dB",10,151,0,-0.0004,72,4,18.00,true
+"pink noise SNR 5 dB",10,166,0,-0.0040,12,3,4.00,true
+"pink noise SNR 5 dB",10,181,0,0.0000,5,2,2.50,false
+"pink noise SNR 5 dB",10,196,0,-0.0000,154,3,51.33,true
+"pink noise SNR 5 dB",10,211,0,-0.0000,444,3,148.00,true
+"pink noise SNR 5 dB",10,226,0,-24.1280,2,2,1.00,false
+"pink noise SNR 5 dB",10,241,0,0.0000,5,2,2.50,false
+"pink noise SNR 5 dB",10,256,0,221.6800,3,2,1.50,false
+"pink noise SNR 5 dB",10,271,0,40.4800,2,2,1.00,false
+"pink noise SNR 5 dB",10,286,0,0.0000,17,3,5.67,true
+"pink noise SNR 5 dB",10,301,0,0.0000,53,3,17.67,true
+"pink noise SNR 5 dB",10,316,0,0.0007,23,3,7.67,true
+"pink noise SNR 5 dB",10,331,0,0.0000,79,3,26.33,true
+"pink noise SNR 5 dB",10,346,0,-0.0001,140,3,46.67,true
+"pink noise SNR 5 dB",10,361,0,0.0003,93,3,31.00,true
+"pink noise SNR 5 dB",10,376,0,-0.0000,334,21,15.90,true
+"pink noise SNR 5 dB",10,391,0,0.0000,93,3,31.00,true
+"pink noise SNR 5 dB",10,406,0,0.0000,6,3,2.00,false
+"pink noise SNR 5 dB",10,421,0,0.0000,163,3,54.33,true
+"pink noise SNR 5 dB",10,436,0,-0.0000,509,5,101.80,true
+"pink noise SNR 5 dB",10,451,0,0.0000,42,2,21.00,true
+"pink noise SNR 5 dB",10,466,0,0.0000,336,15,22.40,true
+"pink noise SNR 5 dB",10,481,0,-0.0001,289,4,72.25,true
+"pink noise SNR 5 dB",10,496,0,-0.0000,622,3,207.33,true
+"pink noise SNR 5 dB",10,511,0,0.0003,59,5,11.80,true
+"pink noise SNR 5 dB",10,526,0,-0.0001,186,2,93.00,true
+"pink noise SNR 5 dB",10,541,0,0.0000,42,10,4.20,true
+"pink noise SNR 5 dB",10,556,0,0.0000,5,3,1.67,false
+"pink noise SNR 5 dB",10,571,0,0.0002,262,5,52.40,true
+"pink noise SNR 5 dB",10,586,0,0.0000,338,33,10.24,true
+"pink noise SNR 5 dB",10,601,0,-0.0000,374,25,14.96,true
+"pink noise SNR 5 dB",10,616,0,0.0000,186,8,23.25,true
+"pink noise SNR 5 dB",10,631,0,-0.8480,2,2,1.00,false
+"pink noise SNR 5 dB",10,646,0,-486.3200,3,3,1.00,false
+"pink noise SNR 5 dB",10,661,0,0.0020,8,4,2.00,false
+"pink noise SNR 5 dB",10,676,0,0.0000,58,7,8.29,true
+"pink noise SNR 5 dB",10,691,0,-258.9440,3,3,1.00,false
+"pink noise SNR 5 dB",10,706,0,-640.3680,3,2,1.50,false
+"pink noise SNR 5 dB",10,721,0,-482.8640,3,2,1.50,false
+"pink noise SNR 0 dB",10,1,0,-0.0005,34,3,11.33,true
+"pink noise SNR 0 dB",10,16,0,0.0000,115,3,38.33,true
+"pink noise SNR 0 dB",10,31,0,0.0001,168,3,56.00,true
+"pink noise SNR 0 dB",10,46,0,0.0000,4,2,2.00,false
+"pink noise SNR 0 dB",10,61,0,-0.0013,12,3,4.00,true
+"pink noise SNR 0 dB",10,76,0,144.6240,3,3,1.00,false
+"pink noise SNR 0 dB",10,91,0,295.5840,3,2,1.50,false
+"pink noise SNR 0 dB",10,106,0,0.0015,11,4,2.75,false
+"pink noise SNR 0 dB",10,121,0,117.1360,3,3,1.00,false
+"pink noise SNR 0 dB",10,136,0,462.1440,2,2,1.00,false
+"pink noise SNR 0 dB",10,151,0,0.0000,20,3,6.67,true
+"pink noise SNR 0 dB",10,166,0,0.0000,2,2,1.00,false
+"pink noise SNR 0 dB",10,181,0,259.0400,2,2,1.00,false
+"pink noise SNR 0 dB",10,196,0,0.0002,77,2,38.50,true
+"pink noise SNR 0 dB",10,211,0,0.0000,201,3,67.00,true
+"pink noise SNR 0 dB",10,226,0,162.6880,2,2,1.00,false
+"pink noise SNR 0 dB",10,241,0,350.9440,3,3,1.00,false
+"pink noise SNR 0 dB",10,256,0,226.8640,2,2,1.00,false
+"pink noise SNR 0 dB",10,271,0,98.0000,3,2,1.50,false
+"pink noise SNR 0 dB",10,286,0,0.0000,4,2,2.00,false
+"pink noise SNR 0 dB",10,301,0,-0.0027,18,3,6.00,true
+"pink noise SNR 0 dB",10,316,0,0.0000,11,3,3.67,true
+"pink noise SNR 0 dB",10,331,0,0.0005,30,4,7.50,true
+"pink noise SNR 0 dB",10,346,0,0.0003,62,3,20.67,true
+"pink noise SNR 0 dB",10,361,0,0.0000,43,2,21.50,true
+"pink noise SNR 0 dB",10,376,0,0.0006,157,7,22.43,true
+"pink noise SNR 0 dB",10,391,0,0.0000,43,3,14.33,true
+"pink noise SNR 0 dB",10,406,0,305.2320,3,2,1.50,false
+"pink noise SNR 0 dB",10,421,0,-0.0002,97,4,24.25,true
+"pink noise SNR 0 dB",10,436,0,0.0000,242,3,80.67,true
+"pink noise SNR 0 dB",10,451,0,0.0000,29,4,7.25,true
+"pink noise SNR 0 dB",10,466,0,-0.0000,163,9,18.11,true
+"pink noise SNR 0 dB",10,481,0,-0.0004,90,4,22.50,true
+"pink noise SNR 0 dB",10,496,0,-0.0001,275,5,55.00,true
+"pink noise SNR 0 dB",10,511,0,0.0000,25,3,8.33,true
+"pink noise SNR 0 dB",10,526,0,0.0000,69,3,23.00,true
+"pink noise SNR 0 dB",10,541,0,0.0000,18,4,4.50,true
+"pink noise SNR 0 dB",10,556,0,-97.6000,3,3,1.00,false
+"pink noise SNR 0 dB",10,571,0,-0.0004,89,4,22.25,true
+"pink noise SNR 0 dB",10,586,0,0.0000,104,11,9.45,true
+"pink noise SNR 0 dB",10,601,0,0.0000,164,21,7.81,true
+"pink noise SNR 0 dB",10,616,0,-0.0004,40,3,13.33,true
+"pink noise SNR 0 dB",10,631,0,-180.8480,2,2,1.00,false
+"pink noise SNR 0 dB",10,646,0,-136.9440,2,2,1.00,false
+"pink noise SNR 0 dB",10,661,0,0.0064,5,3,1.67,false
+"pink noise SNR 0 dB",10,676,0,-0.0008,20,4,5.00,true
+"pink noise SNR 0 dB",10,691,0,-258.9440,2,2,1.00,false
+"pink noise SNR 0 dB",10,706,0,-544.2720,3,2,1.50,false
+"pink noise SNR 0 dB",10,721,0,-218.7040,3,3,1.00,false
+"other-movie chatter SNR 10 dB",10,1,0,0.0000,289,3,96.33,true
+"other-movie chatter SNR 10 dB",10,16,0,0.0000,385,3,128.33,true
+"other-movie chatter SNR 10 dB",10,31,0,0.0000,691,3,230.33,true
+"other-movie chatter SNR 10 dB",10,46,0,-0.0002,290,3,96.67,true
+"other-movie chatter SNR 10 dB",10,61,0,0.0000,236,4,59.00,true
+"other-movie chatter SNR 10 dB",10,76,0,0.0000,344,3,114.67,true
+"other-movie chatter SNR 10 dB",10,91,0,0.0000,416,3,138.67,true
+"other-movie chatter SNR 10 dB",10,106,0,0.0000,1278,14,91.29,true
+"other-movie chatter SNR 10 dB",10,121,0,0.0000,291,4,72.75,true
+"other-movie chatter SNR 10 dB",10,136,0,0.0000,459,4,114.75,true
+"other-movie chatter SNR 10 dB",10,151,0,0.0000,1022,2,511.00,true
+"other-movie chatter SNR 10 dB",10,166,0,0.0000,1134,4,283.50,true
+"other-movie chatter SNR 10 dB",10,181,0,0.0000,1226,4,306.50,true
+"other-movie chatter SNR 10 dB",10,196,0,0.0000,1069,3,356.33,true
+"other-movie chatter SNR 10 dB",10,211,0,-0.0000,1136,5,227.20,true
+"other-movie chatter SNR 10 dB",10,226,0,0.0000,113,4,28.25,true
+"other-movie chatter SNR 10 dB",10,241,0,0.0000,138,3,46.00,true
+"other-movie chatter SNR 10 dB",10,256,0,0.0000,22,3,7.33,true
+"other-movie chatter SNR 10 dB",10,271,0,236.9067,3,3,1.00,false
+"other-movie chatter SNR 10 dB",10,286,0,0.0000,52,3,17.33,true
+"other-movie chatter SNR 10 dB",10,301,0,0.0000,94,3,31.33,true
+"other-movie chatter SNR 10 dB",10,316,0,0.0000,347,4,86.75,true
+"other-movie chatter SNR 10 dB",10,331,0,0.0000,270,3,90.00,true
+"other-movie chatter SNR 10 dB",10,346,0,-0.0001,325,3,108.33,true
+"other-movie chatter SNR 10 dB",10,361,0,0.0000,175,3,58.33,true
+"other-movie chatter SNR 10 dB",10,376,0,0.0000,746,17,43.88,true
+"other-movie chatter SNR 10 dB",10,391,0,0.0000,788,5,157.60,true
+"other-movie chatter SNR 10 dB",10,406,0,0.0000,817,4,204.25,true
+"other-movie chatter SNR 10 dB",10,421,0,-0.0000,1086,31,35.03,true
+"other-movie chatter SNR 10 dB",10,436,0,0.0000,1684,3,561.33,true
+"other-movie chatter SNR 10 dB",10,451,0,0.0000,1122,8,140.25,true
+"other-movie chatter SNR 10 dB",10,466,0,0.0000,1298,17,76.35,true
+"other-movie chatter SNR 10 dB",10,481,0,0.0000,1684,14,120.29,true
+"other-movie chatter SNR 10 dB",10,496,0,0.0000,1732,3,577.33,true
+"other-movie chatter SNR 10 dB",10,511,0,-0.0004,90,6,15.00,true
+"other-movie chatter SNR 10 dB",10,526,0,0.0000,278,6,46.33,true
+"other-movie chatter SNR 10 dB",10,541,0,-0.0001,117,16,7.31,true
+"other-movie chatter SNR 10 dB",10,556,0,0.0000,130,3,43.33,true
+"other-movie chatter SNR 10 dB",10,571,0,0.0001,405,5,81.00,true
+"other-movie chatter SNR 10 dB",10,586,0,0.0000,1441,29,49.69,true
+"other-movie chatter SNR 10 dB",10,601,0,0.0000,1436,47,30.55,true
+"other-movie chatter SNR 10 dB",10,616,0,0.0000,753,24,31.38,true
+"other-movie chatter SNR 10 dB",10,631,0,0.0000,44,3,14.67,true
+"other-movie chatter SNR 10 dB",10,646,0,0.0000,454,7,64.86,true
+"other-movie chatter SNR 10 dB",10,661,0,0.0000,1126,39,28.87,true
+"other-movie chatter SNR 10 dB",10,676,0,0.0000,1550,16,96.88,true
+"other-movie chatter SNR 10 dB",10,691,0,0.0000,892,10,89.20,true
+"other-movie chatter SNR 10 dB",10,706,0,0.0000,381,4,95.25,true
+"other-movie chatter SNR 10 dB",10,721,0,0.0000,428,3,142.67,true
+"other-movie chatter SNR 5 dB",10,1,0,0.0000,264,3,88.00,true
+"other-movie chatter SNR 5 dB",10,16,0,0.0000,186,3,62.00,true
+"other-movie chatter SNR 5 dB",10,31,0,0.0000,546,3,182.00,true
+"other-movie chatter SNR 5 dB",10,46,0,-0.0001,143,3,47.67,true
+"other-movie chatter SNR 5 dB",10,61,0,0.0000,150,4,37.50,true
+"other-movie chatter SNR 5 dB",10,76,0,0.0000,174,5,34.80,true
+"other-movie chatter SNR 5 dB",10,91,0,0.0000,291,3,97.00,true
+"other-movie chatter SNR 5 dB",10,106,0,0.0000,1106,17,65.06,true
+"other-movie chatter SNR 5 dB",10,121,0,0.0000,136,3,45.33,true
+"other-movie chatter SNR 5 dB",10,136,0,0.0000,267,5,53.40,true
+"other-movie chatter SNR 5 dB",10,151,0,0.0000,843,2,421.50,true
+"other-movie chatter SNR 5 dB",10,166,0,0.0000,984,4,246.00,true
+"other-movie chatter SNR 5 dB",10,181,0,0.0000,1028,4,257.00,true
+"other-movie chatter SNR 5 dB",10,196,0,0.0000,920,3,306.67,true
+"other-movie chatter SNR 5 dB",10,211,0,0.0000,934,3,311.33,true
+"other-movie chatter SNR 5 dB",10,226,0,0.0000,82,7,11.71,true
+"other-movie chatter SNR 5 dB",10,241,0,0.0000,96,4,24.00,true
+"other-movie chatter SNR 5 dB",10,256,0,0.0000,7,3,2.33,false
+"other-movie chatter SNR 5 dB",10,271,0,236.9067,3,3,1.00,false
+"other-movie chatter SNR 5 dB",10,286,0,-0.0008,20,3,6.67,true
+"other-movie chatter SNR 5 dB",10,301,0,0.0000,66,3,22.00,true
+"other-movie chatter SNR 5 dB",10,316,0,0.0000,274,3,91.33,true
+"other-movie chatter SNR 5 dB",10,331,0,0.0000,149,3,49.67,true
+"other-movie chatter SNR 5 dB",10,346,0,0.0000,232,3,77.33,true
+"other-movie chatter SNR 5 dB",10,361,0,0.0000,118,3,39.33,true
+"other-movie chatter SNR 5 dB",10,376,0,0.0000,475,15,31.67,true
+"other-movie chatter SNR 5 dB",10,391,0,0.0000,508,5,101.60,true
+"other-movie chatter SNR 5 dB",10,406,0,0.0000,619,4,154.75,true
+"other-movie chatter SNR 5 dB",10,421,0,-0.0000,788,20,39.40,true
+"other-movie chatter SNR 5 dB",10,436,0,0.0000,1630,3,543.33,true
+"other-movie chatter SNR 5 dB",10,451,0,0.0000,884,6,147.33,true
+"other-movie chatter SNR 5 dB",10,466,0,0.0000,1186,17,69.76,true
+"other-movie chatter SNR 5 dB",10,481,0,0.0000,1550,14,110.71,true
+"other-movie chatter SNR 5 dB",10,496,0,0.0000,1676,3,558.67,true
+"other-movie chatter SNR 5 dB",10,511,0,-0.0003,46,4,11.50,true
+"other-movie chatter SNR 5 dB",10,526,0,0.0000,187,6,31.17,true
+"other-movie chatter SNR 5 dB",10,541,0,-0.0003,48,11,4.36,true
+"other-movie chatter SNR 5 dB",10,556,0,0.0000,94,3,31.33,true
+"other-movie chatter SNR 5 dB",10,571,0,0.0001,255,4,63.75,true
+"other-movie chatter SNR 5 dB",10,586,0,0.0000,1269,29,43.76,true
+"other-movie chatter SNR 5 dB",10,601,0,0.0000,1263,50,25.26,true
+"other-movie chatter SNR 5 dB",10,616,0,0.0000,450,18,25.00,true
+"other-movie chatter SNR 5 dB",10,631,0,-0.0008,20,3,6.67,true
+"other-movie chatter SNR 5 dB",10,646,0,0.0000,403,7,57.57,true
+"other-movie chatter SNR 5 dB",10,661,0,-0.0000,908,39,23.28,true
+"other-movie chatter SNR 5 dB",10,676,0,0.0000,1428,16,89.25,true
+"other-movie chatter SNR 5 dB",10,691,0,-0.0000,572,7,81.71,true
+"other-movie chatter SNR 5 dB",10,706,0,0.0000,194,3,64.67,true
+"other-movie chatter SNR 5 dB",10,721,0,0.0000,266,3,88.67,true
+"other-movie chatter SNR 0 dB",10,1,0,0.0001,197,3,65.67,true
+"other-movie chatter SNR 0 dB",10,16,0,0.0000,73,2,36.50,true
+"other-movie chatter SNR 0 dB",10,31,0,0.0000,405,3,135.00,true
+"other-movie chatter SNR 0 dB",10,46,0,-0.0007,72,3,24.00,true
+"other-movie chatter SNR 0 dB",10,61,0,0.0000,80,3,26.67,true
+"other-movie chatter SNR 0 dB",10,76,0,0.0000,106,3,35.33,true
+"other-movie chatter SNR 0 dB",10,91,0,0.0000,158,3,52.67,true
+"other-movie chatter SNR 0 dB",10,106,0,0.0000,914,11,83.09,true
+"other-movie chatter SNR 0 dB",10,121,0,0.0000,74,4,18.50,true
+"other-movie chatter SNR 0 dB",10,136,0,0.0001,162,3,54.00,true
+"other-movie chatter SNR 0 dB",10,151,0,0.0000,673,2,336.50,true
+"other-movie chatter SNR 0 dB",10,166,0,0.0000,669,3,223.00,true
+"other-movie chatter SNR 0 dB",10,181,0,0.0000,773,3,257.67,true
+"other-movie chatter SNR 0 dB",10,196,0,0.0000,684,3,228.00,true
+"other-movie chatter SNR 0 dB",10,211,0,0.0000,727,3,242.33,true
+"other-movie chatter SNR 0 dB",10,226,0,0.0000,45,3,15.00,true
+"other-movie chatter SNR 0 dB",10,241,0,0.0000,62,3,20.67,true
+"other-movie chatter SNR 0 dB",10,256,0,369.6640,3,2,1.50,false
+"other-movie chatter SNR 0 dB",10,271,0,241.9360,3,3,1.00,false
+"other-movie chatter SNR 0 dB",10,286,0,0.0000,6,3,2.00,false
+"other-movie chatter SNR 0 dB",10,301,0,0.0000,36,2,18.00,true
+"other-movie chatter SNR 0 dB",10,316,0,0.0000,179,3,59.67,true
+"other-movie chatter SNR 0 dB",10,331,0,0.0000,63,3,21.00,true
+"other-movie chatter SNR 0 dB",10,346,0,0.0000,173,3,57.67,true
+"other-movie chatter SNR 0 dB",10,361,0,0.0000,73,3,24.33,true
+"other-movie chatter SNR 0 dB",10,376,0,0.0000,256,16,16.00,true
+"other-movie chatter SNR 0 dB",10,391,0,0.0001,251,7,35.86,true
+"other-movie chatter SNR 0 dB",10,406,0,0.0000,392,3,130.67,true
+"other-movie chatter SNR 0 dB",10,421,0,0.0000,649,11,59.00,true
+"other-movie chatter SNR 0 dB",10,436,0,0.0000,1509,3,503.00,true
+"other-movie chatter SNR 0 dB",10,451,0,0.0000,666,5,133.20,true
+"other-movie chatter SNR 0 dB",10,466,0,-0.0000,1050,14,75.00,true
+"other-movie chatter SNR 0 dB",10,481,0,0.0000,1384,14,98.86,true
+"other-movie chatter SNR 0 dB",10,496,0,0.0000,1568,3,522.67,true
+"other-movie chatter SNR 0 dB",10,511,0,0.0000,22,3,7.33,true
+"other-movie chatter SNR 0 dB",10,526,0,0.0000,141,3,47.00,true
+"other-movie chatter SNR 0 dB",10,541,0,-0.0037,13,6,2.17,false
+"other-movie chatter SNR 0 dB",10,556,0,0.0000,46,3,15.33,true
+"other-movie chatter SNR 0 dB",10,571,0,0.0000,191,4,47.75,true
+"other-movie chatter SNR 0 dB",10,586,0,0.0000,1083,30,36.10,true
+"other-movie chatter SNR 0 dB",10,601,0,0.0000,1003,51,19.67,true
+"other-movie chatter SNR 0 dB",10,616,0,0.0000,230,19,12.11,true
+"other-movie chatter SNR 0 dB",10,631,0,0.0000,5,3,1.67,false
+"other-movie chatter SNR 0 dB",10,646,0,0.0000,324,9,36.00,true
+"other-movie chatter SNR 0 dB",10,661,0,0.0000,627,37,16.95,true
+"other-movie chatter SNR 0 dB",10,676,0,0.0000,1211,16,75.69,true
+"other-movie chatter SNR 0 dB",10,691,0,0.0000,340,7,48.57,true
+"other-movie chatter SNR 0 dB",10,706,0,0.0000,86,3,28.67,true
+"other-movie chatter SNR 0 dB",10,721,0,0.0000,134,2,67.00,true
+"MP3 64 kbps",10,1,0,-0.0000,391,3,130.33,true
+"MP3 64 kbps",10,16,0,0.0000,905,4,226.25,true
+"MP3 64 kbps",10,31,0,0.0000,1031,3,343.67,true
+"MP3 64 kbps",10,46,0,-0.0000,823,3,274.33,true
+"MP3 64 kbps",10,61,0,-0.0000,690,3,230.00,true
+"MP3 64 kbps",10,76,0,0.0000,612,4,153.00,true
+"MP3 64 kbps",10,91,0,-0.0000,794,3,264.67,true
+"MP3 64 kbps",10,106,0,-0.0000,760,7,108.57,true
+"MP3 64 kbps",10,121,0,0.0000,770,3,256.67,true
+"MP3 64 kbps",10,136,0,0.0000,767,3,255.67,true
+"MP3 64 kbps",10,151,0,-0.0000,769,2,384.50,true
+"MP3 64 kbps",10,166,0,0.0000,795,7,113.57,true
+"MP3 64 kbps",10,181,0,0.0000,832,4,208.00,true
+"MP3 64 kbps",10,196,0,0.0000,891,2,445.50,true
+"MP3 64 kbps",10,211,0,0.0000,889,4,222.25,true
+"MP3 64 kbps",10,226,0,0.0000,680,4,170.00,true
+"MP3 64 kbps",10,241,0,0.0000,736,4,184.00,true
+"MP3 64 kbps",10,256,0,0.0000,606,5,121.20,true
+"MP3 64 kbps",10,271,0,0.0000,762,5,152.40,true
+"MP3 64 kbps",10,286,0,-0.0001,636,12,53.00,true
+"MP3 64 kbps",10,301,0,0.0000,869,17,51.12,true
+"MP3 64 kbps",10,316,0,0.0000,759,7,108.43,true
+"MP3 64 kbps",10,331,0,-0.0001,880,5,176.00,true
+"MP3 64 kbps",10,346,0,-0.0000,953,8,119.13,true
+"MP3 64 kbps",10,361,0,0.0000,778,2,389.00,true
+"MP3 64 kbps",10,376,0,0.0000,779,23,33.87,true
+"MP3 64 kbps",10,391,0,0.0000,897,7,128.14,true
+"MP3 64 kbps",10,406,0,0.0000,655,3,218.33,true
+"MP3 64 kbps",10,421,0,0.0000,827,38,21.76,true
+"MP3 64 kbps",10,436,0,-0.0000,857,4,214.25,true
+"MP3 64 kbps",10,451,0,0.0000,677,10,67.70,true
+"MP3 64 kbps",10,466,0,-0.0000,859,10,85.90,true
+"MP3 64 kbps",10,481,0,0.0000,699,6,116.50,true
+"MP3 64 kbps",10,496,0,0.0000,819,2,409.50,true
+"MP3 64 kbps",10,511,0,0.0000,889,42,21.17,true
+"MP3 64 kbps",10,526,0,0.0000,648,3,216.00,true
+"MP3 64 kbps",10,541,0,0.0000,872,25,34.88,true
+"MP3 64 kbps",10,556,0,0.0000,766,4,191.50,true
+"MP3 64 kbps",10,571,0,0.0000,917,9,101.89,true
+"MP3 64 kbps",10,586,0,0.0000,783,21,37.29,true
+"MP3 64 kbps",10,601,0,-0.0001,753,32,23.53,true
+"MP3 64 kbps",10,616,0,0.0000,788,15,52.53,true
+"MP3 64 kbps",10,631,0,0.0000,675,8,84.38,true
+"MP3 64 kbps",10,646,0,0.0000,663,24,27.63,true
+"MP3 64 kbps",10,661,0,0.0000,755,40,18.88,true
+"MP3 64 kbps",10,676,0,-0.0000,714,14,51.00,true
+"MP3 64 kbps",10,691,0,-0.0001,718,10,71.80,true
+"MP3 64 kbps",10,706,0,-0.0000,937,11,85.18,true
+"MP3 64 kbps",10,721,0,0.0000,742,3,247.33,true
+"AAC 96 kbps",10,1,0,0.0000,875,3,291.67,true
+"AAC 96 kbps",10,16,0,0.0000,1199,3,399.67,true
+"AAC 96 kbps",10,31,0,0.0000,1219,3,406.33,true
+"AAC 96 kbps",10,46,0,-0.0000,907,4,226.75,true
+"AAC 96 kbps",10,61,0,0.0000,764,4,191.00,true
+"AAC 96 kbps",10,76,0,0.0000,715,4,178.75,true
+"AAC 96 kbps",10,91,0,0.0000,622,3,207.33,true
+"AAC 96 kbps",10,106,0,-0.0000,782,16,48.88,true
+"AAC 96 kbps",10,121,0,0.0000,566,3,188.67,true
+"AAC 96 kbps",10,136,0,-0.0000,727,4,181.75,true
+"AAC 96 kbps",10,151,0,0.0001,690,2,345.00,true
+"AAC 96 kbps",10,166,0,-0.0000,961,5,192.20,true
+"AAC 96 kbps",10,181,0,0.0000,991,5,198.20,true
+"AAC 96 kbps",10,196,0,0.0000,899,3,299.67,true
+"AAC 96 kbps",10,211,0,0.0000,804,7,114.86,true
+"AAC 96 kbps",10,226,0,-0.0000,553,3,184.33,true
+"AAC 96 kbps",10,241,0,-0.0000,624,3,208.00,true
+"AAC 96 kbps",10,256,0,0.0000,455,3,151.67,true
+"AAC 96 kbps",10,271,0,-0.0000,726,6,121.00,true
+"AAC 96 kbps",10,286,0,-0.0000,738,5,147.60,true
+"AAC 96 kbps",10,301,0,0.0000,764,28,27.29,true
+"AAC 96 kbps",10,316,0,0.0000,976,10,97.60,true
+"AAC 96 kbps",10,331,0,0.0000,1050,5,210.00,true
+"AAC 96 kbps",10,346,0,-0.0000,958,9,106.44,true
+"AAC 96 kbps",10,361,0,0.0000,694,3,231.33,true
+"AAC 96 kbps",10,376,0,-0.0001,760,27,28.15,true
+"AAC 96 kbps",10,391,0,0.0000,903,8,112.88,true
+"AAC 96 kbps",10,406,0,0.0000,641,3,213.67,true
+"AAC 96 kbps",10,421,0,0.0000,864,34,25.41,true
+"AAC 96 kbps",10,436,0,0.0000,654,3,218.00,true
+"AAC 96 kbps",10,451,0,0.0000,870,8,108.75,true
+"AAC 96 kbps",10,466,0,0.0000,731,13,56.23,true
+"AAC 96 kbps",10,481,0,0.0000,783,7,111.86,true
+"AAC 96 kbps",10,496,0,0.0000,914,4,228.50,true
+"AAC 96 kbps",10,511,0,0.0000,992,48,20.67,true
+"AAC 96 kbps",10,526,0,0.0000,724,3,241.33,true
+"AAC 96 kbps",10,541,0,-0.0000,635,32,19.84,true
+"AAC 96 kbps",10,556,0,0.0000,811,6,135.17,true
+"AAC 96 kbps",10,571,0,-0.0000,1028,8,128.50,true
+"AAC 96 kbps",10,586,0,0.0000,742,26,28.54,true
+"AAC 96 kbps",10,601,0,0.0000,762,23,33.13,true
+"AAC 96 kbps",10,616,0,0.0000,847,14,60.50,true
+"AAC 96 kbps",10,631,0,0.0000,815,5,163.00,true
+"AAC 96 kbps",10,646,0,-0.0000,784,19,41.26,true
+"AAC 96 kbps",10,661,0,0.0000,929,42,22.12,true
+"AAC 96 kbps",10,676,0,0.0000,934,14,66.71,true
+"AAC 96 kbps",10,691,0,0.0000,979,10,97.90,true
+"AAC 96 kbps",10,706,0,0.0000,1191,13,91.62,true
+"AAC 96 kbps",10,721,0,0.0000,883,3,294.33,true
+"Opus 32 kbps",10,1,0,0.0000,254,3,84.67,true
+"Opus 32 kbps",10,16,0,0.0001,630,3,210.00,true
+"Opus 32 kbps",10,31,0,0.0000,735,2,367.50,true
+"Opus 32 kbps",10,46,0,0.0000,569,4,142.25,true
+"Opus 32 kbps",10,61,0,0.0000,401,6,66.83,true
+"Opus 32 kbps",10,76,0,-0.0000,381,4,95.25,true
+"Opus 32 kbps",10,91,0,0.0000,389,3,129.67,true
+"Opus 32 kbps",10,106,0,-0.0000,460,3,153.33,true
+"Opus 32 kbps",10,121,0,0.0000,190,2,95.00,true
+"Opus 32 kbps",10,136,0,-0.0000,362,3,120.67,true
+"Opus 32 kbps",10,151,0,0.0000,475,3,158.33,true
+"Opus 32 kbps",10,166,0,-0.0000,480,4,120.00,true
+"Opus 32 kbps",10,181,0,-0.0001,419,3,139.67,true
+"Opus 32 kbps",10,196,0,-0.0000,539,3,179.67,true
+"Opus 32 kbps",10,211,0,-0.0000,560,9,62.22,true
+"Opus 32 kbps",10,226,0,-0.0001,370,3,123.33,true
+"Opus 32 kbps",10,241,0,-0.0001,516,5,103.20,true
+"Opus 32 kbps",10,256,0,-0.0000,300,6,50.00,true
+"Opus 32 kbps",10,271,0,-0.0000,342,4,85.50,true
+"Opus 32 kbps",10,286,0,-0.0001,462,8,57.75,true
+"Opus 32 kbps",10,301,0,-0.0001,539,13,41.46,true
+"Opus 32 kbps",10,316,0,0.0000,359,3,119.67,true
+"Opus 32 kbps",10,331,0,-0.0000,568,12,47.33,true
+"Opus 32 kbps",10,346,0,0.0000,581,11,52.82,true
+"Opus 32 kbps",10,361,0,0.0000,496,3,165.33,true
+"Opus 32 kbps",10,376,0,0.0000,453,20,22.65,true
+"Opus 32 kbps",10,391,0,0.0001,498,6,83.00,true
+"Opus 32 kbps",10,406,0,0.0000,440,4,110.00,true
+"Opus 32 kbps",10,421,0,0.0000,435,25,17.40,true
+"Opus 32 kbps",10,436,0,0.0000,407,3,135.67,true
+"Opus 32 kbps",10,451,0,0.0000,541,5,108.20,true
+"Opus 32 kbps",10,466,0,0.0000,417,7,59.57,true
+"Opus 32 kbps",10,481,0,0.0000,410,3,136.67,true
+"Opus 32 kbps",10,496,0,-0.0001,410,3,136.67,true
+"Opus 32 kbps",10,511,0,0.0000,398,27,14.74,true
+"Opus 32 kbps",10,526,0,0.0000,462,4,115.50,true
+"Opus 32 kbps",10,541,0,0.0000,509,29,17.55,true
+"Opus 32 kbps",10,556,0,-0.0001,385,6,64.17,true
+"Opus 32 kbps",10,571,0,0.0002,553,7,79.00,true
+"Opus 32 kbps",10,586,0,0.0001,352,7,50.29,true
+"Opus 32 kbps",10,601,0,-0.0001,468,23,20.35,true
+"Opus 32 kbps",10,616,0,0.0000,368,8,46.00,true
+"Opus 32 kbps",10,631,0,0.0000,351,6,58.50,true
+"Opus 32 kbps",10,646,0,-0.0000,370,11,33.64,true
+"Opus 32 kbps",10,661,0,0.0000,525,23,22.83,true
+"Opus 32 kbps",10,676,0,0.0001,495,12,41.25,true
+"Opus 32 kbps",10,691,0,-0.0000,509,5,101.80,true
+"Opus 32 kbps",10,706,0,0.0001,579,5,115.80,true
+"Opus 32 kbps",10,721,0,0.0001,476,3,158.67,true
+"input at 44.1 kHz",10,1,0,0.0000,1527,2,763.50,true
+"input at 44.1 kHz",10,16,0,0.0000,1784,3,594.67,true
+"input at 44.1 kHz",10,31,0,0.0000,1645,2,822.50,true
+"input at 44.1 kHz",10,46,0,0.0000,1729,4,432.25,true
+"input at 44.1 kHz",10,61,0,0.0000,1565,5,313.00,true
+"input at 44.1 kHz",10,76,0,0.0000,1810,5,362.00,true
+"input at 44.1 kHz",10,91,0,0.0000,1784,4,446.00,true
+"input at 44.1 kHz",10,106,0,0.0000,1769,14,126.36,true
+"input at 44.1 kHz",10,121,0,0.0000,1784,3,594.67,true
+"input at 44.1 kHz",10,136,0,0.0000,1764,4,441.00,true
+"input at 44.1 kHz",10,151,0,0.0000,1741,2,870.50,true
+"input at 44.1 kHz",10,166,0,0.0000,1803,4,450.75,true
+"input at 44.1 kHz",10,181,0,0.0000,1796,7,256.57,true
+"input at 44.1 kHz",10,196,0,0.0000,1629,4,407.25,true
+"input at 44.1 kHz",10,211,0,0.0000,1751,3,583.67,true
+"input at 44.1 kHz",10,226,0,0.0000,1500,4,375.00,true
+"input at 44.1 kHz",10,241,0,0.0000,1660,3,553.33,true
+"input at 44.1 kHz",10,256,0,0.0000,1712,4,428.00,true
+"input at 44.1 kHz",10,271,0,0.0000,1785,5,357.00,true
+"input at 44.1 kHz",10,286,0,0.0000,1452,7,207.43,true
+"input at 44.1 kHz",10,301,0,0.0000,1620,18,90.00,true
+"input at 44.1 kHz",10,316,0,0.0000,1644,7,234.86,true
+"input at 44.1 kHz",10,331,0,0.0000,1715,7,245.00,true
+"input at 44.1 kHz",10,346,0,0.0000,1732,12,144.33,true
+"input at 44.1 kHz",10,361,0,0.0000,1565,3,521.67,true
+"input at 44.1 kHz",10,376,0,0.0000,1721,23,74.83,true
+"input at 44.1 kHz",10,391,0,0.0000,1770,6,295.00,true
+"input at 44.1 kHz",10,406,0,0.0000,1650,3,550.00,true
+"input at 44.1 kHz",10,421,0,0.0000,1739,51,34.10,true
+"input at 44.1 kHz",10,436,0,0.0000,1765,3,588.33,true
+"input at 44.1 kHz",10,451,0,0.0000,1656,9,184.00,true
+"input at 44.1 kHz",10,466,0,0.0000,1650,14,117.86,true
+"input at 44.1 kHz",10,481,0,0.0000,1810,14,129.29,true
+"input at 44.1 kHz",10,496,0,0.0000,1778,3,592.67,true
+"input at 44.1 kHz",10,511,0,0.0000,1752,37,47.35,true
+"input at 44.1 kHz",10,526,0,0.0000,1407,3,469.00,true
+"input at 44.1 kHz",10,541,0,0.0000,1708,37,46.16,true
+"input at 44.1 kHz",10,556,0,0.0000,1730,8,216.25,true
+"input at 44.1 kHz",10,571,0,0.0000,1757,7,251.00,true
+"input at 44.1 kHz",10,586,0,0.0000,1721,25,68.84,true
+"input at 44.1 kHz",10,601,0,0.0000,1790,45,39.78,true
+"input at 44.1 kHz",10,616,0,0.0000,1814,28,64.79,true
+"input at 44.1 kHz",10,631,0,0.0000,1459,9,162.11,true
+"input at 44.1 kHz",10,646,0,0.0000,1736,24,72.33,true
+"input at 44.1 kHz",10,661,0,0.0000,1824,35,52.11,true
+"input at 44.1 kHz",10,676,0,0.0000,1777,14,126.93,true
+"input at 44.1 kHz",10,691,0,0.0000,1706,9,189.56,true
+"input at 44.1 kHz",10,706,0,0.0000,1805,15,120.33,true
+"input at 44.1 kHz",10,721,0,0.0000,1527,3,509.00,true
+"input at 16 kHz",10,1,0,0.0000,1540,2,770.00,true
+"input at 16 kHz",10,16,0,0.0000,1784,3,594.67,true
+"input at 16 kHz",10,31,0,0.0000,1645,2,822.50,true
+"input at 16 kHz",10,46,0,0.0000,1735,4,433.75,true
+"input at 16 kHz",10,61,0,0.0000,1589,5,317.80,true
+"input at 16 kHz",10,76,0,0.0000,1810,5,362.00,true
+"input at 16 kHz",10,91,0,0.0000,1784,4,446.00,true
+"input at 16 kHz",10,106,0,0.0000,1769,14,126.36,true
+"input at 16 kHz",10,121,0,0.0000,1784,3,594.67,true
+"input at 16 kHz",10,136,0,0.0000,1775,4,443.75,true
+"input at 16 kHz",10,151,0,0.0000,1755,2,877.50,true
+"input at 16 kHz",10,166,0,0.0000,1803,4,450.75,true
+"input at 16 kHz",10,181,0,0.0000,1805,7,257.86,true
+"input at 16 kHz",10,196,0,0.0000,1639,3,546.33,true
+"input at 16 kHz",10,211,0,0.0000,1760,3,586.67,true
+"input at 16 kHz",10,226,0,0.0000,1500,4,375.00,true
+"input at 16 kHz",10,241,0,0.0000,1660,3,553.33,true
+"input at 16 kHz",10,256,0,0.0000,1720,4,430.00,true
+"input at 16 kHz",10,271,0,0.0000,1785,5,357.00,true
+"input at 16 kHz",10,286,0,0.0000,1472,7,210.29,true
+"input at 16 kHz",10,301,0,0.0000,1639,18,91.06,true
+"input at 16 kHz",10,316,0,0.0000,1644,7,234.86,true
+"input at 16 kHz",10,331,0,0.0000,1715,7,245.00,true
+"input at 16 kHz",10,346,0,0.0000,1746,12,145.50,true
+"input at 16 kHz",10,361,0,0.0000,1565,3,521.67,true
+"input at 16 kHz",10,376,0,0.0000,1735,25,69.40,true
+"input at 16 kHz",10,391,0,0.0000,1770,6,295.00,true
+"input at 16 kHz",10,406,0,0.0000,1660,3,553.33,true
+"input at 16 kHz",10,421,0,0.0000,1750,51,34.31,true
+"input at 16 kHz",10,436,0,0.0000,1765,3,588.33,true
+"input at 16 kHz",10,451,0,0.0000,1656,9,184.00,true
+"input at 16 kHz",10,466,0,0.0000,1650,14,117.86,true
+"input at 16 kHz",10,481,0,0.0000,1810,14,129.29,true
+"input at 16 kHz",10,496,0,0.0000,1790,3,596.67,true
+"input at 16 kHz",10,511,0,0.0000,1752,37,47.35,true
+"input at 16 kHz",10,526,0,0.0000,1407,3,469.00,true
+"input at 16 kHz",10,541,0,0.0000,1712,37,46.27,true
+"input at 16 kHz",10,556,0,0.0000,1730,8,216.25,true
+"input at 16 kHz",10,571,0,0.0000,1770,7,252.86,true
+"input at 16 kHz",10,586,0,0.0000,1721,25,68.84,true
+"input at 16 kHz",10,601,0,0.0000,1790,45,39.78,true
+"input at 16 kHz",10,616,0,0.0000,1814,28,64.79,true
+"input at 16 kHz",10,631,0,0.0000,1459,9,162.11,true
+"input at 16 kHz",10,646,0,0.0000,1785,24,74.38,true
+"input at 16 kHz",10,661,0,0.0000,1824,35,52.11,true
+"input at 16 kHz",10,676,0,0.0000,1790,14,127.86,true
+"input at 16 kHz",10,691,0,0.0000,1715,9,190.56,true
+"input at 16 kHz",10,706,0,0.0000,1805,15,120.33,true
+"input at 16 kHz",10,721,0,0.0000,1527,3,509.00,true
+"small-speaker EQ",10,1,0,-0.0000,1376,3,458.67,true
+"small-speaker EQ",10,16,0,0.0000,1703,3,567.67,true
+"small-speaker EQ",10,31,0,0.0000,1576,2,788.00,true
+"small-speaker EQ",10,46,0,-0.0000,1581,4,395.25,true
+"small-speaker EQ",10,61,0,0.0000,1407,4,351.75,true
+"small-speaker EQ",10,76,0,0.0000,1750,5,350.00,true
+"small-speaker EQ",10,91,0,0.0000,1678,3,559.33,true
+"small-speaker EQ",10,106,0,0.0000,1662,14,118.71,true
+"small-speaker EQ",10,121,0,0.0000,1608,3,536.00,true
+"small-speaker EQ",10,136,0,0.0000,1596,4,399.00,true
+"small-speaker EQ",10,151,0,0.0000,1637,2,818.50,true
+"small-speaker EQ",10,166,0,0.0000,1653,4,413.25,true
+"small-speaker EQ",10,181,0,0.0000,1760,7,251.43,true
+"small-speaker EQ",10,196,0,0.0000,1556,4,389.00,true
+"small-speaker EQ",10,211,0,0.0000,1676,4,419.00,true
+"small-speaker EQ",10,226,0,0.0000,1420,4,355.00,true
+"small-speaker EQ",10,241,0,0.0000,1537,3,512.33,true
+"small-speaker EQ",10,256,0,0.0000,1590,6,265.00,true
+"small-speaker EQ",10,271,0,0.0000,1682,8,210.25,true
+"small-speaker EQ",10,286,0,-0.0000,1271,7,181.57,true
+"small-speaker EQ",10,301,0,0.0000,1476,18,82.00,true
+"small-speaker EQ",10,316,0,0.0000,1534,7,219.14,true
+"small-speaker EQ",10,331,0,0.0000,1545,6,257.50,true
+"small-speaker EQ",10,346,0,-0.0000,1602,11,145.64,true
+"small-speaker EQ",10,361,0,0.0000,1463,3,487.67,true
+"small-speaker EQ",10,376,0,0.0000,1604,19,84.42,true
+"small-speaker EQ",10,391,0,0.0000,1693,6,282.17,true
+"small-speaker EQ",10,406,0,0.0000,1566,3,522.00,true
+"small-speaker EQ",10,421,0,0.0000,1621,51,31.78,true
+"small-speaker EQ",10,436,0,0.0000,1648,3,549.33,true
+"small-speaker EQ",10,451,0,0.0000,1534,9,170.44,true
+"small-speaker EQ",10,466,0,0.0000,1574,14,112.43,true
+"small-speaker EQ",10,481,0,-0.0000,1630,14,116.43,true
+"small-speaker EQ",10,496,0,-0.0000,1645,3,548.33,true
+"small-speaker EQ",10,511,0,0.0000,1602,45,35.60,true
+"small-speaker EQ",10,526,0,-0.0000,1301,3,433.67,true
+"small-speaker EQ",10,541,0,0.0000,1538,37,41.57,true
+"small-speaker EQ",10,556,0,0.0000,1563,10,156.30,true
+"small-speaker EQ",10,571,0,0.0000,1675,7,239.29,true
+"small-speaker EQ",10,586,0,0.0000,1600,25,64.00,true
+"small-speaker EQ",10,601,0,-0.0000,1697,44,38.57,true
+"small-speaker EQ",10,616,0,0.0000,1614,27,59.78,true
+"small-speaker EQ",10,631,0,0.0000,1370,9,152.22,true
+"small-speaker EQ",10,646,0,0.0000,1639,24,68.29,true
+"small-speaker EQ",10,661,0,0.0000,1621,32,50.66,true
+"small-speaker EQ",10,676,0,0.0000,1632,15,108.80,true
+"small-speaker EQ",10,691,0,0.0000,1639,9,182.11,true
+"small-speaker EQ",10,706,0,0.0000,1659,15,110.60,true
+"small-speaker EQ",10,721,0,0.0000,1469,3,489.67,true
+"room reverb RT60 0.6 s",10,1,0,0.0002,101,3,33.67,true
+"room reverb RT60 0.6 s",10,16,0,-0.0019,110,3,36.67,true
+"room reverb RT60 0.6 s",10,31,0,-0.0013,225,3,75.00,true
+"room reverb RT60 0.6 s",10,46,0,-0.0012,135,3,45.00,true
+"room reverb RT60 0.6 s",10,61,0,-0.0022,81,3,27.00,true
+"room reverb RT60 0.6 s",10,76,0,-0.0035,50,3,16.67,true
+"room reverb RT60 0.6 s",10,91,0,-0.0030,64,3,21.33,true
+"room reverb RT60 0.6 s",10,106,0,-0.0015,104,2,52.00,true
+"room reverb RT60 0.6 s",10,121,0,-0.0025,78,4,19.50,true
+"room reverb RT60 0.6 s",10,136,0,-0.0015,76,3,25.33,true
+"room reverb RT60 0.6 s",10,151,0,-0.0018,122,3,40.67,true
+"room reverb RT60 0.6 s",10,166,0,-0.0029,128,4,32.00,true
+"room reverb RT60 0.6 s",10,181,0,-0.0017,106,3,35.33,true
+"room reverb RT60 0.6 s",10,196,0,-0.0043,139,3,46.33,true
+"room reverb RT60 0.6 s",10,211,0,-0.0031,104,4,26.00,true
+"room reverb RT60 0.6 s",10,226,0,-0.0021,92,5,18.40,true
+"room reverb RT60 0.6 s",10,241,0,-0.0026,87,4,21.75,true
+"room reverb RT60 0.6 s",10,256,0,-0.0018,98,3,32.67,true
+"room reverb RT60 0.6 s",10,271,0,-0.0017,66,3,22.00,true
+"room reverb RT60 0.6 s",10,286,0,-0.0027,105,3,35.00,true
+"room reverb RT60 0.6 s",10,301,0,-0.0009,102,12,8.50,true
+"room reverb RT60 0.6 s",10,316,0,-0.0021,68,3,22.67,true
+"room reverb RT60 0.6 s",10,331,0,-0.0015,85,4,21.25,true
+"room reverb RT60 0.6 s",10,346,0,-0.0002,144,5,28.80,true
+"room reverb RT60 0.6 s",10,361,0,-0.0014,102,2,51.00,true
+"room reverb RT60 0.6 s",10,376,0,-0.0012,97,7,13.86,true
+"room reverb RT60 0.6 s",10,391,0,-0.0022,107,5,21.40,true
+"room reverb RT60 0.6 s",10,406,0,-0.0008,80,3,26.67,true
+"room reverb RT60 0.6 s",10,421,0,-0.0014,115,17,6.76,true
+"room reverb RT60 0.6 s",10,436,0,-0.0040,103,3,34.33,true
+"room reverb RT60 0.6 s",10,451,0,-0.0099,89,5,17.80,true
+"room reverb RT60 0.6 s",10,466,0,-0.0007,136,4,34.00,true
+"room reverb RT60 0.6 s",10,481,0,-0.0022,114,4,28.50,true
+"room reverb RT60 0.6 s",10,496,0,-0.0020,94,3,31.33,true
+"room reverb RT60 0.6 s",10,511,0,-0.0018,123,12,10.25,true
+"room reverb RT60 0.6 s",10,526,0,-0.0015,84,3,28.00,true
+"room reverb RT60 0.6 s",10,541,0,-0.0023,117,8,14.63,true
+"room reverb RT60 0.6 s",10,556,0,-0.0013,100,6,16.67,true
+"room reverb RT60 0.6 s",10,571,0,-0.0027,135,7,19.29,true
+"room reverb RT60 0.6 s",10,586,0,-0.0004,85,6,14.17,true
+"room reverb RT60 0.6 s",10,601,0,-0.0004,119,15,7.93,true
+"room reverb RT60 0.6 s",10,616,0,-0.0024,100,4,25.00,true
+"room reverb RT60 0.6 s",10,631,0,-0.0044,36,4,9.00,true
+"room reverb RT60 0.6 s",10,646,0,-0.0020,114,7,16.29,true
+"room reverb RT60 0.6 s",10,661,0,-0.0000,98,17,5.76,true
+"room reverb RT60 0.6 s",10,676,0,-0.0015,131,9,14.56,true
+"room reverb RT60 0.6 s",10,691,0,-0.0038,106,5,21.20,true
+"room reverb RT60 0.6 s",10,706,0,-0.0015,98,3,32.67,true
+"room reverb RT60 0.6 s",10,721,0,-0.0006,112,3,37.33,true
+"clock skew +100 ppm",10,1,0.000600000000000378,0.0000,1159,3,386.33,true
+"clock skew +100 ppm",10,16,0.0020999999999986585,0.0001,1023,3,341.00,true
+"clock skew +100 ppm",10,31,0.0035999999999987153,0.0009,621,3,207.00,true
+"clock skew +100 ppm",10,46,0.005099999999998772,0.0022,483,3,161.00,true
+"clock skew +100 ppm",10,61,0.0066000000000059345,0.0058,348,4,87.00,true
+"clock skew +100 ppm",10,76,0.008099999999998886,0.0093,334,5,66.80,true
+"clock skew +100 ppm",10,91,0.009600000000006048,0.0101,347,3,115.67,true
+"clock skew +100 ppm",10,106,0.011099999999999,0.0146,541,8,67.63,true
+"clock skew +100 ppm",10,121,0.012599999999991951,0.0158,881,3,293.67,true
+"clock skew +100 ppm",10,136,0.014099999999984902,0.0160,1186,7,169.43,true
+"clock skew +100 ppm",10,151,0.015600000000006276,0.0160,1456,2,728.00,true
+"clock skew +100 ppm",10,166,0.017099999999999227,0.0162,1136,7,162.29,true
+"clock skew +100 ppm",10,181,0.01859999999999218,0.0166,750,6,125.00,true
+"clock skew +100 ppm",10,196,0.02009999999998513,0.0181,499,3,166.33,true
+"clock skew +100 ppm",10,211,0.021600000000006503,0.0207,485,11,44.09,true
+"clock skew +100 ppm",10,226,0.023099999999999454,0.0255,373,3,124.33,true
+"clock skew +100 ppm",10,241,0.024599999999992406,0.0282,491,7,70.14,true
+"clock skew +100 ppm",10,256,0.026099999999985357,0.0307,510,8,63.75,true
+"clock skew +100 ppm",10,271,0.02760000000000673,0.0312,723,4,180.75,true
+"clock skew +100 ppm",10,286,0.02909999999997126,0.0319,964,5,192.80,true
+"clock skew +100 ppm",10,301,0.030599999999992633,0.0320,1453,18,80.72,true
+"clock skew +100 ppm",10,316,0.032100000000014006,0.0320,1096,6,182.67,true
+"clock skew +100 ppm",10,331,0.033599999999978536,0.0323,750,6,125.00,true
+"clock skew +100 ppm",10,346,0.03509999999999991,0.0332,531,8,66.38,true
+"clock skew +100 ppm",10,361,0.03660000000002128,0.0356,381,3,127.00,true
+"clock skew +100 ppm",10,376,0.03809999999998581,0.0398,439,25,17.56,true
+"clock skew +100 ppm",10,391,0.039600000000007185,0.0418,416,13,32.00,true
+"clock skew +100 ppm",10,406,0.041099999999971715,0.0456,437,6,72.83,true
+"clock skew +100 ppm",10,421,0.04259999999999309,0.0470,723,33,21.91,true
+"clock skew +100 ppm",10,436,0.04410000000001446,0.0479,942,3,314.00,true
+"clock skew +100 ppm",10,451,0.04559999999997899,0.0480,1292,8,161.50,true
+"clock skew +100 ppm",10,466,0.047100000000000364,0.0480,1198,16,74.88,true
+"clock skew +100 ppm",10,481,0.04860000000002174,0.0482,842,13,64.77,true
+"clock skew +100 ppm",10,496,0.05009999999998627,0.0489,613,3,204.33,true
+"clock skew +100 ppm",10,511,0.05160000000000764,0.0506,490,26,18.85,true
+"clock skew +100 ppm",10,526,0.05309999999997217,0.0539,325,4,81.25,true
+"clock skew +100 ppm",10,541,0.054600000000050386,0.0576,442,36,12.28,true
+"clock skew +100 ppm",10,556,0.056100000000014916,0.0622,505,5,101.00,true
+"clock skew +100 ppm",10,571,0.057599999999979445,0.0630,764,8,95.50,true
+"clock skew +100 ppm",10,586,0.059099999999943975,0.0637,882,30,29.40,true
+"clock skew +100 ppm",10,601,0.06060000000002219,0.0640,1176,35,33.60,true
+"clock skew +100 ppm",10,616,0.06209999999998672,0.0640,1282,33,38.85,true
+"clock skew +100 ppm",10,631,0.06359999999995125,0.0641,766,10,76.60,true
+"clock skew +100 ppm",10,646,0.06510000000002947,0.0644,737,23,32.04,true
+"clock skew +100 ppm",10,661,0.066599999999994,0.0671,548,46,11.91,true
+"clock skew +100 ppm",10,676,0.06809999999995853,0.0696,404,13,31.08,true
+"clock skew +100 ppm",10,691,0.06960000000003674,0.0722,404,5,80.80,true
+"clock skew +100 ppm",10,706,0.07110000000000127,0.0755,452,14,32.29,true
+"clock skew +100 ppm",10,721,0.0725999999999658,0.0787,431,3,143.67,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,1,0,-0.0017,38,2,19.00,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,16,0,-0.0030,63,4,15.75,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,31,0,-0.0021,101,3,33.67,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,46,0,0.0000,6,4,1.50,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,61,0,-0.0053,12,3,4.00,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,76,0,-42.6667,3,2,1.50,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,91,0,-0.0064,5,3,1.67,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,106,0,-0.0017,46,3,15.33,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,121,0,364.4640,2,2,1.00,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,136,0,-100.2880,3,2,1.50,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,151,0,-0.0041,47,2,23.50,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,166,0,-0.0059,27,3,9.00,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,181,0,-0.0080,18,3,6.00,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,196,0,-0.0038,67,3,22.33,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,211,0,-0.0029,98,4,24.50,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,226,0,483.6427,3,2,1.50,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,241,0,0.0000,9,3,3.00,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,256,0,22.9600,2,2,1.00,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,271,0,-110.2400,3,2,1.50,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,286,0,-0.0034,14,2,7.00,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,301,0,-0.0065,22,3,7.33,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,316,0,0.0027,6,4,1.50,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,331,0,0.0000,34,5,6.80,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,346,0,-0.0015,74,7,10.57,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,361,0,-0.0008,38,3,12.67,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,376,0,-0.0027,94,4,23.50,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,391,0,-0.0020,40,6,6.67,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,406,0,0.0000,6,2,3.00,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,421,0,-0.0011,45,2,22.50,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,436,0,-0.0033,59,3,19.67,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,451,0,-0.0100,16,3,5.33,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,466,0,-0.0009,106,3,35.33,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,481,0,-0.0009,70,4,17.50,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,496,0,-0.0037,87,2,43.50,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,511,0,-0.0005,30,7,4.29,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,526,0,-0.0019,34,3,11.33,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,541,0,-0.0019,25,7,3.57,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,556,0,0.0000,6,3,2.00,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,571,0,-0.0036,76,5,15.20,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,586,0,-0.0026,49,3,16.33,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,601,0,-0.0010,101,13,7.77,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,616,0,-0.0011,42,4,10.50,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,631,0,-0.0120,4,3,1.33,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,646,0,0.0000,3,3,1.00,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,661,0,-0.0025,13,5,2.60,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,676,0,-0.0040,48,6,8.00,true
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,691,0,-487.1200,3,3,1.00,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,706,0,-676.4000,3,2,1.50,false
+"living room (EQ+reverb+noise 10 dB+AAC, -20 dB)",10,721,0,0.0000,4,2,2.00,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,1,0,-0.0009,17,3,5.67,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,16,0,-0.0018,9,3,3.00,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,31,0,-0.0017,65,2,32.50,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,46,0,0.0040,4,3,1.33,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,61,0,463.6480,3,3,1.00,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,76,0,283.3920,3,2,1.50,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,91,0,31.4560,2,2,1.00,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,106,0,-0.0024,20,3,6.67,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,121,0,273.6800,3,2,1.50,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,136,0,-28.1280,3,2,1.50,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,151,0,-0.0037,26,3,8.67,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,166,0,-0.0160,5,3,1.67,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,181,0,-0.0128,5,3,1.67,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,196,0,-0.0023,56,3,18.67,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,211,0,-0.0050,77,4,19.25,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,226,0,333.5520,3,3,1.00,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,241,0,0.0000,6,2,3.00,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,256,0,-78.1760,4,3,1.33,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,271,0,369.7440,3,3,1.00,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,286,0,-0.0107,3,2,1.50,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,301,0,-0.0020,8,2,4.00,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,316,0,249.7760,3,2,1.50,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,331,0,0.0000,14,3,4.67,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,346,0,-0.0028,40,3,13.33,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,361,0,-0.0077,31,3,10.33,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,376,0,-0.0029,39,3,13.00,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,391,0,-0.0027,12,3,4.00,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,406,0,-250.8320,2,2,1.00,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,421,0,-0.0009,34,3,11.33,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,436,0,-0.0007,66,3,22.00,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,451,0,-0.0091,14,2,7.00,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,466,0,-0.0023,84,3,28.00,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,481,0,-0.0026,56,2,28.00,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,496,0,-0.0041,70,3,23.33,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,511,0,-328.6400,3,3,1.00,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,526,0,-0.0107,9,4,2.25,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,541,0,0.0000,7,3,2.33,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,556,0,-284.8640,3,2,1.50,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,571,0,-0.0057,31,5,6.20,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,586,0,-0.0010,47,4,11.75,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,601,0,-0.0030,65,9,7.22,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,616,0,-0.0005,32,3,10.67,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,631,0,-235.6960,4,2,2.00,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,646,0,-462.8640,3,2,1.50,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,661,0,0.0000,4,3,1.33,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,676,0,-0.0010,33,5,6.60,true
+"living room hard (noise 5 dB + chatter 5 dB)",10,691,0,-128.8480,3,3,1.00,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,706,0,-319.6000,3,2,1.50,false
+"living room hard (noise 5 dB + chatter 5 dB)",10,721,0,-711.0720,2,2,1.00,false
+"different mix: 5.1 AC3 downmix",10,1,0,-0.0298,162,3,54.00,true
+"different mix: 5.1 AC3 downmix",10,16,0,-0.0417,294,3,98.00,true
+"different mix: 5.1 AC3 downmix",10,31,0,-0.0551,338,2,169.00,true
+"different mix: 5.1 AC3 downmix",10,46,0,-0.0277,214,53,4.04,true
+"different mix: 5.1 AC3 downmix",10,61,0,-0.0287,329,3,109.67,true
+"different mix: 5.1 AC3 downmix",10,76,0,-0.0277,211,3,70.33,true
+"different mix: 5.1 AC3 downmix",10,91,0,-0.0305,253,3,84.33,true
+"different mix: 5.1 AC3 downmix",10,106,0,-0.0281,280,8,35.00,true
+"different mix: 5.1 AC3 downmix",10,121,0,-0.0245,167,5,33.40,true
+"different mix: 5.1 AC3 downmix",10,136,0,-0.0285,286,3,95.33,true
+"different mix: 5.1 AC3 downmix",10,151,0,-0.0290,412,5,82.40,true
+"different mix: 5.1 AC3 downmix",10,166,0,-0.0294,402,9,44.67,true
+"different mix: 5.1 AC3 downmix",10,181,0,-0.0280,310,6,51.67,true
+"different mix: 5.1 AC3 downmix",10,196,0,-0.0463,140,95,1.47,false
+"different mix: 5.1 AC3 downmix",10,211,0,-0.0290,200,18,11.11,true
+"different mix: 5.1 AC3 downmix",10,226,0,-0.0286,94,26,3.62,true
+"different mix: 5.1 AC3 downmix",10,241,0,-0.1226,94,60,1.57,false
+"different mix: 5.1 AC3 downmix",10,256,0,-0.0264,109,8,13.63,true
+"different mix: 5.1 AC3 downmix",10,271,0,-0.0305,96,6,16.00,true
+"different mix: 5.1 AC3 downmix",10,286,0,-0.0272,129,71,1.82,false
+"different mix: 5.1 AC3 downmix",10,301,0,-0.0298,325,21,15.48,true
+"different mix: 5.1 AC3 downmix",10,316,0,-0.0289,92,6,15.33,true
+"different mix: 5.1 AC3 downmix",10,331,0,-0.0286,379,8,47.38,true
+"different mix: 5.1 AC3 downmix",10,346,0,-0.0281,265,9,29.44,true
+"different mix: 5.1 AC3 downmix",10,361,0,-0.0276,240,2,120.00,true
+"different mix: 5.1 AC3 downmix",10,376,0,-0.0281,310,25,12.40,true
+"different mix: 5.1 AC3 downmix",10,391,0,-0.0283,347,7,49.57,true
+"different mix: 5.1 AC3 downmix",10,406,0,-0.0271,162,3,54.00,true
+"different mix: 5.1 AC3 downmix",10,421,0,-0.0285,245,17,14.41,true
+"different mix: 5.1 AC3 downmix",10,436,0,-0.0267,334,5,66.80,true
+"different mix: 5.1 AC3 downmix",10,451,0,-0.0288,184,12,15.33,true
+"different mix: 5.1 AC3 downmix",10,466,0,-0.0286,317,20,15.85,true
+"different mix: 5.1 AC3 downmix",10,481,0,-0.0283,214,3,71.33,true
+"different mix: 5.1 AC3 downmix",10,496,0,-0.0271,178,3,59.33,true
+"different mix: 5.1 AC3 downmix",10,511,0,-0.0279,214,31,6.90,true
+"different mix: 5.1 AC3 downmix",10,526,0,-0.0272,227,3,75.67,true
+"different mix: 5.1 AC3 downmix",10,541,0,-0.0290,467,40,11.68,true
+"different mix: 5.1 AC3 downmix",10,556,0,-0.0290,238,6,39.67,true
+"different mix: 5.1 AC3 downmix",10,571,0,-0.0273,477,4,119.25,true
+"different mix: 5.1 AC3 downmix",10,586,0,-0.0298,457,11,41.55,true
+"different mix: 5.1 AC3 downmix",10,601,0,-0.0285,480,22,21.82,true
+"different mix: 5.1 AC3 downmix",10,616,0,-0.0253,370,10,37.00,true
+"different mix: 5.1 AC3 downmix",10,631,0,-0.0286,324,9,36.00,true
+"different mix: 5.1 AC3 downmix",10,646,0,-0.0299,462,22,21.00,true
+"different mix: 5.1 AC3 downmix",10,661,0,-0.0281,543,42,12.93,true
+"different mix: 5.1 AC3 downmix",10,676,0,-0.0277,446,15,29.73,true
+"different mix: 5.1 AC3 downmix",10,691,0,-0.0291,506,5,101.20,true
+"different mix: 5.1 AC3 downmix",10,706,0,-0.0267,127,21,6.05,true
+"different mix: 5.1 AC3 downmix",10,721,0,-0.0259,50,3,16.67,true
+"different mix: 5.1 downmix in living room",10,1,0,-0.0267,27,3,9.00,true
+"different mix: 5.1 downmix in living room",10,16,0,-0.0575,42,2,21.00,true
+"different mix: 5.1 downmix in living room",10,31,0,-0.0564,128,2,64.00,true
+"different mix: 5.1 downmix in living room",10,46,0,-0.0377,14,8,1.75,false
+"different mix: 5.1 downmix in living room",10,61,0,-0.0332,13,4,3.25,true
+"different mix: 5.1 downmix in living room",10,76,0,371.1360,3,2,1.50,false
+"different mix: 5.1 downmix in living room",10,91,0,-0.0330,16,3,5.33,true
+"different mix: 5.1 downmix in living room",10,106,0,-0.0298,50,3,16.67,true
+"different mix: 5.1 downmix in living room",10,121,0,-0.0320,4,3,1.33,false
+"different mix: 5.1 downmix in living room",10,136,0,-0.0320,6,2,3.00,false
+"different mix: 5.1 downmix in living room",10,151,0,-0.0310,66,3,22.00,true
+"different mix: 5.1 downmix in living room",10,166,0,-0.0313,23,3,7.67,true
+"different mix: 5.1 downmix in living room",10,181,0,-0.0310,33,3,11.00,true
+"different mix: 5.1 downmix in living room",10,196,0,-0.0832,20,12,1.67,false
+"different mix: 5.1 downmix in living room",10,211,0,-0.0276,33,14,2.36,false
+"different mix: 5.1 downmix in living room",10,226,0,-0.0240,8,3,2.67,false
+"different mix: 5.1 downmix in living room",10,241,0,-0.1200,10,5,2.00,false
+"different mix: 5.1 downmix in living room",10,256,0,-0.0320,3,3,1.00,false
+"different mix: 5.1 downmix in living room",10,271,0,-0.0320,6,3,2.00,false
+"different mix: 5.1 downmix in living room",10,286,0,0.0640,11,7,1.57,false
+"different mix: 5.1 downmix in living room",10,301,0,-0.0312,38,3,12.67,true
+"different mix: 5.1 downmix in living room",10,316,0,-0.0352,10,3,3.33,true
+"different mix: 5.1 downmix in living room",10,331,0,-0.0301,59,2,29.50,true
+"different mix: 5.1 downmix in living room",10,346,0,-0.0300,48,3,16.00,true
+"different mix: 5.1 downmix in living room",10,361,0,-0.0274,45,3,15.00,true
+"different mix: 5.1 downmix in living room",10,376,0,-0.0298,50,4,12.50,true
+"different mix: 5.1 downmix in living room",10,391,0,-0.0296,33,3,11.00,true
+"different mix: 5.1 downmix in living room",10,406,0,-0.0362,19,3,6.33,true
+"different mix: 5.1 downmix in living room",10,421,0,-0.0303,48,3,16.00,true
+"different mix: 5.1 downmix in living room",10,436,0,-0.0310,48,3,16.00,true
+"different mix: 5.1 downmix in living room",10,451,0,-0.0384,15,3,5.00,true
+"different mix: 5.1 downmix in living room",10,466,0,-0.0305,93,3,31.00,true
+"different mix: 5.1 downmix in living room",10,481,0,-0.0313,43,2,21.50,true
+"different mix: 5.1 downmix in living room",10,496,0,-0.0314,25,4,6.25,true
+"different mix: 5.1 downmix in living room",10,511,0,-0.0316,38,9,4.22,true
+"different mix: 5.1 downmix in living room",10,526,0,-0.0315,33,3,11.00,true
+"different mix: 5.1 downmix in living room",10,541,0,-0.0328,41,5,8.20,true
+"different mix: 5.1 downmix in living room",10,556,0,-0.0304,10,3,3.33,true
+"different mix: 5.1 downmix in living room",10,571,0,-0.0311,72,8,9.00,true
+"different mix: 5.1 downmix in living room",10,586,0,-0.0305,63,6,10.50,true
+"different mix: 5.1 downmix in living room",10,601,0,-0.0317,59,4,14.75,true
+"different mix: 5.1 downmix in living room",10,616,0,-0.0311,52,3,17.33,true
+"different mix: 5.1 downmix in living room",10,631,0,-0.0293,6,3,2.00,false
+"different mix: 5.1 downmix in living room",10,646,0,-0.0349,11,3,3.67,true
+"different mix: 5.1 downmix in living room",10,661,0,-0.0296,27,7,3.86,true
+"different mix: 5.1 downmix in living room",10,676,0,-0.0274,84,4,21.00,true
+"different mix: 5.1 downmix in living room",10,691,0,-0.0320,10,3,3.33,true
+"different mix: 5.1 downmix in living room",10,706,0,-0.0320,4,3,1.33,false
+"different mix: 5.1 downmix in living room",10,721,0,-0.0320,4,2,2.00,false
+"music+effects only (no dialogue)",10,1,0,0.0000,26,2,13.00,true
+"music+effects only (no dialogue)",10,16,0,0.0000,831,3,277.00,true
+"music+effects only (no dialogue)",10,31,0,0.0000,29,3,9.67,true
+"music+effects only (no dialogue)",10,46,0,0.0000,407,4,101.75,true
+"music+effects only (no dialogue)",10,61,0,0.0001,861,3,287.00,true
+"music+effects only (no dialogue)",10,76,0,0.0000,790,5,158.00,true
+"music+effects only (no dialogue)",10,91,0,0.0000,1199,3,399.67,true
+"music+effects only (no dialogue)",10,106,0,0.0001,1494,14,106.71,true
+"music+effects only (no dialogue)",10,121,0,0.0000,1329,4,332.25,true
+"music+effects only (no dialogue)",10,136,0,0.0000,1047,3,349.00,true
+"music+effects only (no dialogue)",10,151,0,0.0000,1518,2,759.00,true
+"music+effects only (no dialogue)",10,166,0,0.0000,1533,5,306.60,true
+"music+effects only (no dialogue)",10,181,0,0.0000,1483,6,247.17,true
+"music+effects only (no dialogue)",10,196,0,0.0000,193,5,38.60,true
+"music+effects only (no dialogue)",10,211,0,0.0000,632,3,210.67,true
+"music+effects only (no dialogue)",10,226,0,0.0002,267,3,89.00,true
+"music+effects only (no dialogue)",10,241,0,0.0006,25,5,5.00,true
+"music+effects only (no dialogue)",10,256,0,0.0000,1259,3,419.67,true
+"music+effects only (no dialogue)",10,271,0,0.0000,1633,5,326.60,true
+"music+effects only (no dialogue)",10,286,0,0.0001,709,7,101.29,true
+"music+effects only (no dialogue)",10,301,0,0.0000,496,16,31.00,true
+"music+effects only (no dialogue)",10,316,0,0.0001,301,13,23.15,true
+"music+effects only (no dialogue)",10,331,0,0.0000,1037,9,115.22,true
+"music+effects only (no dialogue)",10,346,0,0.0001,665,19,35.00,true
+"music+effects only (no dialogue)",10,361,0,0.0000,179,4,44.75,true
+"music+effects only (no dialogue)",10,376,0,0.0000,363,117,3.10,true
+"music+effects only (no dialogue)",10,391,0,0.0000,757,7,108.14,true
+"music+effects only (no dialogue)",10,406,0,0.0000,309,8,38.63,true
+"music+effects only (no dialogue)",10,421,0,0.0000,634,37,17.14,true
+"music+effects only (no dialogue)",10,436,0,0.0000,1077,10,107.70,true
+"music+effects only (no dialogue)",10,451,0,0.0000,1308,9,145.33,true
+"music+effects only (no dialogue)",10,466,0,0.0001,1087,14,77.64,true
+"music+effects only (no dialogue)",10,481,0,0.0000,1075,7,153.57,true
+"music+effects only (no dialogue)",10,496,0,0.0000,574,7,82.00,true
+"music+effects only (no dialogue)",10,511,0,0.0001,1091,36,30.31,true
+"music+effects only (no dialogue)",10,526,0,0.0000,776,3,258.67,true
+"music+effects only (no dialogue)",10,541,0,0.0000,1195,35,34.14,true
+"music+effects only (no dialogue)",10,556,0,0.0002,496,9,55.11,true
+"music+effects only (no dialogue)",10,571,0,0.0000,1353,8,169.13,true
+"music+effects only (no dialogue)",10,586,0,0.0000,1276,17,75.06,true
+"music+effects only (no dialogue)",10,601,0,0.0000,1301,41,31.73,true
+"music+effects only (no dialogue)",10,616,0,0.0000,1376,19,72.42,true
+"music+effects only (no dialogue)",10,631,0,0.0000,1070,11,97.27,true
+"music+effects only (no dialogue)",10,646,0,0.0000,1467,25,58.68,true
+"music+effects only (no dialogue)",10,661,0,0.0000,1621,35,46.31,true
+"music+effects only (no dialogue)",10,676,0,0.0000,1438,17,84.59,true
+"music+effects only (no dialogue)",10,691,0,0.0000,1531,9,170.11,true
+"music+effects only (no dialogue)",10,706,0,0.0000,1536,14,109.71,true
+"music+effects only (no dialogue)",10,721,0,0.0000,1246,3,415.33,true
+"offset 2 s (other-movie intro) + living room",10,16,-2,-2.0023,41,3,13.67,true
+"offset 2 s (other-movie intro) + living room",10,31,-2,-2.0019,102,3,34.00,true
+"offset 2 s (other-movie intro) + living room",10,46,-2,-2.0058,11,3,3.67,true
+"offset 2 s (other-movie intro) + living room",10,61,-2,-2.0070,16,3,5.33,true
+"offset 2 s (other-movie intro) + living room",10,76,-2,644.4000,3,3,1.00,false
+"offset 2 s (other-movie intro) + living room",10,91,-2,-2.0053,6,3,2.00,false
+"offset 2 s (other-movie intro) + living room",10,106,-2,-2.0029,56,3,18.67,true
+"offset 2 s (other-movie intro) + living room",10,121,-2,506.6560,3,3,1.00,false
+"offset 2 s (other-movie intro) + living room",10,136,-2,-105.4560,3,2,1.50,false
+"offset 2 s (other-movie intro) + living room",10,151,-2,-2.0022,50,3,16.67,true
+"offset 2 s (other-movie intro) + living room",10,166,-2,-2.0000,15,3,5.00,true
+"offset 2 s (other-movie intro) + living room",10,181,-2,-2.0075,15,4,3.75,true
+"offset 2 s (other-movie intro) + living room",10,196,-2,-2.0049,55,3,18.33,true
+"offset 2 s (other-movie intro) + living room",10,211,-2,-2.0018,61,4,15.25,true
+"offset 2 s (other-movie intro) + living room",10,226,-2,-2.0057,14,3,4.67,true
+"offset 2 s (other-movie intro) + living room",10,241,-2,-2.0087,11,3,3.67,true
+"offset 2 s (other-movie intro) + living room",10,256,-2,-2.0000,5,2,2.50,false
+"offset 2 s (other-movie intro) + living room",10,271,-2,330.0640,3,2,1.50,false
+"offset 2 s (other-movie intro) + living room",10,286,-2,-2.0069,14,5,2.80,false
+"offset 2 s (other-movie intro) + living room",10,301,-2,-2.0024,34,4,8.50,true
+"offset 2 s (other-movie intro) + living room",10,316,-2,-2.0067,12,3,4.00,true
+"offset 2 s (other-movie intro) + living room",10,331,-2,-2.0057,14,4,3.50,true
+"offset 2 s (other-movie intro) + living room",10,346,-2,-2.0012,104,3,34.67,true
+"offset 2 s (other-movie intro) + living room",10,361,-2,-2.0009,37,3,12.33,true
+"offset 2 s (other-movie intro) + living room",10,376,-2,-2.0014,56,4,14.00,true
+"offset 2 s (other-movie intro) + living room",10,391,-2,-2.0030,37,3,12.33,true
+"offset 2 s (other-movie intro) + living room",10,406,-2,-2.0071,9,3,3.00,false
+"offset 2 s (other-movie intro) + living room",10,421,-2,-2.0038,25,3,8.33,true
+"offset 2 s (other-movie intro) + living room",10,436,-2,-2.0038,68,3,22.67,true
+"offset 2 s (other-movie intro) + living room",10,451,-2,-2.0100,24,3,8.00,true
+"offset 2 s (other-movie intro) + living room",10,466,-2,-2.0009,94,4,23.50,true
+"offset 2 s (other-movie intro) + living room",10,481,-2,-2.0031,52,4,13.00,true
+"offset 2 s (other-movie intro) + living room",10,496,-2,-2.0041,71,3,23.67,true
+"offset 2 s (other-movie intro) + living room",10,511,-2,-2.0055,44,10,4.40,true
+"offset 2 s (other-movie intro) + living room",10,526,-2,-2.0022,43,3,14.33,true
+"offset 2 s (other-movie intro) + living room",10,541,-2,-2.0028,34,7,4.86,true
+"offset 2 s (other-movie intro) + living room",10,556,-2,-2.0000,3,2,1.50,false
+"offset 2 s (other-movie intro) + living room",10,571,-2,-2.0034,70,4,17.50,true
+"offset 2 s (other-movie intro) + living room",10,586,-2,-2.0015,53,3,17.67,true
+"offset 2 s (other-movie intro) + living room",10,601,-2,-2.0014,80,9,8.89,true
+"offset 2 s (other-movie intro) + living room",10,616,-2,-2.0047,65,5,13.00,true
+"offset 2 s (other-movie intro) + living room",10,631,-2,-2.0062,18,4,4.50,true
+"offset 2 s (other-movie intro) + living room",10,646,-2,-2.0080,4,3,1.33,false
+"offset 2 s (other-movie intro) + living room",10,661,-2,-2.0018,18,5,3.60,true
+"offset 2 s (other-movie intro) + living room",10,676,-2,-2.0067,57,5,11.40,true
+"offset 2 s (other-movie intro) + living room",10,691,-2,-2.0128,5,3,1.67,false
+"offset 2 s (other-movie intro) + living room",10,706,-2,-2.0142,9,3,3.00,false
+"offset 2 s (other-movie intro) + living room",10,721,-2,-350.1920,2,2,1.00,false
+"offset 5 s (other-movie intro) + living room",10,16,-5,-5.0042,25,3,8.33,true
+"offset 5 s (other-movie intro) + living room",10,31,-5,-5.0053,84,2,42.00,true
+"offset 5 s (other-movie intro) + living room",10,46,-5,-5.0064,20,2,10.00,true
+"offset 5 s (other-movie intro) + living room",10,61,-5,-5.0059,30,3,10.00,true
+"offset 5 s (other-movie intro) + living room",10,76,-5,-4.2400,4,4,1.00,false
+"offset 5 s (other-movie intro) + living room",10,91,-5,165.7920,2,2,1.00,false
+"offset 5 s (other-movie intro) + living room",10,106,-5,-5.0061,17,3,5.67,true
+"offset 5 s (other-movie intro) + living room",10,121,-5,-4.9984,10,3,3.33,true
+"offset 5 s (other-movie intro) + living room",10,136,-5,-5.0069,14,3,4.67,true
+"offset 5 s (other-movie intro) + living room",10,151,-5,-5.0055,44,3,14.67,true
+"offset 5 s (other-movie intro) + living room",10,166,-5,-5.0000,12,3,4.00,true
+"offset 5 s (other-movie intro) + living room",10,181,-5,-5.0064,20,3,6.67,true
+"offset 5 s (other-movie intro) + living room",10,196,-5,-5.0101,39,3,13.00,true
+"offset 5 s (other-movie intro) + living room",10,211,-5,-5.0063,74,3,24.67,true
+"offset 5 s (other-movie intro) + living room",10,226,-5,-5.0061,34,4,8.50,true
+"offset 5 s (other-movie intro) + living room",10,241,-5,-5.0080,5,3,1.67,false
+"offset 5 s (other-movie intro) + living room",10,256,-5,322.8160,3,2,1.50,false
+"offset 5 s (other-movie intro) + living room",10,271,-5,334.9760,3,3,1.00,false
+"offset 5 s (other-movie intro) + living room",10,286,-5,223.8400,2,2,1.00,false
+"offset 5 s (other-movie intro) + living room",10,301,-5,-5.0044,36,3,12.00,true
+"offset 5 s (other-movie intro) + living room",10,316,-5,-5.0240,3,3,1.00,false
+"offset 5 s (other-movie intro) + living room",10,331,-5,-5.0062,9,3,3.00,false
+"offset 5 s (other-movie intro) + living room",10,346,-5,-5.0012,90,5,18.00,true
+"offset 5 s (other-movie intro) + living room",10,361,-5,-5.0046,19,3,6.33,true
+"offset 5 s (other-movie intro) + living room",10,376,-5,-5.0027,48,3,16.00,true
+"offset 5 s (other-movie intro) + living room",10,391,-5,-5.0070,31,3,10.33,true
+"offset 5 s (other-movie intro) + living room",10,406,-5,-5.0000,12,3,4.00,true
+"offset 5 s (other-movie intro) + living room",10,421,-5,-5.0053,18,3,6.00,true
+"offset 5 s (other-movie intro) + living room",10,436,-5,-5.0022,64,4,16.00,true
+"offset 5 s (other-movie intro) + living room",10,451,-5,-5.0044,9,3,3.00,false
+"offset 5 s (other-movie intro) + living room",10,466,-5,-5.0051,49,3,16.33,true
+"offset 5 s (other-movie intro) + living room",10,481,-5,-5.0055,63,3,21.00,true
+"offset 5 s (other-movie intro) + living room",10,496,-5,-5.0016,35,7,5.00,true
+"offset 5 s (other-movie intro) + living room",10,511,-5,-5.0040,64,4,16.00,true
+"offset 5 s (other-movie intro) + living room",10,526,-5,-5.0021,30,3,10.00,true
+"offset 5 s (other-movie intro) + living room",10,541,-5,-5.0086,29,2,14.50,true
+"offset 5 s (other-movie intro) + living room",10,556,-5,99.8240,3,3,1.00,false
+"offset 5 s (other-movie intro) + living room",10,571,-5,-5.0054,61,4,15.25,true
+"offset 5 s (other-movie intro) + living room",10,586,-5,-5.0035,50,4,12.50,true
+"offset 5 s (other-movie intro) + living room",10,601,-5,-5.0039,82,7,11.71,true
+"offset 5 s (other-movie intro) + living room",10,616,-5,-5.0039,66,4,16.50,true
+"offset 5 s (other-movie intro) + living room",10,631,-5,-5.0014,17,3,5.67,true
+"offset 5 s (other-movie intro) + living room",10,646,-5,82.4640,3,2,1.50,false
+"offset 5 s (other-movie intro) + living room",10,661,-5,-5.0020,8,3,2.67,false
+"offset 5 s (other-movie intro) + living room",10,676,-5,-5.0044,67,6,11.17,true
+"offset 5 s (other-movie intro) + living room",10,691,-5,-614.3680,3,3,1.00,false
+"offset 5 s (other-movie intro) + living room",10,706,-5,-12.7040,3,2,1.50,false
+"offset 5 s (other-movie intro) + living room",10,721,-5,-185.8080,3,2,1.50,false
+"offset 15 s (other-movie intro) + living room",10,16,-15,-15.0064,30,3,10.00,true
+"offset 15 s (other-movie intro) + living room",10,31,-15,-15.0076,42,3,14.00,true
+"offset 15 s (other-movie intro) + living room",10,46,-15,-15.0047,72,3,24.00,true
+"offset 15 s (other-movie intro) + living room",10,61,-15,-15.0064,10,3,3.33,true
+"offset 15 s (other-movie intro) + living room",10,76,-15,-15.0016,10,3,3.33,true
+"offset 15 s (other-movie intro) + living room",10,91,-15,-14.3680,3,2,1.50,false
+"offset 15 s (other-movie intro) + living room",10,106,-15,-14.9989,7,2,3.50,false
+"offset 15 s (other-movie intro) + living room",10,121,-15,-15.0055,64,3,21.33,true
+"offset 15 s (other-movie intro) + living room",10,136,-15,254.1920,3,3,1.00,false
+"offset 15 s (other-movie intro) + living room",10,151,-15,373.3760,3,3,1.00,false
+"offset 15 s (other-movie intro) + living room",10,166,-15,-15.0041,54,2,27.00,true
+"offset 15 s (other-movie intro) + living room",10,181,-15,-15.0027,15,3,5.00,true
+"offset 15 s (other-movie intro) + living room",10,196,-15,-15.0080,16,3,5.33,true
+"offset 15 s (other-movie intro) + living room",10,211,-15,-15.0080,54,3,18.00,true
+"offset 15 s (other-movie intro) + living room",10,226,-15,-15.0055,51,4,12.75,true
+"offset 15 s (other-movie intro) + living room",10,241,-15,387.7600,4,3,1.33,false
+"offset 15 s (other-movie intro) + living room",10,256,-15,-15.0000,4,3,1.33,false
+"offset 15 s (other-movie intro) + living room",10,271,-15,29.6960,3,3,1.00,false
+"offset 15 s (other-movie intro) + living room",10,286,-15,18.3200,2,2,1.00,false
+"offset 15 s (other-movie intro) + living room",10,301,-15,-15.0061,17,3,5.67,true
+"offset 15 s (other-movie intro) + living room",10,316,-15,-15.0024,17,5,3.40,true
+"offset 15 s (other-movie intro) + living room",10,331,-15,-15.0080,6,3,2.00,false
+"offset 15 s (other-movie intro) + living room",10,346,-15,-15.0036,36,3,12.00,true
+"offset 15 s (other-movie intro) + living room",10,361,-15,-15.0036,72,8,9.00,true
+"offset 15 s (other-movie intro) + living room",10,376,-15,-15.0058,43,3,14.33,true
+"offset 15 s (other-movie intro) + living room",10,391,-15,-15.0061,43,5,8.60,true
+"offset 15 s (other-movie intro) + living room",10,406,-15,-15.0072,20,4,5.00,true
+"offset 15 s (other-movie intro) + living room",10,421,-15,-15.0044,9,3,3.00,false
+"offset 15 s (other-movie intro) + living room",10,436,-15,-15.0056,47,3,15.67,true
+"offset 15 s (other-movie intro) + living room",10,451,-15,-15.0036,76,4,19.00,true
+"offset 15 s (other-movie intro) + living room",10,466,-15,-15.0013,12,3,4.00,true
+"offset 15 s (other-movie intro) + living room",10,481,-15,-15.0026,77,3,25.67,true
+"offset 15 s (other-movie intro) + living room",10,496,-15,-15.0073,46,2,23.00,true
+"offset 15 s (other-movie intro) + living room",10,511,-15,-15.0057,63,3,21.00,true
+"offset 15 s (other-movie intro) + living room",10,526,-15,-15.0074,26,5,5.20,true
+"offset 15 s (other-movie intro) + living room",10,541,-15,-15.0089,17,3,5.67,true
+"offset 15 s (other-movie intro) + living room",10,556,-15,-15.0069,14,6,2.33,false
+"offset 15 s (other-movie intro) + living room",10,571,-15,-15.0057,7,2,3.50,false
+"offset 15 s (other-movie intro) + living room",10,586,-15,-15.0048,96,5,19.20,true
+"offset 15 s (other-movie intro) + living room",10,601,-15,-15.0062,35,3,11.67,true
+"offset 15 s (other-movie intro) + living room",10,616,-15,-15.0044,49,5,9.80,true
+"offset 15 s (other-movie intro) + living room",10,631,-15,-15.0000,52,3,17.33,true
+"offset 15 s (other-movie intro) + living room",10,646,-15,-59.0880,2,2,1.00,false
+"offset 15 s (other-movie intro) + living room",10,661,-15,-15.0080,5,3,1.67,false
+"offset 15 s (other-movie intro) + living room",10,676,-15,-15.0052,17,4,4.25,true
+"offset 15 s (other-movie intro) + living room",10,691,-15,-15.0002,47,4,11.75,true
+"offset 15 s (other-movie intro) + living room",10,706,-15,-659.9840,3,3,1.00,false
+"offset 15 s (other-movie intro) + living room",10,721,-15,-226.8960,3,2,1.50,false
+"offset 15 s (other-movie intro) + living room",10,736,-15,-644.1440,3,3,1.00,false
+"offset 30 s (other-movie intro) + living room",10,31,-30,-30.0026,37,2,18.50,true
+"offset 30 s (other-movie intro) + living room",10,46,-30,-30.0023,63,3,21.00,true
+"offset 30 s (other-movie intro) + living room",10,61,-30,-30.0009,111,2,55.50,true
+"offset 30 s (other-movie intro) + living room",10,76,-30,-30.0037,13,3,4.33,true
+"offset 30 s (other-movie intro) + living room",10,91,-30,-30.0046,14,3,4.67,true
+"offset 30 s (other-movie intro) + living room",10,106,-30,372.9280,2,2,1.00,false
+"offset 30 s (other-movie intro) + living room",10,121,-30,266.0160,3,2,1.50,false
+"offset 30 s (other-movie intro) + living room",10,136,-30,-30.0010,47,3,15.67,true
+"offset 30 s (other-movie intro) + living room",10,151,-30,357.1040,3,3,1.00,false
+"offset 30 s (other-movie intro) + living room",10,166,-30,27.4240,3,2,1.50,false
+"offset 30 s (other-movie intro) + living room",10,181,-30,-30.0048,53,2,26.50,true
+"offset 30 s (other-movie intro) + living room",10,196,-30,-30.0120,12,4,3.00,true
+"offset 30 s (other-movie intro) + living room",10,211,-30,-30.0076,19,3,6.33,true
+"offset 30 s (other-movie intro) + living room",10,226,-30,-30.0036,62,3,20.67,true
+"offset 30 s (other-movie intro) + living room",10,241,-30,-30.0033,68,4,17.00,true
+"offset 30 s (other-movie intro) + living room",10,256,-30,428.8800,3,3,1.00,false
+"offset 30 s (other-movie intro) + living room",10,271,-30,-30.0000,11,3,3.67,true
+"offset 30 s (other-movie intro) + living room",10,286,-30,429.8240,3,3,1.00,false
+"offset 30 s (other-movie intro) + living room",10,301,-30,290.0000,3,2,1.50,false
+"offset 30 s (other-movie intro) + living room",10,316,-30,-30.0053,15,4,3.75,true
+"offset 30 s (other-movie intro) + living room",10,331,-30,-30.0053,24,4,6.00,true
+"offset 30 s (other-movie intro) + living room",10,346,-30,-30.0000,6,3,2.00,false
+"offset 30 s (other-movie intro) + living room",10,361,-30,-30.0030,32,3,10.67,true
+"offset 30 s (other-movie intro) + living room",10,376,-30,-30.0014,67,4,16.75,true
+"offset 30 s (other-movie intro) + living room",10,391,-30,-30.0039,41,3,13.67,true
+"offset 30 s (other-movie intro) + living room",10,406,-30,-30.0042,50,4,12.50,true
+"offset 30 s (other-movie intro) + living room",10,421,-30,-29.9966,33,4,8.25,true
+"offset 30 s (other-movie intro) + living room",10,436,-30,-30.0018,9,3,3.00,false
+"offset 30 s (other-movie intro) + living room",10,451,-30,-30.0033,49,3,16.33,true
+"offset 30 s (other-movie intro) + living room",10,466,-30,-30.0032,79,3,26.33,true
+"offset 30 s (other-movie intro) + living room",10,481,-30,-30.0083,23,4,5.75,true
+"offset 30 s (other-movie intro) + living room",10,496,-30,-30.0021,90,3,30.00,true
+"offset 30 s (other-movie intro) + living room",10,511,-30,-30.0011,57,4,14.25,true
+"offset 30 s (other-movie intro) + living room",10,526,-30,-30.0043,70,3,23.33,true
+"offset 30 s (other-movie intro) + living room",10,541,-30,-30.0046,28,4,7.00,true
+"offset 30 s (other-movie intro) + living room",10,556,-30,-30.0019,33,3,11.00,true
+"offset 30 s (other-movie intro) + living room",10,571,-30,-30.0044,33,4,8.25,true
+"offset 30 s (other-movie intro) + living room",10,586,-30,-30.0000,4,3,1.33,false
+"offset 30 s (other-movie intro) + living room",10,601,-30,-30.0035,110,4,27.50,true
+"offset 30 s (other-movie intro) + living room",10,616,-30,-30.0010,63,3,21.00,true
+"offset 30 s (other-movie intro) + living room",10,631,-30,-30.0003,62,8,7.75,true
+"offset 30 s (other-movie intro) + living room",10,646,-30,-30.0009,55,6,9.17,true
+"offset 30 s (other-movie intro) + living room",10,661,-30,-30.0000,8,3,2.67,false
+"offset 30 s (other-movie intro) + living room",10,676,-30,-35.3760,3,2,1.50,false
+"offset 30 s (other-movie intro) + living room",10,691,-30,-30.0027,18,7,2.57,false
+"offset 30 s (other-movie intro) + living room",10,706,-30,-30.0041,51,6,8.50,true
+"offset 30 s (other-movie intro) + living room",10,721,-30,-30.0071,9,3,3.00,false
+"offset 30 s (other-movie intro) + living room",10,736,-30,-549.7120,3,3,1.00,false
+"offset 30 s (other-movie intro) + living room",10,751,-30,-30.0160,4,3,1.33,false
+"offset 60 s (other-movie intro) + living room",10,61,-60,-60.0013,36,3,12.00,true
+"offset 60 s (other-movie intro) + living room",10,76,-60,-60.0015,65,3,21.67,true
+"offset 60 s (other-movie intro) + living room",10,91,-60,-60.0014,117,3,39.00,true
+"offset 60 s (other-movie intro) + living room",10,106,-60,-60.0160,10,2,5.00,true
+"offset 60 s (other-movie intro) + living room",10,121,-60,-60.0053,12,4,3.00,true
+"offset 60 s (other-movie intro) + living room",10,136,-60,414.2293,3,2,1.50,false
+"offset 60 s (other-movie intro) + living room",10,151,-60,-60.0015,11,3,3.67,true
+"offset 60 s (other-movie intro) + living room",10,166,-60,-60.0022,51,3,17.00,true
+"offset 60 s (other-movie intro) + living room",10,181,-60,177.2960,2,2,1.00,false
+"offset 60 s (other-movie intro) + living room",10,196,-60,-60.0000,4,3,1.33,false
+"offset 60 s (other-movie intro) + living room",10,211,-60,-60.0011,76,3,25.33,true
+"offset 60 s (other-movie intro) + living room",10,226,-60,-60.0122,17,4,4.25,true
+"offset 60 s (other-movie intro) + living room",10,241,-60,-60.0034,14,3,4.67,true
+"offset 60 s (other-movie intro) + living room",10,256,-60,-60.0043,56,2,28.00,true
+"offset 60 s (other-movie intro) + living room",10,271,-60,-60.0030,105,3,35.00,true
+"offset 60 s (other-movie intro) + living room",10,286,-60,-59.9960,4,2,2.00,false
+"offset 60 s (other-movie intro) + living room",10,301,-60,-60.0080,8,4,2.00,false
+"offset 60 s (other-movie intro) + living room",10,316,-60,-151.2800,3,2,1.50,false
+"offset 60 s (other-movie intro) + living room",10,331,-60,-85.9520,3,3,1.00,false
+"offset 60 s (other-movie intro) + living room",10,346,-60,-60.0033,24,3,8.00,true
+"offset 60 s (other-movie intro) + living room",10,361,-60,-60.0030,32,3,10.67,true
+"offset 60 s (other-movie intro) + living room",10,376,-60,-60.0048,10,4,2.50,false
+"offset 60 s (other-movie intro) + living room",10,391,-60,-60.0035,23,3,7.67,true
+"offset 60 s (other-movie intro) + living room",10,406,-60,-60.0032,90,5,18.00,true
+"offset 60 s (other-movie intro) + living room",10,421,-60,-60.0015,44,3,14.67,true
+"offset 60 s (other-movie intro) + living room",10,436,-60,-60.0039,73,3,24.33,true
+"offset 60 s (other-movie intro) + living room",10,451,-60,-60.0023,35,5,7.00,true
+"offset 60 s (other-movie intro) + living room",10,466,-60,-60.0046,7,3,2.33,false
+"offset 60 s (other-movie intro) + living room",10,481,-60,-60.0006,51,2,25.50,true
+"offset 60 s (other-movie intro) + living room",10,496,-60,-60.0030,75,4,18.75,true
+"offset 60 s (other-movie intro) + living room",10,511,-60,-60.0091,14,3,4.67,true
+"offset 60 s (other-movie intro) + living room",10,526,-60,-60.0011,104,9,11.56,true
+"offset 60 s (other-movie intro) + living room",10,541,-60,-60.0023,62,5,12.40,true
+"offset 60 s (other-movie intro) + living room",10,556,-60,-60.0027,83,3,27.67,true
+"offset 60 s (other-movie intro) + living room",10,571,-60,-60.0022,29,6,4.83,true
+"offset 60 s (other-movie intro) + living room",10,586,-60,-60.0037,35,3,11.67,true
+"offset 60 s (other-movie intro) + living room",10,601,-60,-60.0037,26,6,4.33,true
+"offset 60 s (other-movie intro) + living room",10,616,-60,-60.0018,9,3,3.00,false
+"offset 60 s (other-movie intro) + living room",10,631,-60,-60.0029,100,4,25.00,true
+"offset 60 s (other-movie intro) + living room",10,646,-60,-60.0019,59,4,14.75,true
+"offset 60 s (other-movie intro) + living room",10,661,-60,-60.0017,77,13,5.92,true
+"offset 60 s (other-movie intro) + living room",10,676,-60,-60.0022,57,3,19.00,true
+"offset 60 s (other-movie intro) + living room",10,691,-60,-60.0000,4,3,1.33,false
+"offset 60 s (other-movie intro) + living room",10,706,-60,-113.7920,3,3,1.00,false
+"offset 60 s (other-movie intro) + living room",10,721,-60,-59.9968,10,5,2.00,false
+"offset 60 s (other-movie intro) + living room",10,736,-60,-60.0053,75,5,15.00,true
+"offset 60 s (other-movie intro) + living room",10,751,-60,-60.0160,12,3,4.00,true
+"offset 60 s (other-movie intro) + living room",10,766,-60,-483.6960,3,3,1.00,false
+"offset 60 s (other-movie intro) + living room",10,781,-60,-130.1280,3,2,1.50,false
+"offset 300 s (other-movie intro) + living room",10,301,-300,-300.0029,38,2,19.00,true
+"offset 300 s (other-movie intro) + living room",10,316,-300,-300.0005,60,3,20.00,true
+"offset 300 s (other-movie intro) + living room",10,331,-300,-300.0014,127,3,42.33,true
+"offset 300 s (other-movie intro) + living room",10,346,-300,-300.0066,17,3,5.67,true
+"offset 300 s (other-movie intro) + living room",10,361,-300,-300.0064,15,3,5.00,true
+"offset 300 s (other-movie intro) + living room",10,376,-300,207.5680,3,3,1.00,false
+"offset 300 s (other-movie intro) + living room",10,391,-300,-299.9982,9,2,4.50,false
+"offset 300 s (other-movie intro) + living room",10,406,-300,-300.0014,59,3,19.67,true
+"offset 300 s (other-movie intro) + living room",10,421,-300,-330.7200,3,2,1.50,false
+"offset 300 s (other-movie intro) + living room",10,436,-300,-300.0000,5,3,1.67,false
+"offset 300 s (other-movie intro) + living room",10,451,-300,-300.0018,71,3,23.67,true
+"offset 300 s (other-movie intro) + living room",10,466,-300,-300.0070,23,3,7.67,true
+"offset 300 s (other-movie intro) + living room",10,481,-300,-300.0047,24,3,8.00,true
+"offset 300 s (other-movie intro) + living room",10,496,-300,-300.0046,73,2,36.50,true
+"offset 300 s (other-movie intro) + living room",10,511,-300,-300.0028,79,4,19.75,true
+"offset 300 s (other-movie intro) + living room",10,526,-300,-300.0000,3,2,1.50,false
+"offset 300 s (other-movie intro) + living room",10,541,-300,-300.0027,6,2,3.00,false
+"offset 300 s (other-movie intro) + living room",10,556,-300,88.9120,2,2,1.00,false
+"offset 300 s (other-movie intro) + living room",10,571,-300,-326.7040,3,3,1.00,false
+"offset 300 s (other-movie intro) + living room",10,586,-300,-300.0007,22,2,11.00,true
+"offset 300 s (other-movie intro) + living room",10,601,-300,-300.0039,29,3,9.67,true
+"offset 300 s (other-movie intro) + living room",10,616,-300,-300.0037,13,4,3.25,true
+"offset 300 s (other-movie intro) + living room",10,631,-300,-300.0046,21,5,4.20,true
+"offset 300 s (other-movie intro) + living room",10,646,-300,-300.0015,88,4,22.00,true
+"offset 300 s (other-movie intro) + living room",10,661,-300,-300.0010,50,3,16.67,true
+"offset 300 s (other-movie intro) + living room",10,676,-300,-300.0054,65,4,16.25,true
+"offset 300 s (other-movie intro) + living room",10,691,-300,-300.0018,44,3,14.67,true
+"offset 300 s (other-movie intro) + living room",10,706,-300,-288.1440,3,3,1.00,false
+"offset 300 s (other-movie intro) + living room",10,721,-300,-300.0014,59,3,19.67,true
+"offset 300 s (other-movie intro) + living room",10,736,-300,-300.0016,71,3,23.67,true
+"offset 300 s (other-movie intro) + living room",10,751,-300,-300.0111,23,4,5.75,true
+"offset 300 s (other-movie intro) + living room",10,766,-300,-300.0021,98,4,24.50,true
+"offset 300 s (other-movie intro) + living room",10,781,-300,-300.0028,51,4,12.75,true
+"offset 300 s (other-movie intro) + living room",10,796,-300,-300.0013,62,3,20.67,true
+"offset 300 s (other-movie intro) + living room",10,811,-300,-300.0013,25,5,5.00,true
+"offset 300 s (other-movie intro) + living room",10,826,-300,-300.0027,35,4,8.75,true
+"offset 300 s (other-movie intro) + living room",10,841,-300,-300.0042,23,4,5.75,true
+"offset 300 s (other-movie intro) + living room",10,856,-300,-300.0027,6,3,2.00,false
+"offset 300 s (other-movie intro) + living room",10,871,-300,-300.0022,88,5,17.60,true
+"offset 300 s (other-movie intro) + living room",10,886,-300,-300.0023,71,4,17.75,true
+"offset 300 s (other-movie intro) + living room",10,901,-300,-300.0021,85,9,9.44,true
+"offset 300 s (other-movie intro) + living room",10,916,-300,-300.0020,56,5,11.20,true
+"offset 300 s (other-movie intro) + living room",10,931,-300,-208.6720,3,3,1.00,false
+"offset 300 s (other-movie intro) + living room",10,946,-300,-300.0040,4,3,1.33,false
+"offset 300 s (other-movie intro) + living room",10,961,-300,-299.9983,19,4,4.75,true
+"offset 300 s (other-movie intro) + living room",10,976,-300,-300.0037,70,4,17.50,true
+"offset 300 s (other-movie intro) + living room",10,991,-300,-300.0160,7,3,2.33,false
+"offset 300 s (other-movie intro) + living room",10,1006,-300,-1008.0640,3,3,1.00,false
+"offset 300 s (other-movie intro) + living room",10,1021,-300,-874.7360,3,3,1.00,false
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,31,-18,-18.0053,24,3,8.00,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,46,-18,-18.0013,107,2,53.50,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,61,-18,-18.0040,20,4,5.00,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,76,-18,-18.0067,24,3,8.00,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,91,-18,580.9120,2,2,1.00,false
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,106,-18,-18.0000,9,3,3.00,false
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,121,-18,-18.0014,71,2,35.50,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,136,-18,-18.0000,6,3,2.00,false
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,151,-18,-100.2240,3,3,1.00,false
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,166,-18,-18.0038,51,3,17.00,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,181,-18,-17.9987,12,3,4.00,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,196,-18,-18.0088,29,3,9.67,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,211,-18,-18.0024,66,3,22.00,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,226,-18,-18.0021,61,3,20.33,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,241,-18,-18.0000,20,3,6.67,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,256,-18,-18.0038,17,3,5.67,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,271,-18,390.0960,2,2,1.00,false
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,286,-18,373.1520,3,3,1.00,false
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,301,-18,-18.0000,8,4,2.00,false
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,331,2,1.9985,31,3,10.33,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,346,2,1.9989,45,3,15.00,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,361,2,1.9992,42,3,14.00,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,376,2,1.9975,70,3,23.33,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,391,2,1.9970,43,5,8.60,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,406,2,1.9973,6,3,2.00,false
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,421,2,1.9982,62,3,20.67,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,436,2,1.9964,67,3,22.33,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,451,2,1.9926,26,4,6.50,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,466,2,1.9980,65,4,16.25,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,481,2,1.9959,66,4,16.50,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,496,2,1.9973,101,3,33.67,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,511,2,1.9990,16,3,5.33,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,526,2,1.9970,16,3,5.33,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,541,2,1.9963,13,5,2.60,false
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,556,2,1.9963,13,4,3.25,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,571,2,1.9970,80,4,20.00,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,586,2,1.9992,58,3,19.33,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,601,2,1.9990,100,9,11.11,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,616,2,1.9958,49,4,12.25,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,631,2,-16.2400,3,3,1.00,false
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,646,2,-479.6320,2,2,1.00,false
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,661,2,2.0006,26,8,3.25,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,676,2,1.9948,34,5,6.80,true
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,691,2,1.9931,7,3,2.33,false
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,706,2,-461.8880,4,2,2.00,false
+"alternate cut: +18 s intro, 20 s scene removed at 300 s",10,721,2,2.0000,3,3,1.00,false
+"Sintel: clean digital",10,1,0,0.0000,1687,12,140.58,true
+"Sintel: clean digital",10,16,0,0.0000,1690,9,187.78,true
+"Sintel: clean digital",10,31,0,0.0000,1754,30,58.47,true
+"Sintel: clean digital",10,46,0,0.0000,1668,3,556.00,true
+"Sintel: clean digital",10,61,0,0.0000,1494,3,498.00,true
+"Sintel: clean digital",10,76,0,0.0000,1764,3,588.00,true
+"Sintel: clean digital",10,91,0,0.0000,1622,4,405.50,true
+"Sintel: clean digital",10,106,0,0.0000,1575,2,787.50,true
+"Sintel: clean digital",10,121,0,0.0000,1587,7,226.71,true
+"Sintel: clean digital",10,136,0,0.0000,1549,3,516.33,true
+"Sintel: clean digital",10,151,0,0.0000,1572,2,786.00,true
+"Sintel: clean digital",10,166,0,0.0000,1685,3,561.67,true
+"Sintel: clean digital",10,181,0,0.0000,1477,4,369.25,true
+"Sintel: clean digital",10,196,0,0.0000,1735,5,347.00,true
+"Sintel: clean digital",10,211,0,0.0000,1426,4,356.50,true
+"Sintel: clean digital",10,226,0,0.0000,1805,6,300.83,true
+"Sintel: clean digital",10,241,0,0.0000,1805,5,361.00,true
+"Sintel: clean digital",10,256,0,0.0000,1560,2,780.00,true
+"Sintel: clean digital",10,271,0,0.0000,1712,5,342.40,true
+"Sintel: clean digital",10,286,0,0.0000,1775,4,443.75,true
+"Sintel: clean digital",10,301,0,0.0000,1765,3,588.33,true
+"Sintel: clean digital",10,316,0,0.0000,1660,3,553.33,true
+"Sintel: clean digital",10,331,0,0.0000,1710,3,570.00,true
+"Sintel: clean digital",10,346,0,0.0000,1773,7,253.29,true
+"Sintel: clean digital",10,361,0,0.0000,1800,10,180.00,true
+"Sintel: clean digital",10,376,0,0.0000,1790,3,596.67,true
+"Sintel: clean digital",10,391,0,0.0000,1774,4,443.50,true
+"Sintel: clean digital",10,406,0,0.0000,1815,6,302.50,true
+"Sintel: clean digital",10,421,0,0.0000,1785,25,71.40,true
+"Sintel: clean digital",10,436,0,0.0000,1238,3,412.67,true
+"Sintel: clean digital",10,451,0,0.0000,1490,7,212.86,true
+"Sintel: clean digital",10,466,0,0.0000,1755,9,195.00,true
+"Sintel: clean digital",10,481,0,0.0000,1705,5,341.00,true
+"Sintel: clean digital",10,496,0,0.0000,1570,3,523.33,true
+"Sintel: clean digital",10,511,0,0.0000,1517,4,379.25,true
+"Sintel: clean digital",10,526,0,0.0000,1380,2,690.00,true
+"Sintel: clean digital",10,541,0,0.0000,1745,2,872.50,true
+"Sintel: clean digital",10,556,0,0.0000,1535,3,511.67,true
+"Sintel: clean digital",10,571,0,0.0000,1600,5,320.00,true
+"Sintel: clean digital",10,586,0,0.0000,1680,4,420.00,true
+"Sintel: clean digital",10,601,0,0.0000,1333,19,70.16,true
+"Sintel: clean digital",10,616,0,0.0000,1740,19,91.58,true
+"Sintel: clean digital",10,631,0,0.0000,1795,6,299.17,true
+"Sintel: clean digital",10,646,0,0.0000,1780,9,197.78,true
+"Sintel: clean digital",10,661,0,0.0000,1594,9,177.11,true
+"Sintel: clean digital",10,676,0,0.0000,1054,3,351.33,true
+"Sintel: clean digital",10,691,0,0.0000,1474,4,368.50,true
+"Sintel: clean digital",10,706,0,0.0000,1646,3,548.67,true
+"Sintel: clean digital",10,721,0,0.0000,1750,7,250.00,true
+"Sintel: clean digital",10,736,0,0.0000,1680,9,186.67,true
+"Sintel: clean digital",10,751,0,0.0000,1675,6,279.17,true
+"Sintel: clean digital",10,766,0,0.0000,1566,12,130.50,true
+"Sintel: clean digital",10,781,0,0.0000,1765,3,588.33,true
+"Sintel: clean digital",10,796,0,0.0000,1810,5,362.00,true
+"Sintel: clean digital",10,811,0,0.0000,1735,6,289.17,true
+"Sintel: clean digital",10,826,0,0.0000,1815,5,363.00,true
+"Sintel: clean digital",10,841,0,0.0000,1700,3,566.67,true
+"Sintel: clean digital",10,856,0,0.0000,1775,5,355.00,true
+"Sintel: clean digital",10,871,0,0.0000,1595,10,159.50,true
+"Sintel: living room",10,1,0,-0.0074,13,6,2.17,false
+"Sintel: living room",10,16,0,-0.0080,20,3,6.67,true
+"Sintel: living room",10,31,0,-0.0058,25,4,6.25,true
+"Sintel: living room",10,46,0,-0.0019,101,3,33.67,true
+"Sintel: living room",10,61,0,-0.0027,54,3,18.00,true
+"Sintel: living room",10,76,0,-0.0059,27,3,9.00,true
+"Sintel: living room",10,91,0,-0.0064,15,3,5.00,true
+"Sintel: living room",10,106,0,0.0000,4,3,1.33,false
+"Sintel: living room",10,121,0,-0.0064,10,3,3.33,true
+"Sintel: living room",10,136,0,0.0000,22,3,7.33,true
+"Sintel: living room",10,151,0,-0.0080,16,3,5.33,true
+"Sintel: living room",10,166,0,240.3040,3,3,1.00,false
+"Sintel: living room",10,181,0,-0.0020,16,3,5.33,true
+"Sintel: living room",10,196,0,0.0040,4,2,2.00,false
+"Sintel: living room",10,211,0,7.4560,3,3,1.00,false
+"Sintel: living room",10,226,0,74.3840,3,2,1.50,false
+"Sintel: living room",10,241,0,-0.0019,33,3,11.00,true
+"Sintel: living room",10,256,0,-0.0014,47,3,15.67,true
+"Sintel: living room",10,271,0,0.0016,10,3,3.33,true
+"Sintel: living room",10,286,0,-0.0035,113,3,37.67,true
+"Sintel: living room",10,301,0,-0.0051,75,3,25.00,true
+"Sintel: living room",10,316,0,-0.0011,84,3,28.00,true
+"Sintel: living room",10,331,0,-0.0028,69,3,23.00,true
+"Sintel: living room",10,346,0,-0.0009,17,5,3.40,true
+"Sintel: living room",10,361,0,-0.0044,44,3,14.67,true
+"Sintel: living room",10,376,0,-0.0044,99,4,24.75,true
+"Sintel: living room",10,391,0,-0.0045,46,3,15.33,true
+"Sintel: living room",10,406,0,-0.0068,75,5,15.00,true
+"Sintel: living room",10,421,0,-0.0096,10,3,3.33,true
+"Sintel: living room",10,436,0,-328.2720,3,3,1.00,false
+"Sintel: living room",10,451,0,-0.0075,15,3,5.00,true
+"Sintel: living room",10,466,0,0.0040,4,3,1.33,false
+"Sintel: living room",10,481,0,-249.0560,2,2,1.00,false
+"Sintel: living room",10,496,0,-0.0080,6,3,2.00,false
+"Sintel: living room",10,511,0,349.9840,3,3,1.00,false
+"Sintel: living room",10,526,0,-119.6960,3,3,1.00,false
+"Sintel: living room",10,541,0,-0.0003,56,3,18.67,true
+"Sintel: living room",10,556,0,-0.0020,55,3,18.33,true
+"Sintel: living room",10,571,0,-0.0018,82,3,27.33,true
+"Sintel: living room",10,586,0,-0.0047,34,3,11.33,true
+"Sintel: living room",10,601,0,-0.0011,43,2,21.50,true
+"Sintel: living room",10,616,0,98.6240,3,2,1.50,false
+"Sintel: living room",10,631,0,-0.0089,9,3,3.00,false
+"Sintel: living room",10,646,0,-0.0012,41,4,10.25,true
+"Sintel: living room",10,661,0,-0.0062,31,4,7.75,true
+"Sintel: living room",10,676,0,-0.0020,8,2,4.00,false
+"Sintel: living room",10,691,0,-520.2240,3,2,1.50,false
+"Sintel: living room",10,706,0,-46.2080,2,2,1.00,false
+"Sintel: living room",10,721,0,91.8880,3,3,1.00,false
+"Sintel: living room",10,736,0,-728.0000,4,3,1.33,false
+"Sintel: living room",10,751,0,-0.0032,5,3,1.67,false
+"Sintel: living room",10,766,0,-0.0116,11,3,3.67,true
+"Sintel: living room",10,781,0,-0.0086,28,3,9.33,true
+"Sintel: living room",10,796,0,-0.0145,11,4,2.75,false
+"Sintel: living room",10,811,0,-0.0070,23,4,5.75,true
+"Sintel: living room",10,826,0,-0.0029,28,5,5.60,true
+"Sintel: living room",10,841,0,-0.0017,86,4,21.50,true
+"Sintel: living room",10,856,0,-0.0058,97,3,32.33,true
+"Sintel: living room",10,871,0,-0.0073,24,5,4.80,true
+"Sintel: living room hard",10,1,0,-0.0080,6,5,1.20,false
+"Sintel: living room hard",10,16,0,29.9998,87,7,12.43,true
+"Sintel: living room hard",10,31,0,30.0000,20,4,5.00,true
+"Sintel: living room hard",10,46,0,-0.0018,78,2,39.00,true
+"Sintel: living room hard",10,61,0,-0.0036,18,3,6.00,true
+"Sintel: living room hard",10,76,0,0.0000,7,3,2.33,false
+"Sintel: living room hard",10,91,0,-0.0053,12,3,4.00,true
+"Sintel: living room hard",10,106,0,174.3040,3,2,1.50,false
+"Sintel: living room hard",10,121,0,444.6880,3,3,1.00,false
+"Sintel: living room hard",10,136,0,0.0000,9,2,4.50,false
+"Sintel: living room hard",10,151,0,29.9968,10,6,1.67,false
+"Sintel: living room hard",10,166,0,30.0000,5,3,1.67,false
+"Sintel: living room hard",10,181,0,-0.0037,13,5,2.60,false
+"Sintel: living room hard",10,196,0,35.9360,3,3,1.00,false
+"Sintel: living room hard",10,211,0,30.0000,20,3,6.67,true
+"Sintel: living room hard",10,226,0,30.0010,46,3,15.33,true
+"Sintel: living room hard",10,241,0,-0.0044,18,4,4.50,true
+"Sintel: living room hard",10,256,0,30.0005,96,28,3.43,true
+"Sintel: living room hard",10,271,0,30.0002,161,3,53.67,true
+"Sintel: living room hard",10,286,0,-0.0041,51,11,4.64,true
+"Sintel: living room hard",10,301,0,-0.0074,43,9,4.78,true
+"Sintel: living room hard",10,316,0,-0.0016,61,3,20.33,true
+"Sintel: living room hard",10,331,0,-0.0020,49,5,9.80,true
+"Sintel: living room hard",10,346,0,29.9995,70,3,23.33,true
+"Sintel: living room hard",10,361,0,-0.0042,19,10,1.90,false
+"Sintel: living room hard",10,376,0,-0.0041,27,6,4.50,true
+"Sintel: living room hard",10,391,0,-0.0045,25,3,8.33,true
+"Sintel: living room hard",10,406,0,-0.0080,60,5,12.00,true
+"Sintel: living room hard",10,421,0,-0.0053,6,3,2.00,false
+"Sintel: living room hard",10,436,0,-95.9200,3,2,1.50,false
+"Sintel: living room hard",10,451,0,-0.0032,5,3,1.67,false
+"Sintel: living room hard",10,466,0,325.6000,2,2,1.00,false
+"Sintel: living room hard",10,481,0,-430.7360,3,3,1.00,false
+"Sintel: living room hard",10,496,0,-0.0096,5,3,1.67,false
+"Sintel: living room hard",10,511,0,30.0000,168,3,56.00,true
+"Sintel: living room hard",10,526,0,30.0000,155,3,51.67,true
+"Sintel: living room hard",10,541,0,0.0005,34,19,1.79,false
+"Sintel: living room hard",10,556,0,-0.0032,40,14,2.86,false
+"Sintel: living room hard",10,571,0,30.0000,120,19,6.32,true
+"Sintel: living room hard",10,586,0,-0.0050,29,3,9.67,true
+"Sintel: living room hard",10,601,0,-0.0027,36,3,12.00,true
+"Sintel: living room hard",10,616,0,29.9968,10,3,3.33,true
+"Sintel: living room hard",10,631,0,30.0000,16,3,5.33,true
+"Sintel: living room hard",10,646,0,30.0000,13,13,1.00,false
+"Sintel: living room hard",10,661,0,0.0000,14,4,3.50,true
+"Sintel: living room hard",10,676,0,0.0000,8,2,4.00,false
+"Sintel: living room hard",10,691,0,-653.4880,2,2,1.00,false
+"Sintel: living room hard",10,706,0,44.8960,3,3,1.00,false
+"Sintel: living room hard",10,721,0,-481.8240,3,3,1.00,false
+"Sintel: living room hard",10,736,0,-468.0960,5,3,1.67,false
+"Sintel: living room hard",10,751,0,-0.0240,4,3,1.33,false
+"Sintel: living room hard",10,766,0,30.0034,14,6,2.33,false
+"Sintel: living room hard",10,781,0,29.9947,9,5,1.80,false
+"Sintel: living room hard",10,796,0,30.0015,11,6,1.83,false
+"Sintel: living room hard",10,811,0,29.9990,16,7,2.29,false
+"Sintel: living room hard",10,826,0,30.0012,27,11,2.45,false
+"Sintel: living room hard",10,841,0,-0.0060,45,5,9.00,true
+"Sintel: living room hard",10,856,0,-0.0051,47,3,15.67,true
+"Sintel: living room hard",10,871,0,-0.0093,24,6,4.00,true
+"NEG: Sintel queried against ToS",10,1,,155.8880,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,16,,558.3200,3,2,1.50,false
+"NEG: Sintel queried against ToS",10,31,,32.5920,4,3,1.33,false
+"NEG: Sintel queried against ToS",10,46,,617.0560,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,61,,468.8480,3,2,1.50,false
+"NEG: Sintel queried against ToS",10,76,,565.9520,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,91,,556.4960,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,106,,194.4480,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,121,,183.0400,2,2,1.00,false
+"NEG: Sintel queried against ToS",10,136,,-10.2560,2,2,1.00,false
+"NEG: Sintel queried against ToS",10,151,,-140.9760,2,2,1.00,false
+"NEG: Sintel queried against ToS",10,166,,515.6920,4,3,1.33,false
+"NEG: Sintel queried against ToS",10,181,,36.4800,3,2,1.50,false
+"NEG: Sintel queried against ToS",10,196,,-52.8320,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,211,,-165.1360,3,2,1.50,false
+"NEG: Sintel queried against ToS",10,226,,-226.5280,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,241,,420.6840,4,3,1.33,false
+"NEG: Sintel queried against ToS",10,256,,-166.1600,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,271,,-97.6160,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,286,,230.6880,4,3,1.33,false
+"NEG: Sintel queried against ToS",10,301,,96.0800,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,316,,151.7760,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,331,,345.4400,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,346,,170.5600,4,3,1.33,false
+"NEG: Sintel queried against ToS",10,361,,246.6080,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,376,,0.1440,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,391,,-346.7360,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,406,,-270.1856,5,3,1.67,false
+"NEG: Sintel queried against ToS",10,421,,-161.8080,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,436,,48.1600,2,2,1.00,false
+"NEG: Sintel queried against ToS",10,451,,-180.6720,4,2,2.00,false
+"NEG: Sintel queried against ToS",10,466,,-113.0720,3,2,1.50,false
+"NEG: Sintel queried against ToS",10,481,,-342.9760,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,496,,-353.2480,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,511,,-157.8240,2,2,1.00,false
+"NEG: Sintel queried against ToS",10,526,,74.9920,3,2,1.50,false
+"NEG: Sintel queried against ToS",10,541,,-4.8960,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,556,,118.5440,2,2,1.00,false
+"NEG: Sintel queried against ToS",10,571,,-256.7520,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,586,,-330.5120,2,2,1.00,false
+"NEG: Sintel queried against ToS",10,601,,-103.2640,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,616,,-538.9760,3,2,1.50,false
+"NEG: Sintel queried against ToS",10,631,,-368.5760,3,2,1.50,false
+"NEG: Sintel queried against ToS",10,646,,-269.2480,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,661,,-265.0080,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,676,,-115.6080,2,2,1.00,false
+"NEG: Sintel queried against ToS",10,691,,-64.3040,3,2,1.50,false
+"NEG: Sintel queried against ToS",10,706,,17.4400,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,721,,-71.1360,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,736,,-71.4080,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,751,,-233.3120,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,766,,-609.5520,2,2,1.00,false
+"NEG: Sintel queried against ToS",10,781,,-701.1040,3,2,1.50,false
+"NEG: Sintel queried against ToS",10,796,,-390.8520,4,3,1.33,false
+"NEG: Sintel queried against ToS",10,811,,-524.0640,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,826,,-451.6640,3,3,1.00,false
+"NEG: Sintel queried against ToS",10,841,,-170.2560,3,2,1.50,false
+"NEG: Sintel queried against ToS",10,856,,-426.7840,3,2,1.50,false
+"NEG: Sintel queried against ToS",10,871,,-244.9600,2,2,1.00,false
+"NEG: Sintel living room vs ToS",10,1,,470.6240,3,2,1.50,false
+"NEG: Sintel living room vs ToS",10,16,,85.6800,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,31,,630.0960,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,46,,75.8120,4,3,1.33,false
+"NEG: Sintel living room vs ToS",10,61,,469.9520,3,2,1.50,false
+"NEG: Sintel living room vs ToS",10,76,,539.7920,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,91,,569.3440,5,3,1.67,false
+"NEG: Sintel living room vs ToS",10,106,,318.4800,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,121,,470.9440,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,136,,347.9200,3,2,1.50,false
+"NEG: Sintel living room vs ToS",10,151,,390.3573,3,2,1.50,false
+"NEG: Sintel living room vs ToS",10,166,,-137.0080,3,2,1.50,false
+"NEG: Sintel living room vs ToS",10,181,,405.4240,2,2,1.00,false
+"NEG: Sintel living room vs ToS",10,196,,258.7040,2,2,1.00,false
+"NEG: Sintel living room vs ToS",10,211,,-146.7680,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,226,,-204.6560,2,2,1.00,false
+"NEG: Sintel living room vs ToS",10,241,,157.5200,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,256,,258.2080,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,271,,263.1040,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,286,,228.5760,3,2,1.50,false
+"NEG: Sintel living room vs ToS",10,301,,272.4640,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,316,,39.7120,4,3,1.33,false
+"NEG: Sintel living room vs ToS",10,331,,346.0640,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,346,,-226.5440,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,361,,304.5440,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,376,,90.7200,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,391,,-252.6987,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,406,,173.4720,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,421,,-317.6320,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,436,,-215.3760,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,451,,95.8720,4,3,1.33,false
+"NEG: Sintel living room vs ToS",10,466,,105.7600,4,3,1.33,false
+"NEG: Sintel living room vs ToS",10,481,,-203.9040,3,2,1.50,false
+"NEG: Sintel living room vs ToS",10,496,,-196.4160,3,2,1.50,false
+"NEG: Sintel living room vs ToS",10,511,,-236.0160,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,526,,9.7600,3,2,1.50,false
+"NEG: Sintel living room vs ToS",10,541,,-416.5120,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,556,,-284.6720,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,571,,113.1520,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,586,,-315.6480,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,601,,-43.6040,4,3,1.33,false
+"NEG: Sintel living room vs ToS",10,616,,-111.7760,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,631,,52.6880,2,2,1.00,false
+"NEG: Sintel living room vs ToS",10,646,,-506.4800,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,661,,-604.0000,5,2,2.50,false
+"NEG: Sintel living room vs ToS",10,676,,-535.9360,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,691,,-174.1120,2,2,1.00,false
+"NEG: Sintel living room vs ToS",10,706,,-461.8880,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,721,,-226.8960,3,2,1.50,false
+"NEG: Sintel living room vs ToS",10,736,,-76.8160,2,2,1.00,false
+"NEG: Sintel living room vs ToS",10,751,,-429.2000,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,766,,-768.0640,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,781,,-567.9680,4,3,1.33,false
+"NEG: Sintel living room vs ToS",10,796,,-579.0880,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,811,,-417.7120,4,3,1.33,false
+"NEG: Sintel living room vs ToS",10,826,,-392.0040,4,3,1.33,false
+"NEG: Sintel living room vs ToS",10,841,,-631.4240,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,856,,-141.6320,3,3,1.00,false
+"NEG: Sintel living room vs ToS",10,871,,-177.2320,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,1,,310.4320,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,16,,630.1920,3,2,1.50,false
+"NEG: ToS queried against Sintel",10,31,,135.7600,2,2,1.00,false
+"NEG: ToS queried against Sintel",10,46,,346.7360,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,61,,-32.5920,4,3,1.33,false
+"NEG: ToS queried against Sintel",10,76,,538.9760,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,91,,173.3120,2,2,1.00,false
+"NEG: ToS queried against Sintel",10,106,,291.0560,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,121,,610.1120,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,136,,270.1856,5,3,1.67,false
+"NEG: ToS queried against Sintel",10,151,,-155.8880,3,2,1.50,false
+"NEG: ToS queried against Sintel",10,166,,-128.9120,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,181,,537.7280,2,2,1.00,false
+"NEG: ToS queried against Sintel",10,196,,444.9120,3,2,1.50,false
+"NEG: ToS queried against Sintel",10,211,,452.1920,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,226,,-36.4800,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,241,,-25.5360,3,2,1.50,false
+"NEG: ToS queried against Sintel",10,256,,564.4960,4,3,1.33,false
+"NEG: ToS queried against Sintel",10,271,,180.6720,4,3,1.33,false
+"NEG: ToS queried against Sintel",10,286,,524.0640,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,301,,-194.4480,3,2,1.50,false
+"NEG: ToS queried against Sintel",10,316,,-36.6720,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,331,,-70.8160,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,346,,157.3600,3,2,1.50,false
+"NEG: ToS queried against Sintel",10,361,,446.3680,3,2,1.50,false
+"NEG: ToS queried against Sintel",10,376,,269.2480,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,391,,-153.7013,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,406,,-96.0800,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,421,,247.9200,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,436,,-193.6640,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,451,,261.5680,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,466,,-151.7760,3,2,1.50,false
+"NEG: ToS queried against Sintel",10,481,,115.5840,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,496,,313.8560,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,511,,-85.2800,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,526,,-468.8480,3,2,1.50,false
+"NEG: ToS queried against Sintel",10,541,,-429.7760,2,2,1.00,false
+"NEG: ToS queried against Sintel",10,556,,-554.9120,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,571,,-558.3200,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,586,,143.1840,2,2,1.00,false
+"NEG: ToS queried against Sintel",10,601,,-200.4000,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,616,,112.7200,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,631,,-353.5200,3,2,1.50,false
+"NEG: ToS queried against Sintel",10,646,,-556.4960,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,661,,-368.9760,5,3,1.67,false
+"NEG: ToS queried against Sintel",10,676,,-113.8680,4,3,1.33,false
+"NEG: ToS queried against Sintel",10,691,,-368.9920,3,3,1.00,false
+"NEG: ToS queried against Sintel",10,706,,-537.2267,3,2,1.50,false
+"NEG: ToS queried against Sintel",10,721,,-473.1680,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,1,,270.3560,4,2,2.00,false
+"NEG: ToS living room vs Sintel",10,16,,362.3200,3,2,1.50,false
+"NEG: ToS living room vs Sintel",10,31,,281.9840,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,46,,313.0080,3,2,1.50,false
+"NEG: ToS living room vs Sintel",10,61,,592.6720,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,76,,3.6000,2,2,1.00,false
+"NEG: ToS living room vs Sintel",10,91,,712.4480,2,2,1.00,false
+"NEG: ToS living room vs Sintel",10,106,,-78.8000,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,121,,98.2720,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,136,,270.5440,3,2,1.50,false
+"NEG: ToS living room vs Sintel",10,151,,397.7973,3,2,1.50,false
+"NEG: ToS living room vs Sintel",10,166,,186.4640,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,181,,445.7600,2,2,1.00,false
+"NEG: ToS living room vs Sintel",10,196,,64.3360,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,211,,180.8160,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,226,,6.6720,3,2,1.50,false
+"NEG: ToS living room vs Sintel",10,241,,571.8880,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,256,,126.6720,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,271,,-243.5200,3,2,1.50,false
+"NEG: ToS living room vs Sintel",10,286,,-125.6480,2,2,1.00,false
+"NEG: ToS living room vs Sintel",10,301,,167.0080,2,2,1.00,false
+"NEG: ToS living room vs Sintel",10,316,,-118.1120,2,2,1.00,false
+"NEG: ToS living room vs Sintel",10,331,,-35.3120,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,346,,-131.8720,3,2,1.50,false
+"NEG: ToS living room vs Sintel",10,361,,-6.5440,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,376,,417.5867,6,3,2.00,false
+"NEG: ToS living room vs Sintel",10,391,,-243.1680,2,2,1.00,false
+"NEG: ToS living room vs Sintel",10,406,,-196.1440,2,2,1.00,false
+"NEG: ToS living room vs Sintel",10,421,,356.4000,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,436,,69.7440,2,2,1.00,false
+"NEG: ToS living room vs Sintel",10,451,,22.6880,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,466,,288.5280,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,481,,-180.3840,3,2,1.50,false
+"NEG: ToS living room vs Sintel",10,496,,-446.0160,4,2,2.00,false
+"NEG: ToS living room vs Sintel",10,511,,356.6080,3,2,1.50,false
+"NEG: ToS living room vs Sintel",10,526,,198.9280,2,2,1.00,false
+"NEG: ToS living room vs Sintel",10,541,,161.9360,3,2,1.50,false
+"NEG: ToS living room vs Sintel",10,556,,-203.1840,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,571,,20.1280,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,586,,-109.1840,4,3,1.33,false
+"NEG: ToS living room vs Sintel",10,601,,-129.1840,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,616,,-279.5040,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,631,,-242.5440,2,2,1.00,false
+"NEG: ToS living room vs Sintel",10,646,,-541.9200,4,3,1.33,false
+"NEG: ToS living room vs Sintel",10,661,,-197.4240,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,676,,-399.4720,4,3,1.33,false
+"NEG: ToS living room vs Sintel",10,691,,-666.9920,3,3,1.00,false
+"NEG: ToS living room vs Sintel",10,706,,78.0160,4,3,1.33,false
+"NEG: ToS living room vs Sintel",10,721,,-400.4960,3,2,1.50,false
+"NEG: pink noise vs ToS",10,1,,349.5200,3,2,1.50,false
+"NEG: pink noise vs ToS",10,16,,466.8640,2,2,1.00,false
+"NEG: pink noise vs ToS",10,31,,91.5360,3,3,1.00,false
+"NEG: pink noise vs ToS",10,46,,573.8880,2,2,1.00,false
+"NEG: pink noise vs ToS",10,61,,67.7600,2,2,1.00,false
+"NEG: pink noise vs ToS",10,76,,144.6240,3,3,1.00,false
+"NEG: pink noise vs ToS",10,91,,295.5840,3,2,1.50,false
+"NEG: pink noise vs ToS",10,106,,138.1120,4,3,1.33,false

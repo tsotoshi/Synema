@@ -1,0 +1,16 @@
+{
+  "name": "synema",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "test": "vitest run",
+    "fetch-media": "./scripts/fetch-test-media.sh",
+    "exp:1a": "node experiments/run-matrix.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8",
+    "@types/node": "^22.10.0"
+  }
+}
