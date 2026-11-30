@@ -19,4 +19,9 @@ mk tos_stereo.aif tos_stereo.wav
 mk tos_51.ac3     tos_51_downmix.wav
 mk tos_mfx.aif    tos_mfx.wav
 mk sintel_720p.mkv sintel.wav
+# Video for the Phase 1B test player (MacBook): Tears of Steel 720p, remuxed to MP4 so Chrome can play it
+if [ "${1:-}" = "--player" ]; then
+  get "$B/ToS/tears_of_steel_720p.mov" tos_720p.mov
+  [ -s tos_720p.mp4 ] || ffmpeg -loglevel error -y -i tos_720p.mov -c:v copy -c:a aac -b:a 192k -movflags +faststart tos_720p.mp4
+fi
 ls -la

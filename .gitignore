@@ -5,3 +5,4 @@ recordings/
 *.wav
 .env*
 *.log
+apps/dev-server/dist/

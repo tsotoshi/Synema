@@ -29,6 +29,7 @@
 | `capture/*` | browser | **Audio sources** behind one interface: `MicSource`, `TabCaptureSource`, `MediaElementSource`, `FileSource` (tests) | Web Audio |
 | `adapters/*` | content script | **Player adapters**: `detect()`, `getState()`, `play/pause`, `seek`, `setRate`. `html5-generic` first, then site adapters as each is tested | DOM |
 | `transport/*` | browser | `LocalTransport` (BroadcastChannel), `WebSocketTransport` (MacBook Node relay in 1B, Cloudflare Durable Object in 3). Plus clock-sync pings | — |
+| `apps/dev-server` | MacBook (Node) | Phase 1B: bundles pages with esbuild and relays fingerprints/clock pings by WebSocket. Exposed to the iPhone through a Cloudflare quick tunnel | esbuild, ws |
 | `apps/listener` | iPhone Safari | Mic capture → fingerprints → transport. Big "TV paused" button | engine, capture, transport |
 | `apps/harness-player` | MacBook Chrome (localhost) | Phase 1B controlled side **without** an extension: plays a local test file in `<video>`, taps audio via `MediaElementSource` | engine, capture |
 | `apps/extension` | Chrome MV3 | Production controlled side | all |

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synema Test Player</title><link rel="stylesheet" href="/shared.css"></head>
+<body><main>
+  <h1>Syn<span>ema</span> · Test player</h1>
+  <p class="sub">Phase 1B test tool. Plays a local file and shows how far it is from the TV. Use headphones so the iPhone only hears the TV.</p>
+  <div class="card">
+    <div class="row"><b>Room</b><span><input type="text" id="room"></span></div>
+    <div class="row"><b>Video file</b><span><input type="file" id="file" accept="video/*,audio/*"></span></div>
+    <video id="video" controls playsinline></video>
+  </div>
+  <div class="card">
+    <div id="verdict" class="big">Waiting for audio…</div>
+    <div class="row"><b>Difference (browser − TV)</b><span id="delta">–</span></div>
+    <div class="row"><b>Confidence (score / ratio)</b><span id="conf">–</span></div>
+    <div class="row"><b>Stability (last 10, std dev)</b><span id="stab">–</span></div>
+    <div class="row"><b>Matched via</b><span id="via">–</span></div>
+    <div class="row"><b>TV fingerprints received</b><span id="tvCount">0</span></div>
+    <div class="row"><b>Own fingerprints</b><span id="ownCount">0</span></div>
+    <div class="row"><b>Relay / clock round trip</b><span id="relay">–</span></div>
+    <div class="row"><b>Output delay compensation (ms)</b><span><input type="text" id="outDelay" value="0" style="width:70px"></span></div>
+    <div class="btns">
+      <button id="back5" class="secondary">−5 s</button><button id="fwd5" class="secondary">+5 s</button>
+      <button id="jump" class="secondary" disabled>Jump to match (experimental)</button>
+      <button id="csv" class="secondary">Export log (CSV)</button>
+    </div>
+  </div>
+  <div class="card"><table><thead><tr><th>time</th><th>media</th><th>Δ (s)</th><th>score</th><th>ratio</th><th>via</th></tr></thead><tbody id="log"></tbody></table></div>
+</main><script type="module" src="/dist/player.js"></script></body></html>

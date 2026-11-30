@@ -59,3 +59,9 @@ Format: ID · status · decision · why · trade-offs. Status: **Proposed** (awa
   audio capture, and a built-in "test this page" diagnostic. Personal build is loaded unpacked with all-sites permission.
 - Synema still never downloads, hosts or retransmits video and never bypasses DRM. A commercial listing must not market
   support for unlicensed sites (store policy and legal risk).
+
+### D-011 · Accepted · Seek compensation and segment handling (from Phase 1B simulation)
+- A seek stalls playback 4–43 ms (more on streaming sites) while the TV keeps playing. Seeks must aim ahead by the
+  expected stall, and the result must be re-measured, not assumed.
+- The player tracks continuous-playback **segments**, each with its own media-time mapping. A segment (re)starts on
+  `playing` **or** `seeked` and drops its first 0.5 s of audio.

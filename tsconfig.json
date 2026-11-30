@@ -9,7 +9,19 @@
     "verbatimModuleSyntax": true,
     "erasableSyntaxOnly": true,
     "skipLibCheck": true,
-    "types": ["node"]
+    "types": [
+      "node"
+    ],
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ]
   },
-  "include": ["packages/*/src", "packages/*/test", "experiments"]
+  "include": [
+    "packages/*/src",
+    "packages/*/test",
+    "experiments",
+    "apps"
+  ]
 }

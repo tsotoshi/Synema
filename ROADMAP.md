@@ -1,6 +1,6 @@
 # Synema — Roadmap
 
-Legend: ⬜ not started · 🟨 in progress · ✅ done (gate passed). **Current: Phase 1A done (results in TEST_RESULTS.md), awaiting approval for 1B.**
+Legend: ⬜ not started · 🟨 in progress · ✅ done (gate passed). **Current: Phase 1B tools built and tested in simulation; waiting for the owner's home test (PHASE1B_GUIDE.md).**
 
 Complexity: S = 1–2 Claude Code sessions · M = 3–5 · L = 6+.
 
@@ -26,7 +26,7 @@ Baseline comparison against audfprint.
 ≤ 30 ms after refinement; **zero** false positives on negative controls at the chosen threshold; history-length rule
 (§4 of RESEARCH) confirmed.
 
-## Phase 1B — Real-world microphone experiment ⬜ (M)
+## Phase 1B — Real-world microphone experiment 🟨 (tools ready, home test pending)
 **Setup (step 1, ground truth):** the LG TV plays a Blender movie (YouTube app on webOS).
 **Setup (step 2, realistic):** the LG TV plays a Max/Disney+ title in its native app, and the MacBook plays the same title in Chrome via a minimal tab-capture extension. This doubles as the Phase 2 DRM-audio risk test. MacBook plays
 the downloaded file in `apps/harness-player` (**headphones on**). iPhone runs

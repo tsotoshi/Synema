@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synema Listener</title><link rel="stylesheet" href="/shared.css"></head>
+<body><main>
+  <h1>Syn<span>ema</span> · Listener</h1>
+  <p class="sub">Phase 1B test tool. Keep this page open and the screen on, near the TV.</p>
+  <div class="card">
+    <div class="row"><b>Room</b><span><input type="text" id="room"></span></div>
+    <div class="btns"><button id="start">Start listening</button><button id="stop" class="secondary" disabled>Stop</button></div>
+  </div>
+  <div class="card">
+    <div class="row"><b>Microphone</b><span id="micState">off</span></div>
+    <div class="row"><b>Level</b><span style="flex:1;max-width:60%"><div class="meter"><div id="level"></div></div></span></div>
+    <div class="row"><b>Sample rate</b><span id="rate">–</span></div>
+    <div class="row"><b>Echo cancel / noise suppr. / auto gain</b><span id="settings">–</span></div>
+    <div class="row"><b>Fingerprints / s</b><span id="lmRate">–</span></div>
+    <div class="row"><b>Relay</b><span id="relay">–</span></div>
+    <div class="row"><b>Clock sync (round trip)</b><span id="rtt">–</span></div>
+    <div class="row"><b>Player says</b><span id="playerSays">–</span></div>
+  </div>
+  <div class="card">
+    <div class="row"><b>Offline test clip (stays on this phone until you share it)</b><span id="recState">–</span></div>
+    <div class="btns"><button id="rec" class="secondary" disabled>Record 2-min clip</button><a id="dl" style="display:none"><button class="secondary">Save / share clip</button></a></div>
+  </div>
+</main><script type="module" src="/dist/listener.js"></script></body></html>

@@ -56,7 +56,22 @@ The synthetic "living room" deliberately uses constant broadband noise only 10 d
 so quiet scenes sit below the noise. Whether real rooms are this bad is exactly what Phase 1B measures.
 
 ## Phase 1B — Real-world microphone
-_Not run._
+
+### Simulated end-to-end run (2026-11-30, headless Chromium, no real devices)
+Listener page fed a "TV" recording through Chromium's fake microphone (Tears of Steel from 100 s, small-speaker EQ, room
+reverb, pink noise). The player page played the same film. The relay and the clock sync ran for real over WebSockets.
+- First estimate after **7 s** of browser playback. Reported "3.94–3.99 s behind" against a nominal ≈ 4.0 s (± start-up
+  latency of the fake devices). Estimate jitter (std dev) **0.4–2 ms**.
+- **Known-jump test** (8 seeks of +5, −10, +3, +20, −7, +1, −2, +15 s): measured change vs truth **0–16 ms** (mean |error|
+  6 ms). Truth accounts for the 4–43 ms each seek stalls playback, which Synema measures correctly.
+- Offline tool (`match-recording.ts`) on a 2-min simulated recording: 100% of windows matched, position 136.99 s (truth
+  137.0 s), residual p95 **2–5 ms**.
+- Bugs found and fixed by this test: seeking needs HTTP range support in the dev server; Chrome doesn't fire `playing`
+  after every seek (tracking now restarts on `seeked`); audio from just before a seek leaks into the new segment (the
+  first 0.5 s is now dropped).
+
+### Real devices
+_Not run yet. See PHASE1B_GUIDE.md._
 
 ## Streaming site support (tested only)
 | Site | Tab audio captured? | Read position | Play/pause | Seek | playbackRate | Tested on |
