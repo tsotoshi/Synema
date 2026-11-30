@@ -73,6 +73,14 @@ reverb, pink noise). The player page played the same film. The relay and the clo
 ### Real devices
 _Not run yet. See PHASE1B_GUIDE.md._
 
+## Phase 2 spike: Site Check extension (simulated, 2026-11-30)
+Automated Chromium against a local page built like a third-party streaming site: the movie in a **cross-origin iframe
+inside a shadow DOM**, plus a muted decoy video. Result: the right video was found (decoy ignored); position ✅, pause/play ✅,
+3 s seek ✅ (landed within 67–72 ms, 70–98 ms playback stall), playbackRate 1.05 ✅ (measured 1.050–1.051×).
+The audio-analysis pipeline (offscreen document → worklet → fingerprinter) ✅ at 259 fingerprints/s via a test-only
+file input. **Real tab capture can't be automated** (Chrome requires a real click on the toolbar icon), so it is
+untested until a person runs the check on real sites.
+
 ## Streaming site support (tested only)
 | Site | Tab audio captured? | Read position | Play/pause | Seek | playbackRate | Tested on |
 |---|---|---|---|---|---|---|

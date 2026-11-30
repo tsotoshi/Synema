@@ -42,7 +42,7 @@ alternative and iOS processing effects).
 **Gate → 2:** ≥ 90% of 10 s windows match with |error| < 100 ms at normal listening volume and 1–3 m;
 no false matches; works with the iOS mic processing we actually get.
 
-## Phase 2 — Browser playback control ⬜ (M)
+## Phase 2 — Browser playback control 🟨 (Site Check spike built: `apps/extension`, SITE_CHECK_GUIDE.md)
 **First task (risk spike, ~1 session):** an extension that tab-captures audio and logs RMS level +
 `currentTime` on **Max, Disney+, Netflix, YouTube** (the services you two actually have). This
 answers "does DRM block tab audio?" and "can we seek/rate-change?" before we build more.

@@ -6,3 +6,4 @@ recordings/
 .env*
 *.log
 apps/dev-server/dist/
+apps/extension/dist/

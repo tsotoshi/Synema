@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Synema Site Check",
+  "version": "0.1.0",
+  "description": "Synema test tool: checks whether this page's video player can be heard and controlled. Changes nothing permanently.",
+  "action": { "default_popup": "popup.html", "default_title": "Synema: check this page" },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "permissions": ["activeTab", "scripting", "tabCapture", "offscreen"],
+  "host_permissions": ["<all_urls>"],
+  "icons": { "128": "icon128.png" }
+}

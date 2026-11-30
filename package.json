@@ -10,9 +10,12 @@
     "fetch-media": "./scripts/fetch-test-media.sh",
     "exp:1a": "node experiments/run-matrix.ts",
     "dev": "node apps/dev-server/server.ts",
-    "e2e:1b": "node experiments/e2e-1b.ts"
+    "e2e:1b": "node experiments/e2e-1b.ts",
+    "build:ext": "node apps/extension/build.ts",
+    "e2e:ext": "node experiments/e2e-extension.ts"
   },
   "devDependencies": {
+    "@types/chrome": "^0.0.287",
     "@types/node": "^22.10.0",
     "@types/ws": "^8.5.13",
     "esbuild": "^0.24.2",

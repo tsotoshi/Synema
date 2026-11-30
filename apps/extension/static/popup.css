@@ -1,0 +1,13 @@
+:root { --bg:#0b0a10; --panel:#16141f; --line:#2a2638; --text:#ece9f5; --muted:#9a94ad; --violet:#7c4dff; --violet2:#a98bff; --ok:#3ddc97; --warn:#ffb648; --bad:#ff5d73; }
+body { width: 360px; margin: 0; padding: 16px; background: var(--bg); color: var(--text); font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; }
+h1 { font-size: 16px; margin: 0 0 4px; } h1 span { color: var(--violet2); }
+.sub { color: var(--muted); margin: 0 0 12px; }
+button { background: var(--violet); color: #fff; border: 0; border-radius: 9px; padding: 10px 14px; font-size: 14px; font-weight: 600; cursor: pointer; width: 100%; }
+button.secondary { background: transparent; border: 1px solid var(--line); color: var(--text); font-weight: 500; }
+button:disabled { opacity: .5; cursor: default; }
+#steps { margin-top: 12px; }
+.step { display: flex; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.step .ic { width: 18px; text-align: center; } .step .tx { flex: 1; } .step .dt { color: var(--muted); font-size: 12px; }
+.ok { color: var(--ok) } .warn { color: var(--warn) } .bad { color: var(--bad) }
+#summary { margin-top: 12px; padding: 10px 12px; border-radius: 10px; background: var(--panel); border: 1px solid var(--line); display: none; }
+.btns { margin-top: 10px; } .foot { color: var(--muted); font-size: 11px; margin-top: 10px; }

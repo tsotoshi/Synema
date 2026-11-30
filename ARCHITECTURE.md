@@ -32,7 +32,8 @@
 | `apps/dev-server` | MacBook (Node) | Phase 1B: bundles pages with esbuild and relays fingerprints/clock pings by WebSocket. Exposed to the iPhone through a Cloudflare quick tunnel | esbuild, ws |
 | `apps/listener` | iPhone Safari | Mic capture → fingerprints → transport. Big "TV paused" button | engine, capture, transport |
 | `apps/harness-player` | MacBook Chrome (localhost) | Phase 1B controlled side **without** an extension: plays a local test file in `<video>`, taps audio via `MediaElementSource` | engine, capture |
-| `apps/extension` | Chrome MV3 | Production controlled side | all |
+| `apps/extension` (now: Site Check) | Chrome MV3 | Popup finds the main `<video>` in all frames (incl. cross-origin iframes and shadow DOM), tests controls by script injection, and captures tab audio via `tabCapture` + offscreen document → worklet → fingerprinter. Later: the production controlled side |
+| `apps/extension` (later) | Chrome MV3 | Production controlled side | all |
 
 ## Key design choices
 - **Matching happens on the controlled device.** It owns the player, so it needs the result first and
