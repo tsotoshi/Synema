@@ -24,7 +24,7 @@ and silence.
 **Metrics:** correct-match rate (|error| < 100 ms), median and p95 error, false-positive rate, CPU time.
 Baseline comparison against audfprint.
 **Gate → 1B:** ≥ 95% correct for 10 s queries at SNR ≥ 10 dB with compression + reverb; median error
-≤ 50 ms; **zero** false positives on negative controls at the chosen threshold; history-length rule
+≤ 30 ms after refinement; **zero** false positives on negative controls at the chosen threshold; history-length rule
 (§4 of RESEARCH) confirmed.
 
 ## Phase 1B — Real-world microphone experiment ⬜ (M)
@@ -39,7 +39,7 @@ the downloaded file in `apps/harness-player` (**headphones on**). iPhone runs
 **Vary:** 3 mic distances (0.5/2/4 m), quiet vs loud volume, talking in the room, a speech-heavy film vs
 a music-heavy film, start offsets 2–60 s. Comparison listener: MacBook Chrome mic (tests the FaceTime
 alternative and iOS processing effects).
-**Gate → 2:** ≥ 90% of 10 s windows match with |error| < 150 ms at normal listening volume and 1–3 m;
+**Gate → 2:** ≥ 90% of 10 s windows match with |error| < 100 ms at normal listening volume and 1–3 m;
 no false matches; works with the iOS mic processing we actually get.
 
 ## Phase 2 — Browser playback control ⬜ (M)
@@ -48,13 +48,13 @@ no false matches; works with the iOS mic processing we actually get.
 answers "does DRM block tab audio?" and "can we seek/rate-change?" before we build more.
 Then: generic HTML5 adapter, offscreen capture with audio passthrough, sync controller (deadband,
 rate-nudge, seek, cooldown, confidence gate), Sync Now button. Still runs locally against the iPhone.
-**Gate → 3:** harness film auto-corrects from ±2/5/15/30 s to within 250 ms, no oscillation over 30 min,
+**Gate → 3:** harness film auto-corrects from ±2/5/15/30 s to within 100 ms (p95 ≤ 250 ms), no oscillation over 30 min,
 no correction under low confidence. Per-site support table filled with tested results.
 
 ## Phase 3 — Remote synchronization ⬜ (S–M)
 Cloudflare Worker + Durable Object per room (unguessable 128-bit room ID + short invite code), device
 roles, clock-offset pings, reconnection. **Free tier only.**
-**Gate → 4:** a real session MA ↔ Vancouver: initial sync < 15 s (small offsets), held within 250–500 ms
+**Gate → 4:** a real session MA ↔ Vancouver: initial sync < 15 s (small offsets), held within 100 ms (p95 ≤ 250 ms)
 for one full film, recovers from a network drop.
 
 ## Phase 4 — Continuous synchronization ⬜ (M)

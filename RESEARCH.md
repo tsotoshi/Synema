@@ -71,7 +71,7 @@ same-service watch parties. This is a real niche, but read §8 on its commercial
    (f1, f2, Δt) into a 32-bit hash, and store `(hash, time)`. To match, look up the query hashes in the
    other side's history and histogram the time differences. The tallest bar is the offset. Its height
    compared with the second-tallest bar is the **confidence**.
-2. **Fine refinement, only if Phase 1A shows we need it.** Cross-correlate onset envelopes (100 Hz)
+2. **Fine refinement, standard step (needed for the ≤ 100 ms target).** Cross-correlate onset envelopes (100 Hz)
    in a ±100 ms window around the landmark answer. This is cheap, also exchangeable remotely, and
    gets below 16 ms. The target is 250–500 ms, so this step is probably unnecessary. Phase 1A will
    measure it.
@@ -158,7 +158,7 @@ is detected depends only on when capture started.
 | Playback clock drift | ~10–50 ppm, so 0.1–0.4 s over 2 h | Periodic re-match |
 | Buffering stalls, ads | seconds to minutes | Re-match, then playbackRate or seek |
 
-**Assessment:** 0.5 s final accuracy is **comfortably achievable**. We should aim for **≤ 250 ms**.
+**Assessment:** 0.5 s is comfortably achievable. Owner target (D-008): **aim ≤ 100 ms, accept ≤ 250 ms**. This needs envelope refinement, device output-delay calibration and good clock sync.
 Below ~150 ms the difference can't be perceived anyway, because FaceTime itself adds 150–300 ms of
 audio delay between you.
 

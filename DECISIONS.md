@@ -35,9 +35,13 @@ Format: ID · status · decision · why · trade-offs. Status: **Proposed** (awa
 - **Why:** these pages are static. Next.js adds SSR/routing we don't need.
 
 ### D-007 · Proposed · Correction policy
-- Deadband ±150 ms; playbackRate 0.95–1.05 for |offset| < 2.5 s; seek otherwise; ≥ 2 consecutive
+- Deadband ±60 ms; playbackRate 0.95–1.05 for |offset| < 2.5 s; seek otherwise; ≥ 2 consecutive
   agreeing high-confidence matches before acting; 10 s cooldown after a seek; never act below the
   confidence threshold.
 
-### D-008 · Proposed · Revised accuracy target: aim ≤ 250 ms, accept ≤ 500 ms
-- **Why:** 0.5 s is easy to reach. Beyond ~150 ms FaceTime's own latency hides any difference.
+### D-008 · Accepted · Accuracy target: aim ≤ 100 ms, accept ≤ 250 ms (owner wants "completely synced")
+- **Why:** ~100 ms is around the threshold where people stop noticing timing differences, which is effectively
+  "perfect" to the viewer. Exactly zero is physically impossible across two devices and networks.
+- **Requires:** fine refinement (onset-envelope correlation) as a standard step, per-device output-delay
+  calibration (Bluetooth!), and min-RTT clock sync. FaceTime's own 150–300 ms voice delay is outside our control.
+- Supersedes the earlier ≤ 250 ms / ≤ 500 ms proposal. Claims are made only from measured results.
