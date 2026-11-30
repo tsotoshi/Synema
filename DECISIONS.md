@@ -51,3 +51,11 @@ Format: ID · status · decision · why · trade-offs. Status: **Proposed** (awa
 - The matcher pools evidence over a **growing window of up to 30 s** while the offset is stable, instead of fixed 10 s
   windows. In harsh synthetic noise this lifts the success rate from 75% to 94% per window with zero wrong matches.
 - Fine refinement (onset-envelope correlation) is **not needed**: landmark offsets already have 2–5 ms median error.
+
+### D-010 · Accepted · Site-agnostic player support (owner requirement)
+- The extension works with **any page that has a standard HTML5 video player**, including players in cross-origin
+  iframes, rather than relying on per-site adapters. The owner's partner uses non-major streaming sites.
+- Implementation: content script in all frames, choose the main playing `<video>` (manual pick as fallback), tab-level
+  audio capture, and a built-in "test this page" diagnostic. Personal build is loaded unpacked with all-sites permission.
+- Synema still never downloads, hosts or retransmits video and never bypasses DRM. A commercial listing must not market
+  support for unlicensed sites (store policy and legal risk).
